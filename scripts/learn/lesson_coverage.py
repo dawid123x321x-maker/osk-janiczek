@@ -18,15 +18,17 @@ LESSON_DIR = ROOT / "src/content/lessons"
 
 # (section or "*", regex on question, answers and explanation, lesson slug); first match wins.
 RULES = [
-    ("znaki", r"\bP-\d|linia|strzałk\w* (na jezdni|kierunkow)|znak\w* poziom|pas\w* ruchu wyznacz", "znaki-poziome"),
-    ("znaki", r"\bS-\d|sygnalizator|sygnał\w* świetl", "sygnalizacja-i-kierujacy-ruchem"),
-    ("znaki", r"\b[BC]-\d", "znaki-zakazu-i-nakazu"),
-    ("znaki", r"\b[DEFT]-\d", "znaki-informacyjne"),
-    ("znaki", r"\bA-\d|ostrzega", "znaki-ostrzegawcze"),
-    ("znaki", r"[Ss]ygnał\w* (czerwon|żółt|zielon)|sygnalizator|pociąg|przejazd", "sygnalizacja-i-kierujacy-ruchem"),
-    ("znaki", r"zakaz|nakaz|„stop”|[Uu]stąp", "znaki-zakazu-i-nakazu"),
+    ("znaki", r"tablic\w* rejestr|innego państwa|lamp\w* kontroln", "stan-techniczny-auta"),
+    ("znaki", r"pociąg|przejazd\w* kolej|na przejazd", "przejazdy-kolejowe"),
+    ("znaki", r"holowan", "przewoz-osob-ladunku-holowanie"),
+    ("znaki", r"zmęcz", "alkohol-leki-zmeczenie"),
     ("znaki", r"dźwięk|oznakowan\w* pojazd", "dzieci-rowerzysci-niepelnosprawni"),
-    ("znaki", r"informuj|wskazuj|obszar\w* zabudowan|ekspresow|autostrad", "znaki-informacyjne"),
+    ("znaki", r"\bA-\d", "znaki-ostrzegawcze"),
+    ("znaki", r"\bS-\d|[Ss]ygnał\w* (czerwon|żółt|zielon)|sygnalizator|robot\w* na drodze|kierując\w* ruchem|[Ss]ygnał\w* świetln|[Pp]ilot", "sygnalizacja-i-kierujacy-ruchem"),
+    ("znaki", r"\bP-\d|[Ll]ini\w* (ciągł|przeryw|pojedyncz|podwójn)|znak\w* poziom|odblaskow\w* element|punktow\w* element|zmian\w* pasa|pas\w* ruchu", "znaki-poziome"),
+    ("znaki", r"drog\w* wewnętrzn", "znaki-informacyjne"),
+    ("znaki", r"\b[BC]-\d|zakaz|nakaz|„stop”|[Uu]stąp|zatrzyma", "znaki-zakazu-i-nakazu"),
+    ("znaki", r"\b[DEFT]-\d|informuj|wskazuj|obszar\w* zabudowan|ekspresow|autostrad|stref|drog\w* wewnętrzn", "znaki-informacyjne"),
     ("znaki", r".", "znaki-ostrzegawcze"),
     ("pierwszenstwo", r"rond|C-12", "rondo"),
     ("pierwszenstwo", r"sygnaliz|sygnał|\bS-\d|policjant|kierując\w* ruchem|światł", "sygnalizacja-i-kierujacy-ruchem"),
@@ -66,7 +68,10 @@ RULES = [
     ("inne", r"pieszy|piesi|pieszych", "piesi-i-rowerzysci"),
     ("inne", r"tramwaj|kolej|przejazd", "przejazdy-kolejowe"),
     ("inne", r"zatrzyma|postój|parkow", "zatrzymanie-i-postoj"),
-    ("inne", r"\b[A-Z]-\d", "znaki-ostrzegawcze"),
+    ("inne", r"\bP-\d", "znaki-poziome"),
+    ("inne", r"\b[BC]-\d", "znaki-zakazu-i-nakazu"),
+    ("inne", r"\b[DEFT]-\d|obszar\w* zabudowan|stref", "znaki-informacyjne"),
+    ("inne", r"\bA-\d", "znaki-ostrzegawcze"),
     ("inne", r".", "pozycja-na-drodze"),
 ]
 

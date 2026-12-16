@@ -4,9 +4,14 @@ import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import { ExampleCard } from "@/components/lessons/example-card";
 import { LawChips, LessonBlocks } from "@/components/lessons/lesson-blocks";
+import { NewQuizButton } from "@/components/lessons/new-quiz-button";
 import { PracticeRunner } from "@/components/practice/practice-runner";
 import { requireUser } from "@/lib/auth";
-import { lessonExample, lessonQuiz } from "@/lib/learn/lesson-questions";
+import {
+  lessonExample,
+  lessonPoolSize,
+  lessonQuiz,
+} from "@/lib/learn/lesson-questions";
 import { LESSONS, getLesson } from "@/lib/learn/lessons";
 import { getSection } from "@/lib/learn/sections";
 
@@ -22,7 +27,15 @@ export async function generateMetadata({
   return { title: lesson?.title ?? "Lekcja" };
 }
 
-function SectionHeading({ n, title, id }: { n: number; title: string; id: string }) {
+function SectionHeading({
+  n,
+  title,
+  id,
+}: {
+  n: number;
+  title: string;
+  id: string;
+}) {
   return (
     <h2
       id={id}
@@ -50,7 +63,8 @@ export default async function LessonPage({
   const prev = LESSONS[i - 1];
   const next = LESSONS[i + 1];
   const section = getSection(lesson.practice);
-  const quiz = lessonQuiz(lesson.quiz);
+  const quiz = lessonQuiz(lesson.slug);
+  const pool = lessonPoolSize(lesson.slug);
 
   const toc = [
     ...lesson.parts.map((p) => ({ id: p.id, title: p.title })),
@@ -86,7 +100,10 @@ export default async function LessonPage({
           </p>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2 sm:gap-x-6">
             {lesson.goals.map((g) => (
-              <li key={g} className="flex gap-3 text-[15px] leading-snug text-white/90">
+              <li
+                key={g}
+                className="flex gap-3 text-[15px] leading-snug text-white/90"
+              >
                 <span className="mt-[7px] h-[2px] w-3 shrink-0 bg-gold-500" />
                 {g}
               </li>
@@ -95,7 +112,10 @@ export default async function LessonPage({
         </div>
       </header>
 
-      <nav aria-label="Spis treści" className="-mx-5 overflow-x-auto px-5 sm:mx-0 sm:px-0">
+      <nav
+        aria-label="Spis treści"
+        className="-mx-5 overflow-x-auto px-5 sm:mx-0 sm:px-0"
+      >
         <ol className="flex gap-2 sm:flex-wrap">
           {toc.map((t, k) => (
             <li key={t.id} className="shrink-0">
@@ -119,11 +139,15 @@ export default async function LessonPage({
       ))}
 
       <section className="space-y-5">
-        <SectionHeading n={num("przyklady")} title="Przykłady z egzaminu" id="przyklady" />
+        <SectionHeading
+          n={num("przyklady")}
+          title="Przykłady z egzaminu"
+          id="przyklady"
+        />
         <p className="max-w-[68ch] text-[17px] leading-relaxed text-navy-950">
           Prawdziwe pytania z oficjalnej bazy. Obejrzyj film albo zdjęcie,
-          odpowiedz, a potem przeczytaj omówienie. Te odpowiedzi nie liczą się do
-          postępów.
+          odpowiedz, a potem przeczytaj omówienie. Te odpowiedzi nie liczą się
+          do postępów.
         </p>
         <div className="space-y-6">
           {lesson.examples.map((e, k) => {
@@ -146,10 +170,17 @@ export default async function LessonPage({
       </section>
 
       <section className="space-y-5">
-        <SectionHeading n={num("pulapki")} title="Najczęstsze pułapki" id="pulapki" />
+        <SectionHeading
+          n={num("pulapki")}
+          title="Najczęstsze pułapki"
+          id="pulapki"
+        />
         <ol className="divide-y divide-navy-900/10 rounded-3xl bg-white ring-1 ring-navy-900/10">
           {lesson.traps.map((t, k) => (
-            <li key={t} className="flex gap-4 p-5 text-[16px] leading-relaxed text-navy-950">
+            <li
+              key={t}
+              className="flex gap-4 p-5 text-[16px] leading-relaxed text-navy-950"
+            >
               <span className="font-display text-[15px] font-extrabold text-navy-700 tabular">
                 {k + 1}.
               </span>
@@ -162,16 +193,19 @@ export default async function LessonPage({
       <section className="space-y-5">
         <SectionHeading n={num("test")} title="Sprawdź się" id="test" />
         <p className="max-w-[68ch] text-[17px] leading-relaxed text-navy-950">
-          {quiz.length} pytań z bazy egzaminacyjnej na ten temat. Po każdej
-          odpowiedzi zobaczysz, czy była dobra. Wynik zapisuje się w Twoich
+          {quiz.length} pytań wylosowanych z {pool} pytań z bazy egzaminacyjnej
+          na ten temat. Przy każdym podejściu dostaniesz inny zestaw. Po każdej
+          odpowiedzi zobaczysz, czy była dobra, a wynik zapisuje się w Twoich
           postępach.
         </p>
         <PracticeRunner
+          key={quiz.map((q) => q.id).join("-")}
           questions={quiz}
           sectionId={lesson.practice}
           sectionName="Test"
           finish={
             <div className="flex flex-col gap-3 sm:flex-row">
+              <NewQuizButton />
               {next ? (
                 <Link
                   href={`/panel/nauka/lekcje/${next.slug}`}
@@ -204,7 +238,10 @@ export default async function LessonPage({
         <SectionHeading n={num("w-skrocie")} title="W skrócie" id="w-skrocie" />
         <ul className="space-y-3 rounded-3xl bg-gold-100 p-5 sm:p-7">
           {lesson.summary.map((s) => (
-            <li key={s} className="flex gap-3 text-[16px] leading-relaxed text-navy-950">
+            <li
+              key={s}
+              className="flex gap-3 text-[16px] leading-relaxed text-navy-950"
+            >
               <span className="mt-[11px] h-[2px] w-3 shrink-0 bg-navy-950" />
               {s}
             </li>
@@ -212,7 +249,12 @@ export default async function LessonPage({
         </ul>
         {section && (
           <LawChips
-            law={[{ label: `Test z działu: ${section.name}`, href: `/panel/nauka/dzialy/${section.id}` }]}
+            law={[
+              {
+                label: `Test z działu: ${section.name}`,
+                href: `/panel/nauka/dzialy/${section.id}`,
+              },
+            ]}
           />
         )}
       </section>
@@ -224,7 +266,10 @@ export default async function LessonPage({
           <span />
         )}
         {next ? (
-          <Link href={`/panel/nauka/lekcje/${next.slug}`} className="text-right">
+          <Link
+            href={`/panel/nauka/lekcje/${next.slug}`}
+            className="text-right"
+          >
             {next.title} →
           </Link>
         ) : (

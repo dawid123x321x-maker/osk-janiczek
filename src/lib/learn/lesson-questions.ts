@@ -17,7 +17,13 @@ type Stored = {
   mediaKind: "video" | "image" | null;
 };
 
-const BY_ID = new Map((data as Stored[]).map((q) => [q.id, q]));
+const stored = data as { pools: Record<string, number[]>; questions: Stored[] };
+const BY_ID = new Map(stored.questions.map((q) => [q.id, q]));
+
+/** Number of bank questions a lesson test draws from. */
+export function lessonPoolSize(slug: string) {
+  return stored.pools[slug]?.length ?? 0;
+}
 
 function exam(q: Stored): ExamQuestion {
   return toExam({
@@ -41,9 +47,18 @@ export function lessonExample(id: number) {
   return { ...exam(q), correct: q.correct };
 }
 
-/** Mini-test questions without correct answers; answers are checked on the server by answerPractice. */
-export function lessonQuiz(ids: number[]): ExamQuestion[] {
-  return ids
+/**
+ * Mini-test: `count` random questions from the lesson's pool, so every attempt is different.
+ * Without correct answers; answers are checked on the server by answerPractice.
+ */
+export function lessonQuiz(slug: string, count = 10): ExamQuestion[] {
+  const pool = [...(stored.pools[slug] ?? [])];
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  return pool
+    .slice(0, count)
     .map((id) => BY_ID.get(id))
     .filter((q): q is Stored => Boolean(q))
     .map(exam);
