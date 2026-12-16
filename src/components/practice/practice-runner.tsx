@@ -139,7 +139,7 @@ export function PracticeRunner({
             </span>{" "}
             z {questions.length}
           </span>
-          <span className="tabular">{good} dobrze</span>
+          <span className="shrink-0 whitespace-nowrap tabular">{good} dobrze</span>
         </div>
         {track}
       </div>
