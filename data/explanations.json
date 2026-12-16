@@ -11506,5 +11506,425 @@
   "source": "psychofizyka kierowcy, brak przepisu wprost",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 10073,
+  "explanation": "Odpowiedź A. Im większa prędkość, tym węższe pole widzenia kierowcy. Mniej widzisz po bokach drogi.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10074,
+  "explanation": "Odpowiedź A. Na kałużach grozi zjawisko aquaplaningu, czyli utrata przyczepności. Ogranicz prędkość, zanim wjedziesz w wodę.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10078,
+  "explanation": "Odpowiedź A. Na zaśnieżonej drodze najważniejsze jest dobranie prędkości do warunków, aby panować nad pojazdem.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10420,
+  "explanation": "Nie. Zawsze obowiązują Cię ograniczenia prędkości wynikające z przepisów i znaków, a do tego prędkość musi pozwalać panować nad pojazdem.",
+  "source": "art. 19 ust. 1 i art. 20 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, jaki to znak."
+ },
+ {
+  "id": 10466,
+  "explanation": "Nie. Ograniczenie prędkości ze znaku dotyczy całej jezdni w danym kierunku, czyli wszystkich pasów ruchu, a nie tylko prawego.",
+  "source": "§ 27 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie oznakowanie."
+ },
+ {
+  "id": 10513,
+  "explanation": "Nie. Jedziesz drogą ekspresową dwujezdniową, gdzie samochód osobowy może jechać do 120 km/h, więc przy 110 km/h nie musisz zwalniać.",
+  "source": "art. 20 ust. 3 pkt 1 lit. b ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie rodzaj drogi."
+ },
+ {
+  "id": 10703,
+  "explanation": "Tak. Lewy pas się kończy. Przy jeździe na suwak kierujący pojazdem nr 3 na sąsiednim pasie umożliwia zmianę pasa jednemu pojazdowi, czyli nr 2, który przejeżdża przed nim.",
+  "source": "art. 22 ust. 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10704,
+  "explanation": "Nie. Przy jeździe na suwak pojazd nr 3 przepuszcza pojazd nr 2, który zmienia pas, więc to nr 2 jedzie przed nr 3.",
+  "source": "art. 22 ust. 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10705,
+  "explanation": "Tak. Bezpośrednio przed miejscem zanikania pasa kierujący pojazdem nr 3 musi umożliwić zmianę pasa jednemu pojazdowi, czyli nr 2.",
+  "source": "art. 22 ust. 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10706,
+  "explanation": "Nie. Przy jeździe na suwak z zanikającego pasa wjeżdża jeden pojazd naraz. Nr 4 jedzie za nr 2, a nie przed nim.",
+  "source": "art. 22 ust. 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 12618,
+  "explanation": "Nie. To droga ekspresowa, na której samochód osobowy może jechać najwyżej 120 km/h na drodze dwujezdniowej i 100 km/h na jednojezdniowej.",
+  "source": "art. 20 ust. 3 pkt 1 lit. b i c ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie rodzaj drogi i znak."
+ },
+ {
+  "id": 12890,
+  "explanation": "Odpowiedź B. Stan nawierzchni wpływa na przyczepność i drogę hamowania, więc zawsze dostosowujesz do niego prędkość i odstęp.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 12942,
+  "explanation": "Odpowiedź A. Na obszarze zabudowanym prędkość dopuszczalna wynosi 50 km/h przez całą dobę.",
+  "source": "art. 20 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13035,
+  "explanation": "Odpowiedź C. W strefie zamieszkania prędkość dopuszczalna każdego pojazdu wynosi 20 km/h.",
+  "source": "art. 20 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13038,
+  "explanation": "Odpowiedź B. Na autostradzie samochód osobowy może jechać 140 km/h. Odstęp w metrach musi wynosić co najmniej połowę prędkości, czyli 70 m.",
+  "source": "art. 19 ust. 3a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13042,
+  "explanation": "Odpowiedź B. Odstęp ma być taki, aby uniknąć zderzenia, gdy pojazd przed Tobą zahamuje lub się zatrzyma.",
+  "source": "art. 19 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13051,
+  "explanation": "Odpowiedź B. Znak D-7 oznacza drogę ekspresową. Na jednojezdniowej drodze ekspresowej samochód osobowy może jechać najwyżej 100 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. c ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13056,
+  "explanation": "Odpowiedź B. Znak D-42 oznacza obszar zabudowany, gdzie prędkość dopuszczalna wynosi 50 km/h. Znak zezwalający na więcej niż 50 km/h na obszarze zabudowanym nie dotyczy samochodu z przyczepą.",
+  "source": "art. 20 ust. 1 ustawy Prawo o ruchu drogowym i § 27 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13060,
+  "explanation": "Odpowiedź A. Zespół pojazdów poza obszarem zabudowanym na drodze dwujezdniowej z dwoma pasami w każdym kierunku może jechać najwyżej 80 km/h.",
+  "source": "art. 20 ust. 3 pkt 2 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj drogi na zdjęciu."
+ },
+ {
+  "id": 13063,
+  "explanation": "Odpowiedź C. Znak B-33 umieszczony razem ze znakiem D-42 wprowadza ograniczenie do 30 km/h na całym obszarze zabudowanym, aż do jego końca.",
+  "source": "§ 27 ust. 1 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić przepis dotyczący znaku B-33 umieszczonego pod znakiem D-42."
+ },
+ {
+  "id": 13070,
+  "explanation": "Nie. W tej sytuacji nic nie wymaga zmniejszenia prędkości: nie ma pieszych przy przejściu ani innych zagrożeń.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie brak zagrożeń."
+ },
+ {
+  "id": 13076,
+  "explanation": "Tak. Masz zielone światło, a skrzyżowanie jest wolne, więc możesz przejechać bez zmniejszania prędkości, zachowując ostrożność.",
+  "source": "§ 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sygnał świetlny."
+ },
+ {
+  "id": 13305,
+  "explanation": "Odpowiedź A. Stan i ładunek pojazdu zawsze wpływają na dobór prędkości, bez względu na rodzaj pojazdu i nawierzchni.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13306,
+  "explanation": "Odpowiedź C. Warunki atmosferyczne zawsze uwzględniasz przy doborze prędkości.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13321,
+  "explanation": "Odpowiedź A. Utrzymujesz odstęp niezbędny do uniknięcia zderzenia, gdy pojazd przed Tobą zahamuje lub się zatrzyma. Przepisy nie podają tu liczby metrów.",
+  "source": "art. 19 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13781,
+  "explanation": "Nie. Na drodze ekspresowej minimalny odstęp w metrach to połowa Twojej prędkości, np. 60 m przy 120 km/h. Odstęp 100 m nie jest wymagany.",
+  "source": "art. 19 ust. 3a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13782,
+  "explanation": "Nie. Na autostradzie minimalny odstęp w metrach to połowa Twojej prędkości, czyli najwyżej 70 m przy 140 km/h. Odstęp 100 m nie jest wymagany.",
+  "source": "art. 19 ust. 3a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13783,
+  "explanation": "Tak. Na autostradzie odstęp w metrach musi wynosić co najmniej połowę Twojej prędkości. Jadąc 80 km/h, zachowujesz co najmniej 40 m.",
+  "source": "art. 19 ust. 3a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1319,
+  "explanation": "Tak. Podczas jazdy w normalnej przejrzystości powietrza używasz świateł mijania, a w dzień możesz zamiast nich używać świateł do jazdy dziennej.",
+  "source": "art. 51 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1323,
+  "explanation": "Nie. Przy zmniejszonej przejrzystości powietrza musisz włączyć światła mijania lub przeciwmgłowe przednie. Światła do jazdy dziennej wolno używać tylko przy normalnej przejrzystości.",
+  "source": "art. 30 ust. 1 pkt 1 lit. a i art. 51 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1498,
+  "explanation": "Tak. Zmianę pasa ruchu sygnalizujesz kierunkowskazem zawczasu i wyraźnie.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1503,
+  "explanation": "Tak. Pas się kończy, a zmianę pasa ruchu musisz zawczasu i wyraźnie sygnalizować kierunkowskazem.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1558,
+  "explanation": "Nie. Przejrzystość powietrza jest normalna, a droga nie jest oznaczona jako kręta. Przednich świateł przeciwmgłowych używa się w mgle lub opadach, a w nocy także na drodze krętej.",
+  "source": "art. 30 ust. 1 i art. 51 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1680,
+  "explanation": "Nie. Kierunkowskazem sygnalizujesz zmianę kierunku jazdy lub pasa ruchu. Niewielka zmiana toru jazdy w obrębie swojego pasa tego nie wymaga.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1686,
+  "explanation": "Nie. Zmianę pasa ruchu zawsze sygnalizujesz kierunkowskazem, nawet gdy w pobliżu nie ma innych pojazdów.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1690,
+  "explanation": "Tak. Skręcasz w prawo, czyli zmieniasz kierunek jazdy. Musisz to sygnalizować kierunkowskazem, nawet gdy znak nakazuje jazdę w prawo.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1698,
+  "explanation": "Tak. Skręt w prawo to zmiana kierunku jazdy, którą sygnalizujesz kierunkowskazem zawczasu.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1707,
+  "explanation": "Nie. Jadąc na wprost, nie zmieniasz kierunku jazdy, więc nie włączasz kierunkowskazu, nawet gdy droga z pierwszeństwem skręca.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie przebieg drogi z pierwszeństwem."
+ },
+ {
+  "id": 1708,
+  "explanation": "Tak. Po wykonaniu skrętu musisz niezwłocznie wyłączyć kierunkowskaz.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1737,
+  "explanation": "Tak. Skręt w prawo to zmiana kierunku jazdy. Sygnalizujesz go kierunkowskazem zawczasu.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3544,
+  "explanation": "Tak. Jest noc, a przejrzystość powietrza normalna, więc musisz używać świateł mijania. Świateł do jazdy dziennej wolno używać tylko od świtu do zmierzchu.",
+  "source": "art. 51 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3655,
+  "explanation": "Nie. Na drodze krętej przednie światła przeciwmgłowe wolno włączyć przy normalnej przejrzystości tylko od zmierzchu do świtu. Teraz jest dzień.",
+  "source": "art. 51 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4242,
+  "explanation": "Tak. Na nieoświetlonej drodze w nocy możesz używać świateł drogowych, jeśli nikogo nie oślepiasz. Po wyminięciu pojazdu możesz je znów włączyć.",
+  "source": "art. 51 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4243,
+  "explanation": "Nie. Podczas jazdy musisz używać świateł mijania. Same światła pozycyjne nie wystarczą.",
+  "source": "art. 51 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4354,
+  "explanation": "Nie. Świateł drogowych wolno używać tylko od zmierzchu do świtu na nieoświetlonych drogach. Teraz jest dzień.",
+  "source": "art. 51 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4395,
+  "explanation": "Nie. Droga jest oświetlona, a z przeciwka nadjeżdża pojazd. Świateł drogowych używa się tylko na nieoświetlonych drogach i nie wolno nimi oślepiać innych.",
+  "source": "art. 51 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4396,
+  "explanation": "Tak. Jest dzień i normalna przejrzystość powietrza, więc zamiast świateł mijania możesz używać świateł do jazdy dziennej.",
+  "source": "art. 51 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4488,
+  "explanation": "Tak. Zmiana kierunku jazdy lub pasa ruchu wymaga zawczasu włączonego kierunkowskazu.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6039,
+  "explanation": "Tak. Zmieniając pas ruchu, musisz zawczasu i wyraźnie włączyć kierunkowskaz.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6211,
+  "explanation": "Nie. Światła do jazdy dziennej wolno używać tylko od świtu do zmierzchu. Po zmierzchu włączasz światła mijania, także na oświetlonej drodze.",
+  "source": "art. 51 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6213,
+  "explanation": "Nie. Z przeciwka nadjeżdża pojazd, więc musisz przełączyć światła drogowe na mijania, aby go nie oślepić.",
+  "source": "art. 51 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6214,
+  "explanation": "Nie. Czekając przed przejazdem, możesz wyłączyć światła tylko wtedy, gdy postój trwa ponad minutę, a przed Tobą i za Tobą na tym samym pasie stoją inne pojazdy.",
+  "source": "art. 51 ust. 7 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, czy przed pojazdem stoją inne pojazdy."
+ },
+ {
+  "id": 6216,
+  "explanation": "Tak. Intensywny deszcz zmniejsza przejrzystość powietrza. Możesz wtedy włączyć światła mijania, przeciwmgłowe przednie albo oba jednocześnie.",
+  "source": "art. 30 ust. 1 pkt 1 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6222,
+  "explanation": "Nie. Z przeciwka nadjeżdża pojazd, a światła drogowe mogłyby oślepić jego kierowcę.",
+  "source": "art. 51 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6223,
+  "explanation": "Tak. Zbliżasz się do innego pojazdu, którego kierujący może zostać oślepiony. Musisz przełączyć światła drogowe na mijania.",
+  "source": "art. 51 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, czy to pojazd z przeciwka, poprzedzający czy szynowy."
+ },
+ {
+  "id": 6224,
+  "explanation": "Nie. We mgle musisz włączyć światła mijania lub przeciwmgłowe przednie. Światła do jazdy dziennej wolno używać tylko przy normalnej przejrzystości powietrza.",
+  "source": "art. 30 ust. 1 pkt 1 lit. a i art. 51 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6225,
+  "explanation": "Tak. Z przeciwka nadjeżdża pojazd, więc przełączasz światła drogowe na mijania.",
+  "source": "art. 51 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6226,
+  "explanation": "Nie. Światła mijania lub światła do jazdy dziennej używasz przez cały rok, podczas każdej jazdy.",
+  "source": "art. 51 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6233,
+  "explanation": "Nie. Przepisy nie nakładają obowiązku stałej szczególnej ostrożności w nocy. Wymagają jej w konkretnych sytuacjach, np. przy przejściach dla pieszych lub przy zmniejszonej przejrzystości powietrza. W nocy trzeba jednak zachować większą uwagę.",
+  "source": "art. 26 ust. 1 i art. 30 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6314,
+  "explanation": "Nie. Podczas holowania pojazd holujący ma włączone światła mijania, a pojazd holowany jest oznaczony trójkątem ostrzegawczym lub żółtymi sygnałami błyskowymi. Światła awaryjne nie służą do oznaczania holowania.",
+  "source": "art. 31 ust. 1 pkt 2 i 5 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić uzasadnienie."
  }
 ]
