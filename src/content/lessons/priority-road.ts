@@ -26,7 +26,13 @@ export const priorityRoad: Lesson = {
           kind: "rule",
           title: "D-1 „droga z pierwszeństwem”",
           text: "Oznacza początek albo dalszy ciąg drogi z pierwszeństwem. Pojazdy wjeżdżające z dróg podporządkowanych, z lewej i z prawej, muszą Ci ustąpić. Znaki A-6a, A-6b i A-6c ostrzegają, z której strony jest droga podporządkowana.",
-          law: [sign("D-1", "droga z pierwszeństwem"), sign("A-6a", "skrzyżowanie z drogą podporządkowaną występującą po obu stronach")],
+          law: [
+            sign("D-1", "droga z pierwszeństwem"),
+            sign(
+              "A-6a",
+              "skrzyżowanie z drogą podporządkowaną występującą po obu stronach",
+            ),
+          ],
         },
         {
           kind: "rule",
@@ -132,25 +138,30 @@ export const priorityRoad: Lesson = {
     {
       question: 6114,
       watch: "Wypatrz znak nad drogą przed skrzyżowaniem.",
-      commentary: "Przed skrzyżowaniem stoi znak D-1, więc jedziesz drogą z pierwszeństwem. Samochód z lewej wyjeżdża z drogi podporządkowanej i musi Ci ustąpić.",
+      commentary:
+        "Przed skrzyżowaniem stoi znak D-1, więc jedziesz drogą z pierwszeństwem. Samochód z lewej wyjeżdża z drogi podporządkowanej i musi Ci ustąpić.",
       law: [sign("D-1", "droga z pierwszeństwem")],
     },
     {
       question: 8565,
-      watch: "Jaki znak stoi przy wjeździe i czy na drodze poprzecznej ktoś jedzie?",
-      commentary: "Znak A-7 to obowiązek ustąpienia pierwszeństwa, a nie zatrzymania. Jeśli drogą z pierwszeństwem nikt nie jedzie albo pojazdy są daleko, przejeżdżasz bez zatrzymania. Bezwzględne zatrzymanie nakazuje dopiero znak „stop”.",
+      watch:
+        "Jaki znak stoi przy wjeździe i czy na drodze poprzecznej ktoś jedzie?",
+      commentary:
+        "Znak A-7 to obowiązek ustąpienia pierwszeństwa, a nie zatrzymania. Jeśli drogą z pierwszeństwem nikt nie jedzie albo pojazdy są daleko, przejeżdżasz bez zatrzymania. Bezwzględne zatrzymanie nakazuje dopiero znak „stop”.",
       law: [sign("A-7", "ustąp pierwszeństwa")],
     },
     {
       question: 8400,
       watch: "Porównaj ten znak z poprzednim przykładem.",
-      commentary: "To znak B-20 „stop”. Zatrzymujesz się zawsze, nawet przy pustej drodze.",
+      commentary:
+        "To znak B-20 „stop”. Zatrzymujesz się zawsze, nawet przy pustej drodze.",
       law: [sign("B-20", "stop")],
     },
     {
       question: 8614,
       watch: "Przyjrzyj się tabliczce pod znakiem: gdzie biegnie gruba linia?",
-      commentary: "Gruba linia na tabliczce skręca w lewo, więc droga z pierwszeństwem skręca w lewo. Jadąc nią dalej, zmieniasz kierunek jazdy i włączasz lewy kierunkowskaz, choć nadal masz pierwszeństwo.",
+      commentary:
+        "Gruba linia na tabliczce skręca w lewo, więc droga z pierwszeństwem skręca w lewo. Jadąc nią dalej, zmieniasz kierunek jazdy i włączasz lewy kierunkowskaz, choć nadal masz pierwszeństwo.",
       law: [art("22", "5")],
     },
   ],

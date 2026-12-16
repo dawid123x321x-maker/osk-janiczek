@@ -54,11 +54,11 @@ export default function LearnPage() {
         </span>
         <span className="min-w-0">
           <span className="block font-display text-[22px] font-extrabold text-navy-950">
-            Sytuacje drogowe
+            Kurs teorii
           </span>
           <span className="mt-1 block text-[15px] text-slate-600">
-            Lekcje ze schematami i filmami z egzaminu: pierwszeństwo,
-            skrzyżowania, rondo
+            Cały program teorii kategorii B: znaki, pierwszeństwo, manewry,
+            pierwsza pomoc i więcej, ze schematami i filmami z egzaminu
           </span>
         </span>
         <span className="ml-auto hidden text-[22px] text-navy-700 transition group-hover:translate-x-1 sm:block">

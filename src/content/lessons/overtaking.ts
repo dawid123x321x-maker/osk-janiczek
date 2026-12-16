@@ -97,7 +97,12 @@ export const overtaking: Lesson = {
             lanes: ["down", "up"],
             vehicles: [
               { at: { lane: 1, y: 150 }, kind: "truck" },
-              { at: { lane: 1, y: 262 }, you: true, move: "overtake", blink: "left" },
+              {
+                at: { lane: 1, y: 262 },
+                you: true,
+                move: "overtake",
+                blink: "left",
+              },
               { at: { lane: 0, y: 26 } },
             ],
           },
@@ -136,25 +141,30 @@ export const overtaking: Lesson = {
     {
       question: 1090,
       watch: "Zanim odpowiesz, popatrz w lusterko.",
-      commentary: "W lusterku widać, że kierujący za Tobą już wyprzedza. Gdybyś teraz zjechał na lewy pas, zajechałbyś mu drogę. Dlatego jednym z obowiązkowych sprawdzeń jest to, czy ktoś z tyłu nie rozpoczął wyprzedzania.",
+      commentary:
+        "W lusterku widać, że kierujący za Tobą już wyprzedza. Gdybyś teraz zjechał na lewy pas, zajechałbyś mu drogę. Dlatego jednym z obowiązkowych sprawdzeń jest to, czy ktoś z tyłu nie rozpoczął wyprzedzania.",
       law: [art("24", "1")],
     },
     {
       question: 13500,
       watch: "Jaki znak stoi przy drodze?",
-      commentary: "Znak ostrzega o niebezpiecznym zakręcie. Na zakręcie oznaczonym znakami ostrzegawczymi nie wolno wyprzedzać pojazdu silnikowego. Szczególna ostrożność tego zakazu nie znosi.",
+      commentary:
+        "Znak ostrzega o niebezpiecznym zakręcie. Na zakręcie oznaczonym znakami ostrzegawczymi nie wolno wyprzedzać pojazdu silnikowego. Szczególna ostrożność tego zakazu nie znosi.",
       law: [art("24", "7")],
     },
     {
       question: 13663,
-      watch: "Ile pasów jest w Twoim kierunku i gdzie jesteś: w mieście czy poza nim?",
-      commentary: "W obszarze zabudowanym, przy co najmniej dwóch pasach w Twoim kierunku, wolno wyprzedzić z prawej pojazd jadący lewym pasem.",
+      watch:
+        "Ile pasów jest w Twoim kierunku i gdzie jesteś: w mieście czy poza nim?",
+      commentary:
+        "W obszarze zabudowanym, przy co najmniej dwóch pasach w Twoim kierunku, wolno wyprzedzić z prawej pojazd jadący lewym pasem.",
       law: [art("24", "10")],
     },
     {
       question: 3563,
       watch: "Wyobraź sobie, że to Ciebie wyprzedzają.",
-      commentary: "Wyprzedzanemu nie wolno przyspieszać w czasie wyprzedzania ani zaraz po nim. Przyspieszając, wydłużasz manewr i narażasz wyprzedzającego na czołowe zderzenie.",
+      commentary:
+        "Wyprzedzanemu nie wolno przyspieszać w czasie wyprzedzania ani zaraz po nim. Przyspieszając, wydłużasz manewr i narażasz wyprzedzającego na czołowe zderzenie.",
       law: [art("24", "6")],
     },
   ],

@@ -89,7 +89,8 @@ export const trafficLights: Lesson = {
         },
         {
           kind: "rule",
-          title: "Sygnalizator kierunkowy (S-3): zielona strzałka w kształcie światła",
+          title:
+            "Sygnalizator kierunkowy (S-3): zielona strzałka w kształcie światła",
           text: "To osobny sygnalizator, w którym samo światło ma kształt strzałki. Jego zielone oznacza, że jadąc we wskazanym kierunku, nie masz kolizji z nikim. Nie musisz się zatrzymywać.",
           law: [reg("§ 97 ust. 3")],
         },
@@ -181,25 +182,32 @@ export const trafficLights: Lesson = {
     {
       question: 6123,
       watch: "Popatrz na sygnalizator: co świeci obok czerwonego?",
-      commentary: "Zielona strzałka przy czerwonym pozwala skręcić w prawo, ale nie od razu. Najpierw musisz się zatrzymać przed sygnalizatorem, rozejrzeć i skręcić tylko wtedy, gdy nikomu nie utrudnisz ruchu.",
+      commentary:
+        "Zielona strzałka przy czerwonym pozwala skręcić w prawo, ale nie od razu. Najpierw musisz się zatrzymać przed sygnalizatorem, rozejrzeć i skręcić tylko wtedy, gdy nikomu nie utrudnisz ruchu.",
       law: [reg("§ 96 ust. 1 i 3")],
     },
     {
       question: 7319,
-      watch: "Sprawdź, czy zielone ma kształt strzałki, czy jest zwykłym okrągłym światłem.",
-      commentary: "To zwykłe zielone światło. Pozwala wjechać, ale nie gwarantuje, że nikt nie przetnie Ci drogi. Skręcając w lewo, ustępujesz jadącym z przeciwka i pieszym. Bezkolizyjny skręt oznacza dopiero zielona strzałka sygnalizatora kierunkowego.",
+      watch:
+        "Sprawdź, czy zielone ma kształt strzałki, czy jest zwykłym okrągłym światłem.",
+      commentary:
+        "To zwykłe zielone światło. Pozwala wjechać, ale nie gwarantuje, że nikt nie przetnie Ci drogi. Skręcając w lewo, ustępujesz jadącym z przeciwka i pieszym. Bezkolizyjny skręt oznacza dopiero zielona strzałka sygnalizatora kierunkowego.",
       law: [art("25", "1"), reg("§ 97 ust. 3")],
     },
     {
       question: 6082,
-      watch: "Gdzie stoi policjant i jak jest do Ciebie zwrócony? Jakie światło świeci?",
-      commentary: "Policjant stoi do Ciebie bokiem, a to oznacza zezwolenie na wjazd. Jego polecenia są ważniejsze od sygnalizacji, więc czerwone światło Cię nie zatrzymuje.",
+      watch:
+        "Gdzie stoi policjant i jak jest do Ciebie zwrócony? Jakie światło świeci?",
+      commentary:
+        "Policjant stoi do Ciebie bokiem, a to oznacza zezwolenie na wjazd. Jego polecenia są ważniejsze od sygnalizacji, więc czerwone światło Cię nie zatrzymuje.",
       law: [reg("§ 108 ust. 2"), art("5", "2")],
     },
     {
       question: 6120,
-      watch: "Zwróć uwagę, jak blisko sygnalizatora jesteś, gdy zapala się żółte.",
-      commentary: "Żółte zabrania wjazdu, z jednym wyjątkiem. Jeśli jesteś tak blisko, że zatrzymanie wymagałoby gwałtownego hamowania, możesz przejechać. Gwałtowne hamowanie tuż przed linią grozi najechaniem przez jadącego za Tobą.",
+      watch:
+        "Zwróć uwagę, jak blisko sygnalizatora jesteś, gdy zapala się żółte.",
+      commentary:
+        "Żółte zabrania wjazdu, z jednym wyjątkiem. Jeśli jesteś tak blisko, że zatrzymanie wymagałoby gwałtownego hamowania, możesz przejechać. Gwałtowne hamowanie tuż przed linią grozi najechaniem przez jadącego za Tobą.",
       law: [reg("§ 95 ust. 1 pkt 2")],
     },
   ],

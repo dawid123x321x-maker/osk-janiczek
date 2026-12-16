@@ -137,25 +137,35 @@ export const railway: Lesson = {
     {
       question: 2458,
       watch: "Co dzieje się z półzaporami po zgaśnięciu czerwonego światła?",
-      commentary: "Czerwone światło już nie świeci, ale półzapory jeszcze się podnoszą. Dopóki podnoszenie się nie skończy, wjazd na przejazd jest zabroniony. Zapory mogą zacząć opadać ponownie, bo nadjeżdża kolejny pociąg.",
+      commentary:
+        "Czerwone światło już nie świeci, ale półzapory jeszcze się podnoszą. Dopóki podnoszenie się nie skończy, wjazd na przejazd jest zabroniony. Zapory mogą zacząć opadać ponownie, bo nadjeżdża kolejny pociąg.",
       law: [art("28", "3", " pkt 1")],
     },
     {
       question: 6283,
       watch: "Czy widać pociąg? Czy to coś zmienia?",
-      commentary: "Objeżdżanie opuszczonych zapór lub półzapór jest zabronione zawsze, bez względu na to, czy widzisz pociąg. Upewnienie się, że nic nie jedzie, tego zakazu nie znosi.",
+      commentary:
+        "Objeżdżanie opuszczonych zapór lub półzapór jest zabronione zawsze, bez względu na to, czy widzisz pociąg. Upewnienie się, że nic nie jedzie, tego zakazu nie znosi.",
       law: [art("28", "3", " pkt 1")],
     },
     {
       question: 3661,
       watch: "Jaki znak stoi przed torami? Czy są zapory?",
-      commentary: "To krzyż św. Andrzeja przed przejazdem bez zapór. Wyznacza miejsce, w którym zatrzymujesz się, gdy jedzie pociąg. Nie nakazuje zatrzymania za każdym razem, to robi tylko znak „stop”.",
-      law: [reg("§ 78 ust. 5"), sign("G-4", "krzyż św. Andrzeja przed przejazdem kolejowym wielotorowym")],
+      commentary:
+        "To krzyż św. Andrzeja przed przejazdem bez zapór. Wyznacza miejsce, w którym zatrzymujesz się, gdy jedzie pociąg. Nie nakazuje zatrzymania za każdym razem, to robi tylko znak „stop”.",
+      law: [
+        reg("§ 78 ust. 5"),
+        sign(
+          "G-4",
+          "krzyż św. Andrzeja przed przejazdem kolejowym wielotorowym",
+        ),
+      ],
     },
     {
       question: 2475,
       watch: "Silnik nie zapala, a auta nie da się zepchnąć z torów.",
-      commentary: "Przepis wymaga najpierw usunięcia auta z przejazdu. Skoro to niemożliwe, Twoim obowiązkiem jest ostrzec kierującego pojazdem szynowym o niebezpieczeństwie.",
+      commentary:
+        "Przepis wymaga najpierw usunięcia auta z przejazdu. Skoro to niemożliwe, Twoim obowiązkiem jest ostrzec kierującego pojazdem szynowym o niebezpieczeństwie.",
       law: [art("28", "4")],
     },
   ],

@@ -101,7 +101,11 @@ export const emergency: Lesson = {
               { at: { lane: 1, y: 80, dx: 9 } },
               { at: { lane: 0, y: 130, dx: -9 }, you: true },
               { at: { lane: 1, y: 140, dx: 9 } },
-              { at: { lane: 0, y: 260, dx: 18 }, kind: "emergency", move: "straight" },
+              {
+                at: { lane: 0, y: 260, dx: 18 },
+                kind: "emergency",
+                move: "straight",
+              },
             ],
           },
           text: "Stoisz w korku na lewym pasie. Słyszysz syrenę z tyłu, więc zjeżdżasz jak najbliżej lewej krawędzi. Auta z prawego pasa zjeżdżają w prawo. Karetka jedzie środkiem.",
@@ -119,7 +123,11 @@ export const emergency: Lesson = {
               { at: { lane: 0, y: 150, dx: -9 } },
               { at: { lane: 1, y: 160, dx: 9 }, you: true },
               { at: { lane: 2, y: 155, dx: 9 } },
-              { at: { lane: 0, y: 270, dx: 18 }, kind: "emergency", move: "straight" },
+              {
+                at: { lane: 0, y: 270, dx: 18 },
+                kind: "emergency",
+                move: "straight",
+              },
             ],
           },
           text: "Na trzech pasach w lewo zjeżdża tylko skrajny lewy pas. Ty jedziesz środkowym, więc zjeżdżasz w prawo, razem z prawym pasem. Korytarz powstaje między lewym a środkowym pasem.",
@@ -131,25 +139,29 @@ export const emergency: Lesson = {
     {
       question: 7139,
       watch: "Kto skręca w lewo i kto ma pierwszeństwo?",
-      commentary: "Jedziesz prosto i normalnie miałbyś pierwszeństwo przed skręcającym w lewo. Pojazd uprzywilejowany z włączonymi sygnałami musisz jednak przepuścić, w razie potrzeby zatrzymując się.",
+      commentary:
+        "Jedziesz prosto i normalnie miałbyś pierwszeństwo przed skręcającym w lewo. Pojazd uprzywilejowany z włączonymi sygnałami musisz jednak przepuścić, w razie potrzeby zatrzymując się.",
       law: [art("9", "1")],
     },
     {
       question: 10719,
       watch: "Którym pasem jedzie biały samochód i w którą stronę zjeżdża?",
-      commentary: "Przy dwóch pasach w jednym kierunku auta z lewego pasa zjeżdżają do lewej krawędzi, a z prawego do prawej. Biały samochód z lewego pasa zachowuje się więc prawidłowo.",
+      commentary:
+        "Przy dwóch pasach w jednym kierunku auta z lewego pasa zjeżdżają do lewej krawędzi, a z prawego do prawej. Biały samochód z lewego pasa zachowuje się więc prawidłowo.",
       law: [art("9", "2", " pkt 1")],
     },
     {
       question: 2455,
       watch: "Kto leży na drodze i czy ktoś mu pomaga?",
-      commentary: "Osoba leżąca na drodze może być w niebezpieczeństwie. Masz obowiązek się zatrzymać i udzielić pomocy, choćby przez wezwanie służb. Odjechanie to nieudzielenie pomocy.",
+      commentary:
+        "Osoba leżąca na drodze może być w niebezpieczeństwie. Masz obowiązek się zatrzymać i udzielić pomocy, choćby przez wezwanie służb. Odjechanie to nieudzielenie pomocy.",
       law: [kk],
     },
     {
       question: 6294,
       watch: "Czy w wypadku są ranni?",
-      commentary: "Gdy są ranni, nie przestawiasz aut, nawet jeśli tamują ruch. Ich położenie pomaga ustalić przebieg wypadku. Auto usuwasz tylko po zdarzeniu bez rannych i zabitych.",
+      commentary:
+        "Gdy są ranni, nie przestawiasz aut, nawet jeśli tamują ruch. Ich położenie pomaga ustalić przebieg wypadku. Auto usuwasz tylko po zdarzeniu bez rannych i zabitych.",
       law: [art("44", "1", " pkt 3"), art("44", "2", " pkt 2")],
     },
   ],

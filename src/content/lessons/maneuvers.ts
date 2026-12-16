@@ -85,7 +85,13 @@ export const maneuvers: Lesson = {
             laneEndY: 150,
             vehicles: [
               { at: { lane: 1, y: 34 }, order: 1 },
-              { at: { lane: 0, y: 160 }, you: true, move: "merge-right", order: 2, blink: "right" },
+              {
+                at: { lane: 0, y: 160 },
+                you: true,
+                move: "merge-right",
+                order: 2,
+                blink: "right",
+              },
               { at: { lane: 1, y: 150 }, order: 3 },
               { at: { lane: 0, y: 225 }, order: 4 },
               { at: { lane: 1, y: 225 }, order: 5 },
@@ -101,7 +107,13 @@ export const maneuvers: Lesson = {
             lanes: ["down", "up"],
             shoulder: true,
             vehicles: [
-              { at: { lane: 2, y: 150 }, you: true, move: "merge-left", blink: "left", order: 2 },
+              {
+                at: { lane: 2, y: 150 },
+                you: true,
+                move: "merge-left",
+                blink: "left",
+                order: 2,
+              },
               { at: { lane: 1, y: 275 }, move: "straight", order: 1 },
             ],
           },
@@ -125,25 +137,29 @@ export const maneuvers: Lesson = {
     {
       question: 7336,
       watch: "Skąd wyjeżdżasz? Spójrz na znaki przy wyjeździe.",
-      commentary: "Wyjazd z drogi wewnętrznej lub strefy zamieszkania na drogę poprzeczną to włączanie się do ruchu. Ustępujesz pierwszeństwa wszystkim, niezależnie od tego, z której strony jadą.",
+      commentary:
+        "Wyjazd z drogi wewnętrznej lub strefy zamieszkania na drogę poprzeczną to włączanie się do ruchu. Ustępujesz pierwszeństwa wszystkim, niezależnie od tego, z której strony jadą.",
       law: [art("17", "1", " pkt 1"), art("17", "2")],
     },
     {
       question: 10716,
       watch: "Który pas się kończy i jak szybko jedzie ruch?",
-      commentary: "Twój pas zanika, a ruch jest mocno zwolniony. Kierujący na prawym pasie bezpośrednio przed miejscem zanikania ma obowiązek wpuścić jeden pojazd z Twojego pasa.",
+      commentary:
+        "Twój pas zanika, a ruch jest mocno zwolniony. Kierujący na prawym pasie bezpośrednio przed miejscem zanikania ma obowiązek wpuścić jeden pojazd z Twojego pasa.",
       law: [art("22", "4a")],
     },
     {
       question: 8440,
       watch: "Z którego pasa chcesz zawrócić?",
-      commentary: "Zawracanie to skręt o 180 stopni w lewo. Wykonujesz je z lewego pasa, który pozwala skręcić w lewo, a nie z prawego. Z prawego pasa przecinałbyś tor jazdy aut obok.",
+      commentary:
+        "Zawracanie to skręt o 180 stopni w lewo. Wykonujesz je z lewego pasa, który pozwala skręcić w lewo, a nie z prawego. Z prawego pasa przecinałbyś tor jazdy aut obok.",
       law: [art("22", "2", " pkt 2")],
     },
     {
       question: 6199,
       watch: "Na jakiej drodze jesteś?",
-      commentary: "Na drodze jednokierunkowej nie wolno zawracać, ale cofać wolno, z zachowaniem szczególnej ostrożności. Zakaz cofania dotyczy tunelu, mostu, wiaduktu, autostrady i drogi ekspresowej.",
+      commentary:
+        "Na drodze jednokierunkowej nie wolno zawracać, ale cofać wolno, z zachowaniem szczególnej ostrożności. Zakaz cofania dotyczy tunelu, mostu, wiaduktu, autostrady i drogi ekspresowej.",
       law: [art("23", "2"), art("22", "6", " pkt 1")],
     },
   ],

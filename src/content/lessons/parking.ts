@@ -56,7 +56,10 @@ export const parking: Lesson = {
           kind: "rule",
           title: "Inne miejsca",
           text: "W tunelu, na moście i wiadukcie. Na jezdni i poboczu obok linii ciągłej wyznaczającej krawędź jezdni. Na pasie między jezdniami. Na powierzchni wyłączonej z ruchu. Przy lewej krawędzi jezdni, chyba że jesteś w obszarze zabudowanym na drodze jednokierunkowej lub na jezdni dwukierunkowej o małym ruchu.",
-          law: [art("49", "1", " pkt 3, 5, 7 i 8"), sign("P-21", "powierzchnia wyłączona")],
+          law: [
+            art("49", "1", " pkt 3, 5, 7 i 8"),
+            sign("P-21", "powierzchnia wyłączona"),
+          ],
         },
         {
           kind: "rule",
@@ -74,7 +77,11 @@ export const parking: Lesson = {
           kind: "rule",
           title: "Zanim odejdziesz od auta",
           text: "Otwierasz drzwi i wysiadasz dopiero, gdy nie stworzysz zagrożenia. Nie oddalasz się od auta z pracującym silnikiem. Zabezpieczasz auto przed uruchomieniem przez obcą osobę: kluczyk zabierasz, drzwi zamykasz. W obszarze zabudowanym na postoju wyłączasz silnik.",
-          law: [art("45", "1", " pkt 3"), art("60", "2", " pkt 1 i 3"), art("46", "5")],
+          law: [
+            art("45", "1", " pkt 3"),
+            art("60", "2", " pkt 1 i 3"),
+            art("46", "5"),
+          ],
         },
         {
           kind: "rule",
@@ -142,25 +149,29 @@ export const parking: Lesson = {
     {
       question: 7374,
       watch: "Jak daleko jest znak przystanku?",
-      commentary: "Zatrzymanie jest zabronione bliżej niż 15 m od słupka lub tablicy przystanku. 11 m to za blisko, a zakaz obejmuje też chodnik.",
+      commentary:
+        "Zatrzymanie jest zabronione bliżej niż 15 m od słupka lub tablicy przystanku. 11 m to za blisko, a zakaz obejmuje też chodnik.",
       law: [art("49", "1", " pkt 9")],
     },
     {
       question: 1462,
       watch: "Jaką linią pobocze jest oddzielone od jezdni?",
-      commentary: "Linia ciągła wyznacza krawędź jezdni. Obok niej nie wolno się zatrzymać ani na jezdni, ani na poboczu. Przy linii przerywanej na poboczu zatrzymać się wolno.",
+      commentary:
+        "Linia ciągła wyznacza krawędź jezdni. Obok niej nie wolno się zatrzymać ani na jezdni, ani na poboczu. Przy linii przerywanej na poboczu zatrzymać się wolno.",
       law: [art("49", "1", " pkt 5")],
     },
     {
       question: 7383,
       watch: "Ile ruchu jest na tej ulicy?",
-      commentary: "W obszarze zabudowanym na jezdni dwukierunkowej o małym ruchu wolno zatrzymać się i parkować przy lewej krawędzi. Poza obszarem zabudowanym albo na ruchliwej jezdni byłoby to zabronione.",
+      commentary:
+        "W obszarze zabudowanym na jezdni dwukierunkowej o małym ruchu wolno zatrzymać się i parkować przy lewej krawędzi. Poza obszarem zabudowanym albo na ruchliwej jezdni byłoby to zabronione.",
       law: [art("49", "1", " pkt 7")],
     },
     {
       question: 4454,
       watch: "Co kierujący zostawił w aucie?",
-      commentary: "Kluczyk w stacyjce i otwarte drzwi to brak zabezpieczenia przed uruchomieniem auta przez obcą osobę. Na postoju zabierasz kluczyk i zamykasz auto.",
+      commentary:
+        "Kluczyk w stacyjce i otwarte drzwi to brak zabezpieczenia przed uruchomieniem auta przez obcą osobę. Na postoju zabierasz kluczyk i zamykasz auto.",
       law: [art("46", "5")],
     },
   ],

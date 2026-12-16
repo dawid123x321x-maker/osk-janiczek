@@ -125,25 +125,30 @@ export const rondo: Lesson = {
     {
       question: 1163,
       watch: "Wypatrz znaki przy wjeździe na rondo i pojazdy na jezdni ronda.",
-      commentary: "Przy wjeździe stoją znaki A-7 i C-12. To, że chcesz jechać na wprost, nic nie zmienia. Ustępujesz pojazdom, które są już na rondzie, czyli nadjeżdżającym z lewej.",
+      commentary:
+        "Przy wjeździe stoją znaki A-7 i C-12. To, że chcesz jechać na wprost, nic nie zmienia. Ustępujesz pojazdom, które są już na rondzie, czyli nadjeżdżającym z lewej.",
       law: [sign("C-12", "ruch okrężny"), sign("A-7", "ustąp pierwszeństwa")],
     },
     {
       question: 4458,
-      watch: "Zamierzasz zjechać pierwszym wylotem w prawo. Czy to zwalnia z ustępowania?",
-      commentary: "Nie zwalnia. Nawet jeśli od razu zjeżdżasz w prawo, przez chwilę jesteś na jezdni ronda. Przy znakach A-7 i C-12 ustępujesz pojazdom jadącym po rondzie z lewej.",
+      watch:
+        "Zamierzasz zjechać pierwszym wylotem w prawo. Czy to zwalnia z ustępowania?",
+      commentary:
+        "Nie zwalnia. Nawet jeśli od razu zjeżdżasz w prawo, przez chwilę jesteś na jezdni ronda. Przy znakach A-7 i C-12 ustępujesz pojazdom jadącym po rondzie z lewej.",
       law: [sign("A-7", "ustąp pierwszeństwa")],
     },
     {
       question: 7271,
       watch: "W którą stronę wskazują strzałki na znaku nakazu?",
-      commentary: "Znak C-12 nakazuje jechać dookoła wyspy w kierunku strzałek. Jazda w przeciwną stronę jest zabroniona, nawet na krótkim odcinku i nawet gdy w ten sposób szybciej dojechałbyś do wylotu.",
+      commentary:
+        "Znak C-12 nakazuje jechać dookoła wyspy w kierunku strzałek. Jazda w przeciwną stronę jest zabroniona, nawet na krótkim odcinku i nawet gdy w ten sposób szybciej dojechałbyś do wylotu.",
       law: [sign("C-12", "ruch okrężny")],
     },
     {
       question: 13509,
       watch: "Jakie skrzyżowanie jest przed Tobą?",
-      commentary: "Przed Tobą rondo. Zakaz wyprzedzania na skrzyżowaniu nie dotyczy skrzyżowań o ruchu okrężnym, więc zachowując szczególną ostrożność, możesz wyprzedzać.",
+      commentary:
+        "Przed Tobą rondo. Zakaz wyprzedzania na skrzyżowaniu nie dotyczy skrzyżowań o ruchu okrężnym, więc zachowując szczególną ostrożność, możesz wyprzedzać.",
       law: [art("24", "7", " pkt 3")],
     },
   ],

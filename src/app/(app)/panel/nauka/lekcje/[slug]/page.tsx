@@ -67,7 +67,7 @@ export default async function LessonPage({
         href="/panel/nauka/lekcje"
         className="text-[14px] font-semibold text-navy-700 hover:text-navy-950"
       >
-        ← Sytuacje drogowe
+        ← Kurs teorii
       </Link>
 
       <header className="space-y-5">

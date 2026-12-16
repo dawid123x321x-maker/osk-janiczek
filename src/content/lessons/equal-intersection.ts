@@ -109,26 +109,32 @@ export const equalIntersection: Lesson = {
   examples: [
     {
       question: 1337,
-      watch: "Sprawdź, czy przed skrzyżowaniem stoi jakikolwiek znak pierwszeństwa, i skąd nadjeżdża drugi samochód.",
-      commentary: "Przed skrzyżowaniem nie ma znaków ustalających pierwszeństwo, więc działa zasada prawej ręki. Samochód nadjeżdża z prawej, a Ty jedziesz prosto. Jazda na wprost nie daje pierwszeństwa, więc go przepuszczasz.",
+      watch:
+        "Sprawdź, czy przed skrzyżowaniem stoi jakikolwiek znak pierwszeństwa, i skąd nadjeżdża drugi samochód.",
+      commentary:
+        "Przed skrzyżowaniem nie ma znaków ustalających pierwszeństwo, więc działa zasada prawej ręki. Samochód nadjeżdża z prawej, a Ty jedziesz prosto. Jazda na wprost nie daje pierwszeństwa, więc go przepuszczasz.",
       law: [art("25", "1")],
     },
     {
       question: 2921,
       watch: "Zwróć uwagę, z której strony jest drugi pojazd i dokąd skręcasz.",
-      commentary: "Wielu kursantów odpowiada tu „nie”, bo kojarzy skręt w lewo z ustępowaniem. Ale pojazd nadjeżdża z lewej, czyli Ty jesteś po jego prawej stronie. To on musi Ci ustąpić.",
+      commentary:
+        "Wielu kursantów odpowiada tu „nie”, bo kojarzy skręt w lewo z ustępowaniem. Ale pojazd nadjeżdża z lewej, czyli Ty jesteś po jego prawej stronie. To on musi Ci ustąpić.",
       law: [art("25", "1")],
     },
     {
       question: 1148,
       watch: "Obserwuj tramwaj z naprzeciwka i jego kierunkowskaz.",
-      commentary: "Samochodowi skręcającemu w lewo nie musiałbyś ustępować, bo jedziesz prosto. Tramwaj na skrzyżowaniu równorzędnym ma jednak pierwszeństwo zawsze, także gdy skręca w lewo przed Tobą.",
+      commentary:
+        "Samochodowi skręcającemu w lewo nie musiałbyś ustępować, bo jedziesz prosto. Tramwaj na skrzyżowaniu równorzędnym ma jednak pierwszeństwo zawsze, także gdy skręca w lewo przed Tobą.",
       law: [art("25", "2")],
     },
     {
       question: 14060,
-      watch: "To nie jest skrzyżowanie, tylko parking. Popatrz, gdzie przecinają się tory jazdy.",
-      commentary: "Zasada prawej ręki obowiązuje też poza skrzyżowaniem, wszędzie tam, gdzie kierunki ruchu się przecinają, np. na parkingu albo placu. Kierujący ustępuje temu, kto jest po jego prawej stronie.",
+      watch:
+        "To nie jest skrzyżowanie, tylko parking. Popatrz, gdzie przecinają się tory jazdy.",
+      commentary:
+        "Zasada prawej ręki obowiązuje też poza skrzyżowaniem, wszędzie tam, gdzie kierunki ruchu się przecinają, np. na parkingu albo placu. Kierujący ustępuje temu, kto jest po jego prawej stronie.",
       law: [art("25", "3")],
     },
   ],

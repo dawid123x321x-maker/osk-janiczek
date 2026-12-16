@@ -49,7 +49,8 @@ export const pedestrians: Lesson = {
       blocks: [
         {
           kind: "rule",
-          title: "Skręcając, przepuszczasz pieszych na drodze, w którą wjeżdżasz",
+          title:
+            "Skręcając, przepuszczasz pieszych na drodze, w którą wjeżdżasz",
           text: "Skręcając w drogę poprzeczną, w prawo albo w lewo, ustępujesz pierwszeństwa pieszym, którzy przechodzą przez jezdnię tej drogi. Także przy zielonym świetle.",
           law: [art("26", "2")],
         },
@@ -96,7 +97,9 @@ export const pedestrians: Lesson = {
             layout: "cross",
             crossings: ["E"],
             walkers: [{ at: "E", offset: -1, order: 1 }],
-            vehicles: [{ at: "S", you: true, move: "right", order: 2, blink: "right" }],
+            vehicles: [
+              { at: "S", you: true, move: "right", order: 2, blink: "right" },
+            ],
           },
           text: "Skręcasz w prawo, a pieszy przechodzi przez jezdnię, w którą wjeżdżasz. Przepuszczasz go, nawet jeśli nie ma tu znaków ani świateł.",
         },
@@ -122,25 +125,31 @@ export const pedestrians: Lesson = {
     {
       question: 7221,
       watch: "Dlaczego samochód przed Tobą stanął?",
-      commentary: "Samochód zatrzymał się, żeby przepuścić pieszego. Ominięcie go jest zabronione, bo zasłania Ci pieszego, który może wyjść prosto przed Twoje auto. Zatrzymujesz się i czekasz.",
+      commentary:
+        "Samochód zatrzymał się, żeby przepuścić pieszego. Ominięcie go jest zabronione, bo zasłania Ci pieszego, który może wyjść prosto przed Twoje auto. Zatrzymujesz się i czekasz.",
       law: [art("26", "3")],
     },
     {
       question: 6121,
-      watch: "Gdzie idzie pieszy: wzdłuż drogi czy przez jezdnię, w którą skręcasz?",
-      commentary: "Pieszy przechodzi przez jezdnię drogi, w którą skręcasz. Skręcając w drogę poprzeczną, ustępujesz mu pierwszeństwa.",
+      watch:
+        "Gdzie idzie pieszy: wzdłuż drogi czy przez jezdnię, w którą skręcasz?",
+      commentary:
+        "Pieszy przechodzi przez jezdnię drogi, w którą skręcasz. Skręcając w drogę poprzeczną, ustępujesz mu pierwszeństwa.",
       law: [art("26", "2")],
     },
     {
       question: 10475,
       watch: "Czy ktoś jest na przejściu albo na nie wchodzi?",
-      commentary: "Przed przejściem zawsze zachowujesz szczególną ostrożność i zwalniasz, ale zatrzymujesz się tylko wtedy, gdy trzeba przepuścić pieszego. Zatrzymanie przy pustym przejściu może zaskoczyć jadących za Tobą.",
+      commentary:
+        "Przed przejściem zawsze zachowujesz szczególną ostrożność i zwalniasz, ale zatrzymujesz się tylko wtedy, gdy trzeba przepuścić pieszego. Zatrzymanie przy pustym przejściu może zaskoczyć jadących za Tobą.",
       law: [art("26", "1")],
     },
     {
       question: 2395,
-      watch: "Popatrz na tramwaj i przystanek: czy jest tam wysepka dla pasażerów?",
-      commentary: "Tramwaj stoi na przystanku bez wysepki, więc piesi idą do niego przez jezdnię. Musisz się zatrzymać i poczekać, aż swobodnie przejdą. Powolna jazda obok nie wystarczy.",
+      watch:
+        "Popatrz na tramwaj i przystanek: czy jest tam wysepka dla pasażerów?",
+      commentary:
+        "Tramwaj stoi na przystanku bez wysepki, więc piesi idą do niego przez jezdnię. Musisz się zatrzymać i poczekać, aż swobodnie przejdą. Powolna jazda obok nie wystarczy.",
       law: [art("26", "6")],
     },
   ],

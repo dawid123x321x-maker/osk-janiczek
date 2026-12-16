@@ -77,25 +77,29 @@ export const vehicleLights: Lesson = {
     {
       question: 3544,
       watch: "Jaka jest pora dnia?",
-      commentary: "Jest noc, a powietrze przejrzyste. Światła do jazdy dziennej wolno używać tylko od świtu do zmierzchu, więc teraz musisz włączyć mijania.",
+      commentary:
+        "Jest noc, a powietrze przejrzyste. Światła do jazdy dziennej wolno używać tylko od świtu do zmierzchu, więc teraz musisz włączyć mijania.",
       law: [art("51", "1"), art("51", "2")],
     },
     {
       question: 6213,
       watch: "Co pojawia się z przeciwka?",
-      commentary: "Nadjeżdża samochód. Światła drogowe oślepiłyby jego kierowcę, więc przełączasz je na mijania. Po wyminięciu, jeśli droga jest nieoświetlona, możesz wrócić do drogowych.",
+      commentary:
+        "Nadjeżdża samochód. Światła drogowe oślepiłyby jego kierowcę, więc przełączasz je na mijania. Po wyminięciu, jeśli droga jest nieoświetlona, możesz wrócić do drogowych.",
       law: [art("51", "3")],
     },
     {
       question: 1558,
       watch: "Jaka jest pogoda i czy droga jest kręta?",
-      commentary: "Powietrze jest przejrzyste, a droga nie jest oznaczona jako kręta. W takich warunkach przednich świateł przeciwmgłowych nie wolno używać.",
+      commentary:
+        "Powietrze jest przejrzyste, a droga nie jest oznaczona jako kręta. W takich warunkach przednich świateł przeciwmgłowych nie wolno używać.",
       law: [art("30", "1"), art("51", "5")],
     },
     {
       question: 7466,
       watch: "Jak daleko widać w tej ulewie?",
-      commentary: "Ulewa zmniejsza przejrzystość powietrza. Światła do jazdy dziennej wolno używać tylko przy normalnej przejrzystości, więc włączasz mijania lub przednie przeciwmgłowe.",
+      commentary:
+        "Ulewa zmniejsza przejrzystość powietrza. Światła do jazdy dziennej wolno używać tylko przy normalnej przejrzystości, więc włączasz mijania lub przednie przeciwmgłowe.",
       law: [art("30", "1"), art("51", "2")],
     },
   ],

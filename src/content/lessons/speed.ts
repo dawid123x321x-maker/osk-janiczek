@@ -118,26 +118,31 @@ export const speed: Lesson = {
   examples: [
     {
       question: 6035,
-      watch: "Jaki znak mijasz: zieloną tablicę czy biały znak z sylwetkami domów?",
-      commentary: "Zielona tablica z nazwą miejscowości tylko informuje, gdzie jesteś. Limit 50 km/h zaczyna się dopiero od znaku D-42 „obszar zabudowany”.",
+      watch:
+        "Jaki znak mijasz: zieloną tablicę czy biały znak z sylwetkami domów?",
+      commentary:
+        "Zielona tablica z nazwą miejscowości tylko informuje, gdzie jesteś. Limit 50 km/h zaczyna się dopiero od znaku D-42 „obszar zabudowany”.",
       law: [art("20", "1"), sign("D-42", "obszar zabudowany")],
     },
     {
       question: 4378,
       watch: "Co robi ciągnik z prawej strony?",
-      commentary: "Masz pierwszeństwo, ale ciągnik wyjeżdża tak, jakby nie zamierzał go ustąpić. Zasada ograniczonego zaufania nakazuje w takiej sytuacji zacząć hamować, zamiast liczyć na to, że się zatrzyma.",
+      commentary:
+        "Masz pierwszeństwo, ale ciągnik wyjeżdża tak, jakby nie zamierzał go ustąpić. Zasada ograniczonego zaufania nakazuje w takiej sytuacji zacząć hamować, zamiast liczyć na to, że się zatrzyma.",
       law: [art("4")],
     },
     {
       question: 6352,
       watch: "Jak wygląda nawierzchnia?",
-      commentary: "Na śliskiej nawierzchni koła mają mniejszą przyczepność. Gwałtowne hamowanie może skończyć się poślizgiem, a droga hamowania jest dłuższa. Dlatego zwalniasz wcześniej i zwiększasz odstęp.",
+      commentary:
+        "Na śliskiej nawierzchni koła mają mniejszą przyczepność. Gwałtowne hamowanie może skończyć się poślizgiem, a droga hamowania jest dłuższa. Dlatego zwalniasz wcześniej i zwiększasz odstęp.",
       law: [art("19", "1")],
     },
     {
       question: 1133,
       watch: "Co sygnalizuje autobus na przystanku?",
-      commentary: "Autobus włącza kierunkowskaz, żeby odjechać. W obszarze zabudowanym masz obowiązek zwolnić, a w razie potrzeby zatrzymać się, żeby mógł włączyć się do ruchu.",
+      commentary:
+        "Autobus włącza kierunkowskaz, żeby odjechać. W obszarze zabudowanym masz obowiązek zwolnić, a w razie potrzeby zatrzymać się, żeby mógł włączyć się do ruchu.",
       law: [art("18", "1")],
     },
   ],

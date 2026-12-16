@@ -74,7 +74,13 @@ export const motorway: Lesson = {
           kind: "rule",
           title: "Tunel",
           text: "W tunelu nie wolno się zatrzymywać, cofać ani zawracać, chyba że zatrzymuje Cię korek. Gdy stoisz w korku, zostawiasz co najmniej 5 m do auta przed Tobą. Poza obszarem zabudowanym w tunelu dłuższym niż 500 m samochodem osobowym trzymasz co najmniej 50 m odstępu.",
-          law: [art("49", "1", " pkt 3"), art("23", "2"), art("22", "6"), art("47a"), art("19", "4")],
+          law: [
+            art("49", "1", " pkt 3"),
+            art("23", "2"),
+            art("22", "6"),
+            art("47a"),
+            art("19", "4"),
+          ],
         },
       ],
     },
@@ -137,26 +143,31 @@ export const motorway: Lesson = {
   examples: [
     {
       question: 4155,
-      watch: "Co jest napisane na tablicy nad jezdnią i ile metrów zostało do zjazdu?",
-      commentary: "Tablica 200 m przed pasem wyłączania to ostatni moment, żeby spokojnie przejść na prawy pas. Robisz to z kierunkowskazem, a zwalniasz dopiero na pasie wyłączania.",
+      watch:
+        "Co jest napisane na tablicy nad jezdnią i ile metrów zostało do zjazdu?",
+      commentary:
+        "Tablica 200 m przed pasem wyłączania to ostatni moment, żeby spokojnie przejść na prawy pas. Robisz to z kierunkowskazem, a zwalniasz dopiero na pasie wyłączania.",
       law: [art("22", "5")],
     },
     {
       question: 1452,
       watch: "Ile pasów jest w tunelu i czy coś przed Tobą jedzie?",
-      commentary: "Pusty tunel nie zmienia zasady jazdy blisko prawej krawędzi. Jedziesz prawym pasem, a lewy zostawiasz do wyprzedzania.",
+      commentary:
+        "Pusty tunel nie zmienia zasady jazdy blisko prawej krawędzi. Jedziesz prawym pasem, a lewy zostawiasz do wyprzedzania.",
       law: [art("16", "4")],
     },
     {
       question: 7249,
       watch: "Jaki znak widzisz i ile jezdni ma droga?",
-      commentary: "Znak D-7 oznacza drogę ekspresową. Ta ma jedną jezdnię, więc samochód osobowy może jechać najwyżej 100 km/h. Na dwujezdniowej byłoby to 120 km/h.",
+      commentary:
+        "Znak D-7 oznacza drogę ekspresową. Ta ma jedną jezdnię, więc samochód osobowy może jechać najwyżej 100 km/h. Na dwujezdniowej byłoby to 120 km/h.",
       law: [art("20", "3"), sign("D-7", "droga ekspresowa")],
     },
     {
       question: 6302,
       watch: "Gdzie stoi auto i dlaczego?",
-      commentary: "Na autostradzie postój po wypadku lub awarii sygnalizujesz zawsze: światłami awaryjnymi i trójkątem 100 m za pojazdem. Obowiązek trwa przez cały postój.",
+      commentary:
+        "Na autostradzie postój po wypadku lub awarii sygnalizujesz zawsze: światłami awaryjnymi i trójkątem 100 m za pojazdem. Obowiązek trwa przez cały postój.",
       law: [art("50", "1"), art("50", "2")],
     },
   ],
