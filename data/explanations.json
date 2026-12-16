@@ -3526,5 +3526,425 @@
   "source": "technika jazdy",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 11506,
+  "explanation": "Nie. Zabronione jest holowanie pojazdu, którym kieruje osoba w stanie nietrzeźwości lub po użyciu alkoholu.",
+  "source": "art. 45 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11507,
+  "explanation": "Tak. Leki nasenne i uspokajające spowalniają reakcje, powodują senność i osłabiają koncentrację. To pogarsza zdolność prowadzenia pojazdu.",
+  "source": "art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11510,
+  "explanation": "Tak. Po wypiciu dużej ilości alkoholu wieczorem rano możesz nadal mieć alkohol we krwi. Kierowanie w stanie po użyciu alkoholu jest zabronione.",
+  "source": "art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13535,
+  "explanation": "Nie. Kierującemu każdym pojazdem, także hulajnogą elektryczną, zabrania się korzystania podczas jazdy z telefonu, który trzeba trzymać w ręku.",
+  "source": "art. 45 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1647,
+  "explanation": "Tak. Tramwaj zasłania widok z lewej strony, a obok jest przejazd dla rowerów i przejście dla pieszych. Okoliczności wskazują, że ktoś może nagle wyjechać zza tramwaju, więc trzeba to przewidywać.",
+  "source": "art. 3 ust. 1 i art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2436,
+  "explanation": "Tak. Przed wjechaniem na tory zawsze musisz upewnić się, że nie zbliża się pociąg, także gdy zapory są podniesione.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2440,
+  "explanation": "Tak. Przed przejazdem stoi znak B-20 „stop”. Musisz zatrzymać się przed torami, nawet jeśli nic nie jedzie.",
+  "source": "§ 21 ust. 1 i 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2448,
+  "explanation": "Nie. Za przejazdem stoją pojazdy, więc po drugiej stronie torów nie ma miejsca do kontynuowania jazdy. Nie wolno wtedy wjeżdżać na przejazd.",
+  "source": "art. 28 ust. 3 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Wnioskuję z zatoru za przejazdem na ostatniej klatce."
+ },
+ {
+  "id": 2458,
+  "explanation": "Nie. Nie wolno wjeżdżać na przejazd, dopóki podnoszenie półzapór się nie zakończy, nawet jeśli czerwone światło już zgasło.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2467,
+  "explanation": "Nie. Podniesienie zapór nie zwalnia Cię z obowiązku upewnienia się przed wjechaniem na tory, że nie zbliża się pociąg.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2475,
+  "explanation": "Tak. Jeżeli pojazd unieruchomił się na przejeździe i nie da się go usunąć, musisz ostrzec kierującego pojazdem szynowym o niebezpieczeństwie.",
+  "source": "art. 28 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2478,
+  "explanation": "Tak. Gdy pojazd unieruchomi się na przejeździe, masz obowiązek niezwłocznie usunąć go z torów, na przykład przepychając go.",
+  "source": "art. 28 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2480,
+  "explanation": "Tak. Zbliżając się do przejazdu przez tory tramwajowe, musisz jechać z taką prędkością, aby móc się zatrzymać w bezpiecznym miejscu, gdy nadjeżdża tramwaj.",
+  "source": "art. 28 ust. 2 i 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2482,
+  "explanation": "Tak. Przed wjechaniem na tory tramwajowe musisz upewnić się, że nie zbliża się tramwaj.",
+  "source": "art. 28 ust. 1 i 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2486,
+  "explanation": "Tak. Przed wjechaniem na torowisko tramwajowe musisz upewnić się, że nie zbliża się tramwaj.",
+  "source": "art. 28 ust. 1 i 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3097,
+  "explanation": "Tak. Tramwaj jest jeszcze daleko, a światło pozwala Ci jechać. Możesz skręcić w lewo, jeśli nie zmusisz tramwaju do hamowania, bo pojazd szynowy ma pierwszeństwo.",
+  "source": "art. 25 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić odległość tramwaju na filmie."
+ },
+ {
+  "id": 3364,
+  "explanation": "Nie. Tramwaj jest na tyle daleko, że zdążysz zawrócić, zanim dojedzie do skrzyżowania.",
+  "source": "art. 25 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić odległość tramwaju na filmie."
+ },
+ {
+  "id": 3370,
+  "explanation": "Tak. Tramwaj jest daleko i możesz przejechać przez tory, nie zmuszając go do hamowania. Pamiętaj, że pojazd szynowy ma pierwszeństwo.",
+  "source": "art. 25 ust. 2 i art. 28 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić odległość tramwaju na filmie."
+ },
+ {
+  "id": 3419,
+  "explanation": "Tak. Za przejazdem stoją pojazdy, więc nie ma miejsca do dalszej jazdy. Musisz zatrzymać się przed półzaporą i nie wjeżdżać na tory.",
+  "source": "art. 28 ust. 3 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Wnioskuję z zatoru za przejazdem na ostatniej klatce."
+ },
+ {
+  "id": 3434,
+  "explanation": "Nie. Gdy tramwaj stoi na przystanku bez wysepki, zatrzymujesz się, aby piesi mogli dojść do tramwaju lub na chodnik. Możesz ruszyć, gdy piesi zejdą z jezdni, nie musisz czekać na ruszenie tramwaju.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3540,
+  "explanation": "Nie. Masz zatrzymać pojazd w takim miejscu, aby piesi mogli swobodnie dojść do tramwaju i z niego wyjść. Przepis nie wymaga zatrzymania przed ostatnim wagonem.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić sytuację na filmie, tramwaj jedzie z przeciwka."
+ },
+ {
+  "id": 3546,
+  "explanation": "Nie. Przed Tobą jest przejście dla pieszych, a wyprzedzania na przejściu i bezpośrednio przed nim zabrania się.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, czy powodem jest przejście dla pieszych."
+ },
+ {
+  "id": 3661,
+  "explanation": "Nie. Znak G-4 wyznacza miejsce zatrzymania się w związku z ruchem pociągu. Zatrzymujesz się, gdy zbliża się pociąg, a nie zawsze.",
+  "source": "§ 78 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3664,
+  "explanation": "Tak. Przed wjechaniem na tory zawsze musisz sam upewnić się, że nie zbliża się pojazd szynowy, nawet jeśli jedziesz za innym pojazdem.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3667,
+  "explanation": "Tak. Przed wjechaniem na tory tramwajowe musisz upewnić się, że nie nadjeżdża tramwaj.",
+  "source": "art. 28 ust. 1 i 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4258,
+  "explanation": "Nie. Przed przejazdem stoi znak B-20 „stop”, więc musisz się zatrzymać, nawet jeśli wcześniej sprawdziłeś, że nie nadjeżdża pociąg.",
+  "source": "§ 21 ust. 1 i 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4344,
+  "explanation": "Tak. Przed wjechaniem na tory zawsze musisz upewnić się, że nie zbliża się pojazd szynowy.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4619,
+  "explanation": "Nie. Znak A-9 ostrzega o przejeździe kolejowym z zaporami lub półzaporami. Sam w sobie nie nakazuje zatrzymania.",
+  "source": "§ 6 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6072,
+  "explanation": "Nie. Czerwone sygnały migają, a zapory się opuszczają. Wjazd na przejazd jest zabroniony.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym, § 98 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6078,
+  "explanation": "Nie. Czerwone sygnały migają, a zapory się opuszczają. Wjazd na przejazd jest zabroniony.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym, § 98 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6196,
+  "explanation": "Nie. Tramwaj stoi na przystanku bez wysepki, a piesi idą do niego przez jezdnię. Musisz się zatrzymać i zapewnić im swobodne dojście.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6279,
+  "explanation": "Tak. Zapory są podniesione, a sygnalizator nie nadaje czerwonych świateł. Możesz przejechać bez zatrzymania, po upewnieniu się, że nie zbliża się pociąg.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6280,
+  "explanation": "Nie. Zapory są jeszcze w ruchu. Nie wolno wjeżdżać na przejazd, dopóki ich podnoszenie się nie zakończy.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6282,
+  "explanation": "Nie. Zabrania się zatrzymania na przejeździe kolejowym i w odległości mniejszej niż 10 m przed nim, a postoju na odcinku od przejazdu do słupka z jedną kreską.",
+  "source": "art. 49 ust. 1 pkt 1 i ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6283,
+  "explanation": "Nie. Objeżdżanie opuszczonych zapór lub półzapór jest zabronione bez względu na to, czy widzisz pociąg.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6286,
+  "explanation": "Nie. Zapory się opuszczają. Nie wolno wjeżdżać na przejazd, gdy opuszczanie zapór już się zaczęło.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6290,
+  "explanation": "Tak. Zapory są w ruchu, więc musisz zatrzymać się przed przejazdem i poczekać, aż sytuacja się wyjaśni.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6309,
+  "explanation": "Tak. Samochód stoi na torowisku, a zbliża się tramwaj. Masz obowiązek niezwłocznie usunąć pojazd z przejazdu, a jeśli to niemożliwe, ostrzec motorniczego.",
+  "source": "art. 28 ust. 4 i 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7151,
+  "explanation": "Nie. Tory biegną środkiem jezdni, więc tramwaj wolno wyprzedzać tylko z prawej strony.",
+  "source": "art. 24 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7223,
+  "explanation": "Tak. Przy przejeżdżaniu obok przystanku tramwajowego, który nie leży przy chodniku, trzeba zachować szczególną ostrożność, bo piesi przechodzą przez jezdnię do tramwaju.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7236,
+  "explanation": "Tak. Tory leżą z prawej strony jezdni, więc wyprzedzenie tramwaju z prawej jest niemożliwe. W takim przypadku wolno go wyprzedzić z lewej strony.",
+  "source": "art. 24 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7254,
+  "explanation": "Nie. Tramwaj ma pierwszeństwo przed innymi pojazdami, bez względu na to, z której strony nadjeżdża. Skręcając w prawo, musisz go przepuścić.",
+  "source": "art. 25 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, że tramwaj nadjeżdża w chwili skrętu."
+ },
+ {
+  "id": 7262,
+  "explanation": "Tak. Przy drodze stoi krzyż św. Andrzeja z dwoma ramionami, czyli znak G-4 przed przejazdem kolejowym wielotorowym.",
+  "source": "§ 78 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7349,
+  "explanation": "Nie. Migający sygnał żółty ostrzega o niebezpieczeństwie i nakazuje szczególną ostrożność, ale nie zabrania wjazdu.",
+  "source": "§ 98 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Sygnał jest nieczytelny na klatkach; proszę potwierdzić jego kolor."
+ },
+ {
+  "id": 7431,
+  "explanation": "Tak. Przed przejazdem stoi znak B-20 „stop”, który nakazuje zatrzymanie, nawet gdy jesteś pewien, że nie nadjeżdża pociąg.",
+  "source": "§ 21 ust. 1 i 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Na klatkach znak jest mały; proszę potwierdzić, że to B-20."
+ },
+ {
+  "id": 8064,
+  "explanation": "Nie. Znak A-9 ostrzega o przejeździe kolejowym z zaporami lub półzaporami.",
+  "source": "§ 6 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8075,
+  "explanation": "Tak. Znak A-9 ostrzega o przejeździe kolejowym z zaporami lub półzaporami.",
+  "source": "§ 6 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8080,
+  "explanation": "Tak. Znak A-9 ostrzega o przejeździe kolejowym z zaporami lub półzaporami.",
+  "source": "§ 6 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8304,
+  "explanation": "Nie. Przed przejazdem stoi znak B-20 „stop”. Musisz się zatrzymać, nawet jeśli nie widzisz pociągu.",
+  "source": "§ 21 ust. 1 i 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8305,
+  "explanation": "Nie. Migają czerwone sygnały, a zapory się opuszczają. Wjazd na przejazd jest zabroniony.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym, § 98 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8306,
+  "explanation": "Nie. Znak przy drodze to A-9, który ostrzega o przejeździe z zaporami lub półzaporami.",
+  "source": "§ 6 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Znak na klatkach jest mały; proszę potwierdzić, że to A-9."
+ },
+ {
+  "id": 8309,
+  "explanation": "Nie. Wjeżdżać na przejazd można dopiero, gdy podnoszenie zapór zostanie zakończone.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8314,
+  "explanation": "Nie. Migające czerwone sygnały zabraniają wjazdu na przejazd. Szczególna ostrożność niczego tu nie zmienia.",
+  "source": "§ 98 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8315,
+  "explanation": "Nie. Krzyż św. Andrzeja ma dwa ramiona, to znak G-4 przed przejazdem wielotorowym.",
+  "source": "§ 78 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8316,
+  "explanation": "Nie. Półzapory dopiero się podnoszą, a czerwony sygnał nadal świeci. Wjazd jest możliwy po zakończeniu podnoszenia i zgaszeniu sygnału.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym, § 98 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8317,
+  "explanation": "Tak. Znak przy drodze ostrzega o przejeździe kolejowym z zaporami.",
+  "source": "§ 6 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Znak na klatkach jest mały; proszę potwierdzić, że to A-9."
+ },
+ {
+  "id": 8322,
+  "explanation": "Tak. Przed wjechaniem na tory zawsze musisz upewnić się, że nie zbliża się pojazd szynowy.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8323,
+  "explanation": "Tak. Jeżeli pojazd unieruchomił się na przejeździe i nie da się go usunąć, musisz ostrzec kierującego pojazdem szynowym o niebezpieczeństwie.",
+  "source": "art. 28 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8329,
+  "explanation": "Tak. Przy przejeździe stoi znak B-20 „stop”, więc musisz się zatrzymać. Ponadto przy przejeździe obowiązuje szczególna ostrożność i upewnienie się, że nie zbliża się pociąg.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym, § 21 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8333,
+  "explanation": "Tak. Zbliżając się do przejazdu kolejowego i przejeżdżając przez niego, musisz zachować szczególną ostrożność.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  }
 ]
