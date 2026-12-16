@@ -27,8 +27,8 @@ const faqs = [
     a: "Naszych kursantów przygotowujemy do egzaminu w WORD w Nowym Sączu, dlatego część jazd odbywa się właśnie tam. Termin rezerwujesz w WORD lub przez info-car.pl.",
   },
   {
-    q: "Ile kosztuje kurs?",
-    a: "Aktualny cennik podajemy telefonicznie. Do każdego kursu dokładamy 2 godziny jazdy gratis. Zadzwoń lub wyślij zgłoszenie, a oddzwonimy.",
+    q: "Ile kosztuje kurs i czy są raty?",
+    a: "Aktualny cennik podajemy telefonicznie. Kurs można opłacić w ratach. Do każdego kursu dokładamy 2 godziny jazdy gratis. Zadzwoń lub wyślij zgłoszenie, a oddzwonimy.",
   },
 ];
 
