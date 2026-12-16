@@ -93,14 +93,3 @@ body {
   .rise, [data-sheet], [data-overlay] { animation: none !important; }
 }
 
-/* Hero: the only orchestrated motion on the page, the logo triangle drawing itself in */
-.hero-stroke {
-  stroke-dasharray: 2600;
-  stroke-dashoffset: 2600;
-  animation: draw 1.6s cubic-bezier(0.6, 0, 0.2, 1) 0.1s forwards;
-}
-.hero-stroke-2 { animation-delay: 0.45s; }
-@keyframes draw { to { stroke-dashoffset: 0; } }
-@media (prefers-reduced-motion: reduce) {
-  .hero-stroke { animation: none; stroke-dashoffset: 0; }
-}

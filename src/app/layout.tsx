@@ -13,11 +13,11 @@ const archivo = Archivo({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: {
-    default: "Kurs prawa jazdy kat. B w Żegocinie | OSK Piotr Janiczek",
+    default: "Kurs prawa jazdy kat. B, Żegocina i powiat bocheński | OSK Piotr Janiczek",
     template: "%s | OSK Piotr Janiczek",
   },
   description:
-    "Ośrodek Szkolenia Kierowców Piotr Janiczek w Żegocinie. Kurs prawa jazdy kat. B, jazdy doszkalające i nauka teorii online na oficjalnej bazie pytań egzaminacyjnych.",
+    "Ośrodek Szkolenia Kierowców Piotr Janiczek z Żegociny. Kurs prawa jazdy kat. B dla powiatu bocheńskiego, jazdy po Nowym Sączu, 2 h jazdy gratis i nauka teorii online na oficjalnej bazie pytań.",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },

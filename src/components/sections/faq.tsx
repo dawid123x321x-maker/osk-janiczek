@@ -3,6 +3,10 @@ import { SectionHeading } from "./section-heading";
 
 const faqs = [
   {
+    q: "Skąd przyjmujecie kursantów?",
+    a: "Z Żegociny i całego powiatu bocheńskiego. Jeśli mieszkasz w okolicy i nie wiesz, czy dojazd na zajęcia będzie wygodny, zadzwoń, ustalimy to.",
+  },
+  {
     q: "Od ilu lat mogę zacząć kurs?",
     a: "Od marca 2026 r. prawo jazdy kat. B może uzyskać już osoba, która ukończyła 17 lat (za zgodą rodzica i z dodatkowymi zasadami do 18. urodzin). Szkolenie można zacząć kilka miesięcy wcześniej. Przy zapisie sprawdzimy, kiedy w Twoim przypadku można ruszyć.",
   },
@@ -20,11 +24,11 @@ const faqs = [
   },
   {
     q: "Gdzie zdaję egzamin państwowy?",
-    a: "W wybranym Wojewódzkim Ośrodku Ruchu Drogowego. Termin rezerwujesz w WORD lub przez info-car.pl. Pomożemy wybrać ośrodek i termin.",
+    a: "Naszych kursantów przygotowujemy do egzaminu w WORD w Nowym Sączu, dlatego część jazd odbywa się właśnie tam. Termin rezerwujesz w WORD lub przez info-car.pl, a my pomożemy go wybrać.",
   },
   {
     q: "Ile kosztuje kurs i czy są raty?",
-    a: "Aktualny cennik podajemy telefonicznie. Zadzwoń lub wyślij zgłoszenie, oddzwonimy i opowiemy o płatności w ratach.",
+    a: "Aktualny cennik podajemy telefonicznie. Do każdego kursu dokładamy 2 godziny jazdy gratis. Zadzwoń lub wyślij zgłoszenie, oddzwonimy i opowiemy też o płatności w ratach.",
   },
 ];
 

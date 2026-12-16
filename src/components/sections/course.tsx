@@ -5,7 +5,8 @@ import { SectionHeading } from "./section-heading";
 
 const includes = [
   { term: "Zajęcia teoretyczne", detail: "30 godzin, minimum wymagane przepisami" },
-  { term: "Jazdy z instruktorem", detail: "30 godzin, minimum wymagane przepisami" },
+  { term: "Jazdy z instruktorem", detail: "30 godzin, minimum wymagane przepisami, w tym jazdy po Nowym Sączu" },
+  { term: "2 godziny gratis", detail: "dodatkowe jazdy w prezencie, do każdego kursu" },
   { term: "Nauka teorii online", detail: "własne konto, oficjalna baza pytań, na telefonie i komputerze" },
   { term: "Egzamin próbny", detail: "tak jak w WORD: 32 pytania, 25 minut, próg 68 z 74 punktów" },
   { term: "Egzamin wewnętrzny", detail: "teoria i jazda na zakończenie kursu" },
@@ -18,7 +19,7 @@ export function Course() {
         <div>
           <SectionHeading
             title="Kurs kategorii B"
-            lead="Pełne szkolenie na samochód osobowy, od pierwszej lekcji teorii po egzamin wewnętrzny. Osobom po kursie lub z prawem jazdy proponujemy jazdy doszkalające."
+            lead="Pełne szkolenie na samochód osobowy, od pierwszej lekcji teorii po egzamin wewnętrzny. Do każdego kursu dokładamy 2 godziny jazdy gratis. Osobom po kursie lub z prawem jazdy proponujemy jazdy doszkalające."
           />
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <EnrollButton variant="navy" withArrow={false} />

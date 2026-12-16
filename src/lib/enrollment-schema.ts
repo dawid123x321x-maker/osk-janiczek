@@ -13,7 +13,7 @@ export const startOptions = [
 ] as const;
 
 export const courseOptions = [
-  { value: "B", label: "Kurs kat. B", hint: "Pełny kurs: teoria i jazdy" },
+  { value: "B", label: "Kurs kat. B", hint: "Teoria i jazdy, a do tego 2 h jazdy gratis" },
   { value: "B-extra", label: "Jazdy doszkalające", hint: "Dla osób po kursie lub z prawem jazdy" },
 ] as const;
 

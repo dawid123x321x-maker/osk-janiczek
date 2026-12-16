@@ -19,6 +19,7 @@ const jsonLd = {
     addressCountry: "PL",
   },
   geo: { "@type": "GeoCoordinates", latitude: site.geo.lat, longitude: site.geo.lng },
+  areaServed: ["Żegocina", "powiat bocheński", "Nowy Sącz"],
   sameAs: [site.facebook],
 };
 

@@ -15,7 +15,7 @@ const steps = [
   },
   {
     title: "Egzamin w WORD",
-    text: "Termin rezerwujesz w WORD lub na info-car.pl. Najpierw teoria, potem praktyka, i odbierasz prawo jazdy.",
+    text: "Zdajesz w WORD w Nowym Sączu, termin rezerwujesz tam lub na info-car.pl. Najpierw teoria, potem praktyka, i odbierasz prawo jazdy.",
   },
 ];
 
