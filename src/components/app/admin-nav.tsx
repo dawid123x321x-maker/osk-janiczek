@@ -11,6 +11,7 @@ const items = [
   { href: "/admin/oferta", label: "Cennik i oferta" },
   { href: "/admin/ogloszenia", label: "Ogłoszenia" },
   { href: "/admin/baza-pytan", label: "Baza pytań" },
+  { href: "/admin/wyjasnienia", label: "Wyjaśnienia" },
 ];
 
 export function AdminNav() {
