@@ -20,8 +20,9 @@ export default async function StudentHome() {
           Cześć, {user.firstName}
         </h1>
         <p className="mt-3 max-w-xl text-[16px] leading-relaxed text-slate-600">
-          Tu uczysz się teorii na oficjalnej bazie pytań. Egzamin próbny i atlas
-          znaków już działają, kolejne działy nauki dochodzą po kolei.
+          Tu uczysz się teorii na oficjalnej bazie pytań. Ćwicz pytania z
+          działów, zdawaj egzaminy próbne i sprawdzaj, co jeszcze wymaga
+          powtórki.
         </p>
       </div>
 
@@ -51,7 +52,24 @@ export default async function StudentHome() {
             Nauka
           </span>
           <span className="mt-1 block text-[15px] text-slate-600">
-            Atlas znaków i taryfikator mandatów, prosto z przepisów
+            Testy z działów, atlas znaków, mandaty i punkty karne
+          </span>
+        </span>
+        <span className="text-[22px] text-navy-700 transition group-hover:translate-x-1">
+          →
+        </span>
+      </Link>
+
+      <Link
+        href="/panel/postepy"
+        className="group flex items-center justify-between gap-4 rounded-3xl bg-white p-6 ring-1 ring-navy-900/10 transition hover:ring-navy-900/30 sm:p-8"
+      >
+        <span>
+          <span className="block font-display text-[24px] font-extrabold text-navy-950">
+            Moje postępy
+          </span>
+          <span className="mt-1 block text-[15px] text-slate-600">
+            Wyniki egzaminów próbnych i najsłabsze działy
           </span>
         </span>
         <span className="text-[22px] text-navy-700 transition group-hover:translate-x-1">

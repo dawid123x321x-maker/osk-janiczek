@@ -1,0 +1,77 @@
+[
+ {
+  "id": "pierwsza-pomoc",
+  "name": "Pierwsza pomoc i wypadki",
+  "count": 53
+ },
+ {
+  "id": "kierowca",
+  "name": "Stan kierowcy: alkohol, leki, zmęczenie",
+  "count": 24
+ },
+ {
+  "id": "kolej-tramwaj",
+  "name": "Przejazdy kolejowe i tramwaje",
+  "count": 102
+ },
+ {
+  "id": "autostrada",
+  "name": "Autostrady, drogi ekspresowe i tunele",
+  "count": 44
+ },
+ {
+  "id": "piesi",
+  "name": "Piesi, rowerzyści i inni niechronieni",
+  "count": 217
+ },
+ {
+  "id": "wyprzedzanie",
+  "name": "Wyprzedzanie, wymijanie i omijanie",
+  "count": 166
+ },
+ {
+  "id": "postoj",
+  "name": "Zatrzymanie i postój",
+  "count": 72
+ },
+ {
+  "id": "swiatla",
+  "name": "Światła, sygnały ostrzegawcze i widoczność",
+  "count": 85
+ },
+ {
+  "id": "predkosc",
+  "name": "Prędkość, hamowanie i odstępy",
+  "count": 117
+ },
+ {
+  "id": "manewry",
+  "name": "Włączanie się do ruchu, skręcanie, zawracanie, cofanie, zmiana pasa",
+  "count": 292
+ },
+ {
+  "id": "pierwszenstwo",
+  "name": "Pierwszeństwo i skrzyżowania",
+  "count": 326
+ },
+ {
+  "id": "znaki",
+  "name": "Znaki, sygnalizacja i polecenia kierującego ruchem",
+  "count": 252
+ },
+ {
+  "id": "dokumenty",
+  "name": "Dokumenty, uprawnienia i przepisy",
+  "count": 47
+ },
+ {
+  "id": "pojazd",
+  "name": "Pojazd, technika jazdy i ekojazda",
+  "count": 158
+ },
+ {
+  "id": "inne",
+  "name": "Inne sytuacje w ruchu drogowym",
+  "count": 180
+ }
+]

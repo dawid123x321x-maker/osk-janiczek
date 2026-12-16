@@ -16,6 +16,7 @@ type CatalogQuestion = {
   scope: "basic" | "specialist";
   points: number;
   media: string;
+  section?: string;
   en?: Translation;
   de?: Translation;
   ua?: Translation;
@@ -46,6 +47,7 @@ export async function importQuestions(): Promise<ActionState> {
     scope: q.scope,
     points: q.points,
     media: q.media || null,
+    section: q.section ?? null,
     translations: Object.fromEntries(
       (["en", "de", "ua"] as const).filter((k) => q[k]?.text).map((k) => [k, q[k]]),
     ),
