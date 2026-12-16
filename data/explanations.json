@@ -6046,5 +6046,425 @@
   "source": "art. 22 ust. 4a ustawy Prawo o ruchu drogowym",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 10715,
+  "explanation": "Tak. Gdy ruch mocno zwalnia, a pas się kończy, kierujący na sąsiednim pasie musi bezpośrednio przed miejscem zanikania pasa wpuścić jeden pojazd (jazda na suwak).",
+  "source": "art. 22 ust. 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10716,
+  "explanation": "Tak. Twój pas się kończy, a ruch jest zwolniony, więc kierujący na prawym pasie musi bezpośrednio przed końcem Twojego pasa umożliwić Ci zmianę pasa.",
+  "source": "art. 22 ust. 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10717,
+  "explanation": "Nie. Obowiązek wpuszczenia pojazdu (jazda na suwak) dotyczy miejsca bezpośrednio przed końcem pasa, a nie wcześniejszego odcinka.",
+  "source": "art. 22 ust. 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10719,
+  "explanation": "Tak. Przy dwóch pasach w jednym kierunku pojazdy z lewego pasa zjeżdżają jak najbliżej lewej krawędzi, a z prawego do prawej, tworząc korytarz życia.",
+  "source": "art. 9 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10753,
+  "explanation": "Tak. Na tym skrzyżowaniu nie ma znaku ani oznakowania, które zabraniałoby skrętu w prawo.",
+  "source": "art. 22 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Klatki są małe. Proszę potwierdzić brak zakazu skrętu w prawo."
+ },
+ {
+  "id": 11497,
+  "explanation": "Nie. Znak przed Tobą zapowiada koniec Twojego pasa ruchu, więc musisz zawczasu przejść na sąsiedni pas.",
+  "source": "art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić znaczenie żółtego znaku nad znakiem B-23."
+ },
+ {
+  "id": 11498,
+  "explanation": "Tak. Nic nie nakazuje zmiany pasa, więc możesz jechać dalej zajmowanym pasem.",
+  "source": "art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie na filmie."
+ },
+ {
+  "id": 11499,
+  "explanation": "Tak. Przed skrętem w prawo zawczasu zjechałeś na prawy pas, tak jak wymagają przepisy.",
+  "source": "art. 22 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić kierunek manewru na filmie."
+ },
+ {
+  "id": 11500,
+  "explanation": "Tak. Przed skrętem w lewo trzeba zawczasu zająć lewy pas, czyli zbliżyć się do osi jezdni.",
+  "source": "art. 22 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 12528,
+  "explanation": "Tak. Włączając się do ruchu, musisz zachować szczególną ostrożność i ustąpić pierwszeństwa innym uczestnikom ruchu.",
+  "source": "art. 17 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 12640,
+  "explanation": "Nie. Pasy rozdziela tu linia ciągła P-2, której nie wolno przekraczać ani najeżdżać.",
+  "source": "§ 86 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj linii."
+ },
+ {
+  "id": 13034,
+  "explanation": "Nie. Sygnalizator dla Twojego pasa pokazuje zieloną strzałkę także w innym kierunku niż w lewo, więc z tego pasa można jechać nie tylko w lewo.",
+  "source": "§ 96 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić kształt sygnałów w sygnalizatorze."
+ },
+ {
+  "id": 13085,
+  "explanation": "Nie. Przy skrzyżowaniu stoi znak zakazu zawracania, więc nie wolno zawrócić, nawet jeśli nikomu nie utrudnisz ruchu.",
+  "source": "§ 22 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj znaku (B-23 czy B-21)."
+ },
+ {
+  "id": 13438,
+  "explanation": "Nie. Ciężarówka jedzie przed Tobą w bezpiecznej odległości i nic nie wskazuje na zagrożenie.",
+  "source": "technika jazdy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13441,
+  "explanation": "Nie. Pojazd na lewym pasie jedzie swoim pasem i nie zajeżdża Ci drogi.",
+  "source": "technika jazdy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13450,
+  "explanation": "Tak. Przy więcej niż dwóch pasach pojazd na skrajnym lewym pasie zjeżdża jak najbliżej lewej krawędzi, a pozostałe do prawej, tworząc korytarz życia.",
+  "source": "art. 9 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, że pojazd nr 1 jedzie skrajnym lewym pasem."
+ },
+ {
+  "id": 13453,
+  "explanation": "Nie. Ruch jest płynny, a obowiązek jazdy na suwak dotyczy tylko sytuacji, gdy prędkość znacznie spada.",
+  "source": "art. 22 ust. 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1484,
+  "explanation": "Tak. Nie wolno wyprzedzać na przejeździe kolejowym ani bezpośrednio przed nim, a pojazd przed Tobą zatrzymuje się przed znakiem „stop”.",
+  "source": "art. 28 ust. 3 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2165,
+  "explanation": "Odpowiedź A. Resuscytację prowadzi się bez przerwy do przyjazdu zespołu ratownictwa medycznego (albo do powrotu oddechu lub utraty sił).",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2183,
+  "explanation": "Odpowiedź B. Głowę stabilizuje się ręcznie, dopóki nie przejmie jej członek zespołu ratownictwa medycznego.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2420,
+  "explanation": "Nie. Każdy, kto widzi osobę w niebezpieczeństwie, musi udzielić pomocy. Nie zwalnia z tego założenie, że zrobi to ktoś inny.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2430,
+  "explanation": "Nie. Ranny powinien czekać na zespół ratownictwa medycznego. Przewożenie go prywatnym autem może pogorszyć jego stan.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2455,
+  "explanation": "Nie. Masz obowiązek udzielić pomocy osobie leżącej na drodze, która może być w niebezpieczeństwie.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2461,
+  "explanation": "Nie. Ominięcie leżącej osoby i odjazd to nieudzielenie pomocy, za które grozi odpowiedzialność karna.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2476,
+  "explanation": "Nie. Poszkodowany z twarzą w wodzie może się udusić. Ratowanie oddychania jest ważniejsze niż ryzyko urazu kręgosłupa.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3669,
+  "explanation": "Tak. Uczestnik wypadku, w którym są ranni, musi udzielić niezbędnej pomocy ofiarom oraz wezwać pogotowie i Policję.",
+  "source": "art. 44 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3672,
+  "explanation": "Tak. Jeśli w wypadku są ranni, musisz pozostać na miejscu. Możesz się oddalić tylko po to, by wezwać pomoc, i od razu wrócić.",
+  "source": "art. 44 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3673,
+  "explanation": "Nie. Jeśli w wypadku są ranni, musisz pozostać na miejscu do przyjazdu Policji.",
+  "source": "art. 44 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3675,
+  "explanation": "Tak. Jeśli w wypadku jest zabity lub ranny, musisz pozostać na miejscu wypadku.",
+  "source": "art. 44 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6292,
+  "explanation": "Nie. Wezwanie służb nie kończy Twoich obowiązków. Przy rannych musisz pozostać na miejscu wypadku.",
+  "source": "art. 44 ust. 2 pkt 3 i ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6293,
+  "explanation": "Tak. Jeśli w wypadku są zabici, każdy jego uczestnik musi pozostać na miejscu także po zawiadomieniu służb.",
+  "source": "art. 44 ust. 2 pkt 3 i ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6295,
+  "explanation": "Tak. Przy rannych nie wolno robić niczego, co utrudni ustalenie przebiegu wypadku, więc pojazd zostaje na miejscu.",
+  "source": "art. 44 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6296,
+  "explanation": "Nie. Gdy nie ma zabitych ani rannych, przepisy nie każą wzywać Policji. Ten obowiązek dotyczy wypadku z ofiarami.",
+  "source": "art. 44 ust. 1 i ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6297,
+  "explanation": "Tak. Gdy nie ma zabitych ani rannych, musisz niezwłocznie usunąć pojazd, aby nie stwarzał zagrożenia i nie tamował ruchu.",
+  "source": "art. 44 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6298,
+  "explanation": "Tak. Przy rannych musisz udzielić im niezbędnej pomocy oraz wezwać zespół ratownictwa medycznego i Policję.",
+  "source": "art. 44 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6299,
+  "explanation": "Tak. Uczestnik wypadku musi na żądanie innej osoby biorącej w nim udział podać swoje dane, dane właściciela pojazdu i dane ubezpieczyciela OC.",
+  "source": "art. 44 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6310,
+  "explanation": "Tak. Uczestnik wypadku musi na żądanie innej osoby biorącej w nim udział podać swoje dane, dane właściciela pojazdu i dane ubezpieczyciela OC.",
+  "source": "art. 44 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6311,
+  "explanation": "Tak. Uczestnik wypadku musi na żądanie innej osoby biorącej w nim udział podać swoje dane, dane właściciela pojazdu i dane ubezpieczyciela OC.",
+  "source": "art. 44 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6404,
+  "explanation": "Odpowiedź C. Przy rannych trzeba udzielić im pomocy oraz wezwać pogotowie i Policję. Pojazdu nie usuwa się wtedy z miejsca wypadku.",
+  "source": "art. 44 ust. 2 pkt 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6409,
+  "explanation": "Odpowiedź A. Gdy są zabici, nie wolno usuwać pojazdu, bo utrudniłoby to ustalenie przebiegu wypadku.",
+  "source": "art. 44 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6461,
+  "explanation": "Odpowiedź C. Kierowca musi pozostać na miejscu wypadku. Ustalenie przebiegu i sprawcy należy do Policji.",
+  "source": "art. 44 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6465,
+  "explanation": "Odpowiedź B. Pomocy musi udzielić każdy, kto może to zrobić bez narażania siebie, choćby przez wezwanie służb i proste czynności ratunkowe.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6466,
+  "explanation": "Odpowiedź B. Złamaną kość unieruchamia się razem z dwoma sąsiednimi stawami. Kończyny nie wolno naciągać.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6467,
+  "explanation": "Odpowiedź B. Silne krwawienie tamuje się opatrunkiem uciskowym z gazy lub bandaża.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6468,
+  "explanation": "Odpowiedź C. Pozycja boczna utrzymuje drożność dróg oddechowych i chroni przed zachłyśnięciem wymiocinami lub krwią.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7458,
+  "explanation": "Odpowiedź B. Liście, zwłaszcza mokre, zmniejszają przyczepność opon, więc droga hamowania się wydłuża.",
+  "source": "technika jazdy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7643,
+  "explanation": "Tak. W rozbitym pojeździe mogą być osoby w miejscach, których nie widać od razu, także w bagażniku.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7645,
+  "explanation": "Nie. Najpierw trzeba wezwać pomoc (112 lub 999), a dopiero potem rozpocząć resuscytację.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7646,
+  "explanation": "Tak. Dyspozytor może potrzebować kontaktu z Tobą, więc przy zgłoszeniu podajesz swoje dane.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7647,
+  "explanation": "Tak. Koc ułożony złotą stroną na zewnątrz, a srebrną do ciała chroni poszkodowanego przed utratą ciepła.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7648,
+  "explanation": "Tak. Nieprzytomnego, który oddycha, układa się w pozycji bocznej ustalonej, aby drogi oddechowe pozostały drożne.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7649,
+  "explanation": "Tak. Oparzone miejsce schładza się czystą, chłodną wodą.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8203,
+  "explanation": "Tak. Na zaśnieżonej jezdni przy słabej widoczności wyprzedzanie ciężarówki grozi poślizgiem i zderzeniem.",
+  "source": "technika jazdy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8352,
+  "explanation": "Tak. W obszarze zabudowanym postój po wypadku sygnalizuje się, gdy pojazd stoi na jezdni w miejscu, gdzie zatrzymanie jest zabronione, a tak jest tutaj.",
+  "source": "art. 50 ust. 1 pkt 2 lit. b ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, dlaczego zatrzymanie jest w tym miejscu zabronione."
+ },
+ {
+  "id": 10046,
+  "explanation": "Odpowiedź C. Gdy są zabici, nie wolno przestawiać pojazdu, bo utrudniłoby to ustalenie przebiegu wypadku.",
+  "source": "art. 44 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 770,
+  "explanation": "Nie. Skręcając w lewo, ustępujesz pierwszeństwa pojazdom jadącym z przeciwka na wprost.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 771,
+  "explanation": "Tak. Wjeżdżasz z drogi podporządkowanej i skręcasz w lewo, więc ustępujesz pierwszeństwa wszystkim pojazdom na skrzyżowaniu.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie skrzyżowania (znak podporządkowania na Twoim wlocie)."
+ },
+ {
+  "id": 773,
+  "explanation": "Tak. Na tym skrzyżowaniu jesteś na drodze podporządkowanej, więc ustępujesz pierwszeństwa także motocykliście skręcającemu w lewo.",
+  "source": "art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie skrzyżowania (np. droga z pierwszeństwem zmieniająca kierunek)."
+ },
+ {
+  "id": 774,
+  "explanation": "Nie. Na tym skrzyżowaniu jesteś na drodze podporządkowanej, więc nie masz pierwszeństwa przed pojazdem z przeciwka.",
+  "source": "art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie skrzyżowania (np. droga z pierwszeństwem zmieniająca kierunek)."
+ },
+ {
+  "id": 869,
+  "explanation": "Tak. Linia ciągła poprzeczna P-12 wskazuje miejsce, w którym trzeba się zatrzymać przed wjazdem na skrzyżowanie.",
+  "source": "§ 89 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj linii."
  }
 ]
