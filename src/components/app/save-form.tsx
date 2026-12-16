@@ -12,11 +12,13 @@ export function SaveForm({
   action,
   children,
   submitLabel = "Zapisz",
+  pendingLabel = "Zapisuję…",
   className,
 }: {
   action: Action;
   children: ReactNode;
   submitLabel?: string;
+  pendingLabel?: string;
   className?: string;
 }) {
   const [state, formAction, pending] = useActionState(action, { status: "idle" });
@@ -33,7 +35,7 @@ export function SaveForm({
       {children}
       <FormMessage state={state} />
       <Button type="submit" variant="navy" disabled={pending}>
-        {pending ? "Zapisuję…" : submitLabel}
+        {pending ? pendingLabel : submitLabel}
       </Button>
     </form>
   );
