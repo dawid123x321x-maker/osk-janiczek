@@ -7726,5 +7726,425 @@
   "source": "art. 17 ust. 1 pkt 2 i ust. 2 ustawy Prawo o ruchu drogowym",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 7339,
+  "explanation": "Nie. Wyjeżdżasz z drogi wewnętrznej (osiedlowej) na drogę publiczną, czyli włączasz się do ruchu, więc ustępujesz wszystkim.",
+  "source": "art. 17 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, skąd wyjeżdża pojazd."
+ },
+ {
+  "id": 7341,
+  "explanation": "Tak. Przed rondem stoją znaki A-7 i C-12, więc ustępujesz pojazdom na rondzie, nadjeżdżającym z lewej.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7350,
+  "explanation": "Tak. Jedziesz drogą z pierwszeństwem, więc pojazd z prawej, z drogi podporządkowanej, musi Ci ustąpić.",
+  "source": "§ 43 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+ },
+ {
+  "id": 7351,
+  "explanation": "Nie. Przed rondem stoją znaki A-7 i C-12, więc pierwszeństwo mają pojazdy na rondzie, z lewej.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7352,
+  "explanation": "Tak. Przed skrzyżowaniem stoi znak A-7, więc ustępujesz pojazdom na drodze z pierwszeństwem, także z lewej.",
+  "source": "§ 5 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7355,
+  "explanation": "Tak. Na skrzyżowaniu równorzędnym ustępujesz pierwszeństwa pojazdowi z prawej.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7356,
+  "explanation": "Nie. Skręcając w lewo, ustępujesz pierwszeństwa pojazdom jadącym z przeciwka na wprost.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7357,
+  "explanation": "Tak. Przed rondem stoją znaki A-7 i C-12, więc ustępujesz pojazdom na rondzie, nadjeżdżającym z lewej.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7359,
+  "explanation": "Tak. Tabliczka T-6a pod znakiem D-1 pokazuje, że droga z pierwszeństwem skręca w lewo.",
+  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7360,
+  "explanation": "Tak. Skręcając w lewo, ustępujesz pierwszeństwa pojazdom jadącym z przeciwka na wprost, także przy zielonym świetle.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7362,
+  "explanation": "Tak. Na skrzyżowaniu równorzędnym pojazd z lewej musi ustąpić Tobie.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7363,
+  "explanation": "Tak. Przed rondem stoją znaki A-7 i C-12, więc ustępujesz pojazdom na rondzie, nadjeżdżającym z lewej.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7390,
+  "explanation": "Nie. Zmieniając pas, ustępujesz pierwszeństwa pojazdom jadącym pasem, na który wjeżdżasz.",
+  "source": "art. 22 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7391,
+  "explanation": "Nie. Zmieniając pas, ustępujesz pierwszeństwa pojazdom jadącym pasem, na który wjeżdżasz.",
+  "source": "art. 22 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7395,
+  "explanation": "Tak. Zmieniając pas, ustępujesz pierwszeństwa pojazdom jadącym pasem, na który wjeżdżasz.",
+  "source": "art. 22 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7423,
+  "explanation": "Nie. Skręcając w drogę poprzeczną, ustępujesz pierwszeństwa pieszym przechodzącym przez nią, także przy zielonym świetle.",
+  "source": "art. 26 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7434,
+  "explanation": "Nie. Skręcając w prawo, ustępujesz pierwszeństwa pieszym przechodzącym przez jezdnię, na którą wjeżdżasz.",
+  "source": "art. 26 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7471,
+  "explanation": "Nie. W obszarze zabudowanym sygnału dźwiękowego wolno użyć tylko w razie bezpośredniego niebezpieczeństwa, a nie żeby kogoś poganiać.",
+  "source": "art. 29 ust. 2 pkt 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8068,
+  "explanation": "Nie. Znak A-5 zapowiada skrzyżowanie równorzędne, na którym pierwszeństwo nie jest określone znakami.",
+  "source": "§ 5 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8070,
+  "explanation": "Nie. Znak A-7 nakazuje ustąpić pierwszeństwa, ale zatrzymanie jest potrzebne tylko wtedy, gdy ktoś jedzie drogą z pierwszeństwem.",
+  "source": "§ 5 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8084,
+  "explanation": "Tak. Znak A-7 z tabliczką 80 m zapowiada skrzyżowanie z drogą z pierwszeństwem, a znak D-1 nad nim oznacza koniec Twojego pierwszeństwa.",
+  "source": "§ 5 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić znak nad A-7 (D-2 „koniec drogi z pierwszeństwem”)."
+ },
+ {
+  "id": 8085,
+  "explanation": "Tak. Znak A-6 zapowiada skrzyżowanie z drogą podporządkowaną z lewej strony, więc pojazdy z lewej muszą Ci ustąpić.",
+  "source": "§ 5 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8086,
+  "explanation": "Tak. Znak A-7 z tabliczką 80 m oznacza, że za 80 m musisz ustąpić pierwszeństwa pojazdom na drodze poprzecznej.",
+  "source": "§ 5 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8217,
+  "explanation": "Nie. Przeszkoda (zaparkowane pojazdy) jest na Twojej stronie jezdni, więc przepuszczasz pojazd z przeciwka.",
+  "source": "art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, po której stronie są przeszkody."
+ },
+ {
+  "id": 8223,
+  "explanation": "Tak. Przeszkoda jest na Twojej stronie jezdni, więc pojazd z przeciwka przejeżdża pierwszy.",
+  "source": "art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, po której stronie są przeszkody."
+ },
+ {
+  "id": 8282,
+  "explanation": "Nie. Skręcając w drogę poprzeczną, ustępujesz pierwszeństwa rowerzyście na przejeździe dla rowerów.",
+  "source": "art. 27 ust. 1 i 1a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8288,
+  "explanation": "Tak. Skręcając w prawo, ustępujesz pierwszeństwa rowerzyście jadącemu na wprost lub będącemu na przejeździe dla rowerów.",
+  "source": "art. 27 ust. 1 i 1a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8296,
+  "explanation": "Tak. Skręcając w drogę poprzeczną, ustępujesz pierwszeństwa rowerzyście na przejeździe dla rowerów.",
+  "source": "art. 27 ust. 1 i 1a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8311,
+  "explanation": "Nie. Pojazd szynowy zawsze ma pierwszeństwo na przejeździe kolejowym. Przed wjazdem na tory musisz upewnić się, że nic nie nadjeżdża.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8361,
+  "explanation": "Nie. Znak przed zwężeniem nakazuje ustąpić pierwszeństwa nadjeżdżającym z przeciwka.",
+  "source": "§ 25 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj znaku (B-31)."
+ },
+ {
+  "id": 8364,
+  "explanation": "Nie. Przed skrzyżowaniem stoi znak B-20 „stop”, więc musisz się zatrzymać.",
+  "source": "§ 21 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8365,
+  "explanation": "Nie. Z Twojego pasa nie wolno jechać prosto albo sygnał na to nie zezwala.",
+  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie pasa i sygnał."
+ },
+ {
+  "id": 8366,
+  "explanation": "Nie. Przy znaku „stop” bez linii zatrzymujesz się tam, skąd widzisz drogę z pierwszeństwem, a nie koniecznie przy samym znaku.",
+  "source": "§ 21 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8374,
+  "explanation": "Nie. Przy znaku „stop” bez linii zatrzymujesz się tam, skąd widzisz drogę z pierwszeństwem, a nie koniecznie przy samym znaku.",
+  "source": "§ 21 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8378,
+  "explanation": "Nie. Ruchem kieruje sygnalizacja, a sygnały świetlne są ważniejsze niż znak B-20. Przy zielonym nie musisz się zatrzymywać.",
+  "source": "art. 5 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8400,
+  "explanation": "Tak. Znak B-20 „stop” nakazuje zatrzymać się zawsze, nawet gdy nic nie jedzie.",
+  "source": "§ 21 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8401,
+  "explanation": "Tak. Znak nakazu pokazuje kierunek jazdy prosto.",
+  "source": "§ 35 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj znaku."
+ },
+ {
+  "id": 8464,
+  "explanation": "Nie. Znak D-5 daje pierwszeństwo Tobie, a nie pojazdowi z przeciwka.",
+  "source": "§ 46 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8484,
+  "explanation": "Tak. Jedziesz drogą z pierwszeństwem, co wynika z oznakowania.",
+  "source": "§ 43 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+ },
+ {
+  "id": 8497,
+  "explanation": "Tak. Przy znaku B-20 zatrzymujesz się przed linią P-12.",
+  "source": "§ 89 ust. 1 i § 21 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8515,
+  "explanation": "Tak. Znak D-1 „droga z pierwszeństwem” potwierdza, że jedziesz drogą z pierwszeństwem.",
+  "source": "§ 43 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8559,
+  "explanation": "Nie. Znaki A-7 i C-12 oznaczają, że pierwszeństwo ma pojazd jadący po rondzie.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8562,
+  "explanation": "Nie. Przed skrzyżowaniem stoi znak A-7, więc ustępujesz także pojazdowi z lewej na drodze z pierwszeństwem.",
+  "source": "§ 5 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8564,
+  "explanation": "Nie. Jesteś już na rondzie, a wjeżdżający z prawej mają znak A-7 i muszą Ci ustąpić.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+ },
+ {
+  "id": 8565,
+  "explanation": "Nie. Znak A-7 nakazuje ustąpić pierwszeństwa, ale zatrzymanie jest konieczne tylko wtedy, gdy trzeba kogoś przepuścić.",
+  "source": "§ 5 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8573,
+  "explanation": "Nie. Jedziesz drogą z pierwszeństwem, więc pojazd z prawej, z drogi podporządkowanej, musi Ci ustąpić.",
+  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+ },
+ {
+  "id": 8576,
+  "explanation": "Nie. Znaki A-7 i C-12 zapowiadają rondo, na którym pierwszeństwo jest określone znakami.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8579,
+  "explanation": "Nie. Przed rondem stoi znak A-7, więc pierwszeństwo mają pojazdy na rondzie, z lewej.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8584,
+  "explanation": "Nie. Znak A-7 z tabliczką T-6c pokazuje, że jedziesz drogą podporządkowaną, więc ustępujesz innym.",
+  "source": "§ 5 ust. 7 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8586,
+  "explanation": "Nie. Przed skrzyżowaniem stoi znak B-20 „stop”, więc ustępujesz pojazdom na jezdni poprzecznej.",
+  "source": "§ 21 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8587,
+  "explanation": "Nie. Znaki A-7 i C-12 oznaczają, że pierwszeństwo mają uczestnicy ruchu już jadący po rondzie.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8588,
+  "explanation": "Nie. Tabliczka pod znakiem D-1 pokazuje, że droga z pierwszeństwem biegnie prosto, więc pojazdy z prawej ustępują Tobie.",
+  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8591,
+  "explanation": "Nie. Skręcasz w prawo zgodnie z przebiegiem drogi z pierwszeństwem (tabliczka pod D-1), więc pojazdy z lewej ustępują Tobie.",
+  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić przebieg drogi z pierwszeństwem na tabliczce."
+ },
+ {
+  "id": 8592,
+  "explanation": "Tak. Jedziesz drogą z pierwszeństwem, więc pojazd z prawej musi Ci ustąpić.",
+  "source": "§ 43 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+ },
+ {
+  "id": 8598,
+  "explanation": "Tak. Jesteś już na rondzie, a wjeżdżający z prawej mają znak A-7 i muszą Ci ustąpić.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+ },
+ {
+  "id": 8614,
+  "explanation": "Tak. Droga z pierwszeństwem skręca w lewo, więc jadąc nią, zmieniasz kierunek jazdy i musisz to zasygnalizować.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8620,
+  "explanation": "Tak. Tabliczka pod znakiem A-7 pokazuje, że droga w prawo jest drogą z pierwszeństwem.",
+  "source": "§ 5 ust. 7 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8627,
+  "explanation": "Tak. Znak A-7 z tabliczką pokazuje, że droga z pierwszeństwem biegnie z lewej, więc jadąc prosto, ustępujesz pojazdom z lewej.",
+  "source": "§ 5 ust. 7 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8631,
+  "explanation": "Nie. Masz zielone światło, więc nie musisz zatrzymywać się przed skrzyżowaniem.",
+  "source": "§ 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8633,
+  "explanation": "Nie. Sygnał żółty zabrania wjazdu, chyba że jesteś tak blisko, że nie zatrzymasz się bez gwałtownego hamowania.",
+  "source": "§ 95 ust. 1 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić sygnał na filmie."
  }
 ]
