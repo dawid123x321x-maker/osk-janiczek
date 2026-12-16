@@ -20,10 +20,20 @@ export default async function StudentHome() {
           Cześć, {user.firstName}
         </h1>
         <p className="mt-3 max-w-xl text-[16px] leading-relaxed text-slate-600">
-          Tu będziesz uczyć się teorii na oficjalnej bazie pytań: lekcje, testy z działów i egzamin próbny taki jak w WORD.
-          Właśnie je przygotowujemy, damy znać, gdy ruszą.
+          Tu uczysz się teorii na oficjalnej bazie pytań. Egzamin próbny już działa, lekcje i testy z działów dochodzą wkrótce.
         </p>
       </div>
+
+      <Link
+        href="/panel/egzamin"
+        className="group flex items-center justify-between gap-4 rounded-3xl bg-navy-950 p-6 text-white transition hover:bg-navy-900 sm:p-8"
+      >
+        <span>
+          <span className="block font-display text-[24px] font-extrabold">Egzamin próbny</span>
+          <span className="mt-1 block text-[15px] text-white/70">32 pytania, 25 minut, liczony jak w WORD</span>
+        </span>
+        <span className="rounded-full bg-gold-500 px-5 py-2.5 text-[15px] font-bold text-navy-950 group-hover:bg-gold-400">Zacznij</span>
+      </Link>
 
       {user.role === "admin" && (
         <Link href="/admin" className="inline-flex h-11 items-center rounded-full bg-navy-800 px-5 text-[15px] font-semibold text-white hover:bg-navy-900">
