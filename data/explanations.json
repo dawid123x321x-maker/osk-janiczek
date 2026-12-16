@@ -4786,5 +4786,425 @@
   "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym, § 108 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 3131,
+  "explanation": "Nie. Policjant stoi do Ciebie przodem z rękami wyciągniętymi poziomo, co oznacza zakaz wjazdu w każdym kierunku, także w prawo.",
+  "source": "§ 108 ust. 3 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3144,
+  "explanation": "Tak. Pas się kończy, a pas wolno zmienić tylko z zachowaniem szczególnej ostrożności.",
+  "source": "art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3399,
+  "explanation": "Nie. Skręcając w lewo, musisz ustąpić pierwszeństwa pojazdom jadącym z przeciwka na wprost lub skręcającym w prawo.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3468,
+  "explanation": "Nie. Środkiem jezdni biegnie podwójna linia ciągła, której nie wolno przekraczać.",
+  "source": "§ 86 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj linii przy wjeździe na parking."
+ },
+ {
+  "id": 3775,
+  "explanation": "Tak. Tabliczka pod znakiem pasa autobusowego ogranicza go do dni roboczych w określonych godzinach. W niedzielę możesz z niego korzystać.",
+  "source": "§ 49 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3803,
+  "explanation": "Nie. Wjeżdżasz na drogę jednokierunkową. Skręcając w lewo w drogę jednokierunkową, musisz zbliżyć się do lewej krawędzi jezdni, a nie jechać prawym pasem.",
+  "source": "art. 22 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić sytuację na zdjęciu."
+ },
+ {
+  "id": 3815,
+  "explanation": "Tak. Żółte strzałki oznakowania tymczasowego na Twoim pasie pozwalają skręcić w lewo. Znaki żółte mają pierwszeństwo przed białymi.",
+  "source": "§ 85 ust. 3 i § 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3907,
+  "explanation": "Nie. Znak C-8 „nakaz jazdy w prawo lub w lewo” pozwala skręcić w prawo albo w lewo.",
+  "source": "§ 35 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4001,
+  "explanation": "Nie. Zielona strzałka sygnalizatora kierunkowego oznacza, że w kierunku jazdy nie występuje kolizja z innymi uczestnikami ruchu.",
+  "source": "§ 97 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4205,
+  "explanation": "Tak. Jesteś na skrajnym lewym pasie ze strzałką do skrętu w lewo, która pozwala też zawrócić, jeśli nie zabrania tego znak B-23.",
+  "source": "§ 87 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4211,
+  "explanation": "Nie. Zawracanie w tunelu jest zabronione.",
+  "source": "art. 22 ust. 6 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4355,
+  "explanation": "Nie. Oznakowanie na jezdni poprzecznej pozwala Ci przejechać na prawy pas.",
+  "source": "§ 86 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Klatki są małe; proszę potwierdzić oznakowanie."
+ },
+ {
+  "id": 4376,
+  "explanation": "Tak. Znak oznacza pas ruchu dla autobusów i taksówek. Inne pojazdy nie mogą nim jechać.",
+  "source": "§ 49 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4381,
+  "explanation": "Nie. Postawa policjanta nie zezwala Ci na skręt w lewo. Jego sygnały mają pierwszeństwo przed znakami i światłami.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym, § 108 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić postawę policjanta na zdjęciu."
+ },
+ {
+  "id": 4384,
+  "explanation": "Nie. W tym miejscu skręt w prawo nie jest dozwolony.",
+  "source": "§ 86 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Nie umiem ustalić z klatki, dlaczego skręt w prawo jest zabroniony; proszę o wyjaśnienie."
+ },
+ {
+  "id": 4385,
+  "explanation": "Tak. Znak C-2 „nakaz jazdy w prawo za znakiem” pozwala skręcić w prawo.",
+  "source": "§ 35 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4595,
+  "explanation": "Nie. Zamierzając skręcić w lewo, musisz zbliżyć się do środka jezdni, a jedziesz przy prawej krawędzi.",
+  "source": "art. 22 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, którym pasem jedzie kierujący."
+ },
+ {
+  "id": 4596,
+  "explanation": "Nie. W tych warunkach przedstawiony sposób zawracania nie jest zabroniony.",
+  "source": "art. 22 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Klatki są małe; proszę potwierdzić, jak zawraca kierujący."
+ },
+ {
+  "id": 6016,
+  "explanation": "Nie. Znak przed wjazdem zabrania wjazdu na tę drogę, także w celu zawrócenia.",
+  "source": "§ 17 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Znak na klatkach jest mały; proszę potwierdzić, który to znak zakazu."
+ },
+ {
+  "id": 6019,
+  "explanation": "Nie. Znak B-21 „zakaz skręcania w lewo” zabrania także zawracania na najbliższym skrzyżowaniu.",
+  "source": "§ 22 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6021,
+  "explanation": "Nie. Znak C-1 „nakaz jazdy w prawo przed znakiem” pozwala jechać tylko w prawo.",
+  "source": "§ 35 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6023,
+  "explanation": "Nie. Znak B-23 „zakaz zawracania” obowiązuje do najbliższego skrzyżowania włącznie.",
+  "source": "§ 22 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Znak nad sygnalizatorem jest mały; proszę potwierdzić, że to B-23."
+ },
+ {
+  "id": 6024,
+  "explanation": "Nie. Na najbliższym skrzyżowaniu skręt w prawo jest zabroniony.",
+  "source": "§ 17 i § 22 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Nie widzę na klatkach znaku, który tego zabrania; proszę o wyjaśnienie."
+ },
+ {
+  "id": 6033,
+  "explanation": "Nie. Znak D-3 oznacza drogę jednokierunkową, a na niej zawracanie jest zabronione.",
+  "source": "art. 22 ust. 6 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6034,
+  "explanation": "Tak. Znak D-4a oznacza drogę bez przejazdu. To nie jest droga jednokierunkowa, więc możesz na niej zawrócić.",
+  "source": "art. 22 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6052,
+  "explanation": "Tak. Strzałki naprowadzające P-9 nakazują zjechać na sąsiedni pas wskazany strzałką.",
+  "source": "§ 87 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6068,
+  "explanation": "Tak. Zielona strzałka sygnalizatora kierunkowego oznacza, że jadąc w lewo nie wejdziesz w kolizję z innymi uczestnikami ruchu.",
+  "source": "§ 97 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6077,
+  "explanation": "Tak. Sygnał zezwalający na skręt w lewo zezwala także na zawracanie z lewego skrajnego pasa ruchu, jeśli nie zabrania tego znak B-23.",
+  "source": "§ 96 ust. 2 i § 87 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj sygnalizatora."
+ },
+ {
+  "id": 6083,
+  "explanation": "Tak. Sygnał zezwalający na skręt w lewo zezwala także na zawracanie z lewego skrajnego pasa ruchu, jeśli nie zabrania tego znak B-23.",
+  "source": "§ 96 ust. 2 i § 87 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj sygnalizatora."
+ },
+ {
+  "id": 6084,
+  "explanation": "Tak. Wyjazd ze strefy zamieszkania to włączanie się do ruchu.",
+  "source": "art. 17 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6090,
+  "explanation": "Tak. Wjazd na jezdnię z drogi dla pieszych to włączanie się do ruchu.",
+  "source": "art. 17 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6103,
+  "explanation": "Tak. Włączasz się do ruchu, więc musisz zachować szczególną ostrożność i ustąpić pierwszeństwa innym uczestnikom ruchu.",
+  "source": "art. 17 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6123,
+  "explanation": "Nie. Przy czerwonym świetle zielona strzałka pozwala skręcić w prawo dopiero po zatrzymaniu się przed sygnalizatorem.",
+  "source": "§ 96 ust. 1 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6128,
+  "explanation": "Nie. Sygnalizator dla skrętu w lewo nadaje sygnał czerwony, który zabrania wjazdu za sygnalizator.",
+  "source": "§ 95 ust. 1 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6129,
+  "explanation": "Tak. Sygnał zezwalający na skręt w lewo zezwala także na zawracanie z lewego skrajnego pasa ruchu, jeśli nie zabrania tego znak B-23.",
+  "source": "§ 96 ust. 2 i § 87 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj sygnalizatora."
+ },
+ {
+  "id": 6133,
+  "explanation": "Tak. Strzałka na Twoim pasie pozwala jechać na wprost lub w prawo.",
+  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6134,
+  "explanation": "Nie. Ruch na Twoim pasie kieruje sygnalizator kierunkowy. Wtedy strzałka do skrętu w lewo nie zezwala na zawracanie.",
+  "source": "§ 87 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6138,
+  "explanation": "Tak. Policjant stoi do Ciebie bokiem, co oznacza zezwolenie na wjazd, także na skręt w prawo.",
+  "source": "§ 108 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6143,
+  "explanation": "Nie. Na przejściu stoi osoba nadzorująca przejście dzieci. Jej polecenia mają pierwszeństwo przed zielonym światłem.",
+  "source": "art. 5 ust. 2 i art. 6 ust. 1 pkt 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6155,
+  "explanation": "Nie. Sygnał policjanta nie nakazuje skrętu w prawo.",
+  "source": "§ 108 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, jaki sygnał daje policjant na filmie."
+ },
+ {
+  "id": 6159,
+  "explanation": "Tak. Osoba nadzorująca przejście dzieci daje sygnał do zatrzymania, a jej polecenia mają pierwszeństwo przed sygnałami świetlnymi.",
+  "source": "art. 5 ust. 2 i art. 6 ust. 1 pkt 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6161,
+  "explanation": "Nie. Gdy prawy pas jest wolny, trzeba jechać możliwie blisko prawej krawędzi jezdni.",
+  "source": "art. 16 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6162,
+  "explanation": "Tak. Obowiązuje jazda możliwie blisko prawej krawędzi jezdni, więc jedziesz prawym pasem.",
+  "source": "art. 16 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6168,
+  "explanation": "Nie. Strzałki na pasach wskazują, z których pasów wolno jechać na wprost. Nie każdy pas na to pozwala.",
+  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6174,
+  "explanation": "Tak. Gdy prawy pas jest wolny, trzeba na niego zjechać, bo obowiązuje jazda możliwie blisko prawej krawędzi.",
+  "source": "art. 16 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6175,
+  "explanation": "Nie. Z Twojego pasa dozwolona jest jazda tylko na wprost, a do skrętu w lewo służy inny pas.",
+  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6176,
+  "explanation": "Tak. Strzałka na Twoim pasie pozwala skręcić w lewo, a po zapaleniu zielonego światła możesz wjechać na skrzyżowanie.",
+  "source": "§ 87 ust. 1 i § 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6177,
+  "explanation": "Nie. Bezpośrednio przed skrzyżowaniem pasy rozdziela linia ciągła, której nie wolno przekraczać.",
+  "source": "§ 86 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6178,
+  "explanation": "Tak. Pasy rozdziela tu linia przerywana, więc możesz zmienić pas na lewy, zachowując szczególną ostrożność.",
+  "source": "art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj linii."
+ },
+ {
+  "id": 6179,
+  "explanation": "Tak. Strzałka na lewym pasie pozwala jechać prosto lub w lewo.",
+  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6180,
+  "explanation": "Tak. Znak F-10 pokazuje, że w lewo skręca się z lewego pasa. Trzeba się na niego przenieść zawczasu.",
+  "source": "§ 72 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych, art. 22 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6181,
+  "explanation": "Nie. Zawracanie na moście jest zabronione.",
+  "source": "art. 22 ust. 6 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6182,
+  "explanation": "Nie. Strzałka na Twoim pasie nie pozwala skręcić w prawo.",
+  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6183,
+  "explanation": "Nie. Znak F-10 pokazuje, że z prawego i środkowego pasa jedzie się prosto. Nie musisz zmieniać pasa.",
+  "source": "§ 72 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6184,
+  "explanation": "Tak. Znak F-10 pokazuje, że z Twojego pasa wolno jechać na wprost.",
+  "source": "§ 72 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6185,
+  "explanation": "Nie. Za znakiem zaczyna się most, a na moście zawracanie jest zabronione.",
+  "source": "art. 22 ust. 6 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6199,
+  "explanation": "Nie. Przepisy zabraniają cofania w tunelu, na moście, wiadukcie, autostradzie i drodze ekspresowej. Droga jednokierunkowa nie jest na tej liście.",
+  "source": "art. 23 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6200,
+  "explanation": "Tak. Cofanie na drodze jednokierunkowej jest dozwolone, jeśli zachowasz szczególną ostrożność.",
+  "source": "art. 23 ust. 1 pkt 3 i ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6201,
+  "explanation": "Nie. Cofanie na moście jest zabronione, także przy zachowaniu szczególnej ostrożności.",
+  "source": "art. 23 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6204,
+  "explanation": "Tak. W strefie zamieszkania cofanie jest dozwolone, jeśli zachowasz szczególną ostrożność.",
+  "source": "art. 23 ust. 1 pkt 3 i ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  }
 ]
