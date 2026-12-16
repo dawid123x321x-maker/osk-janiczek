@@ -395,8 +395,8 @@ function Media({
     );
   }
   if (m.kind === "image") {
-    // eslint-disable-next-line @next/next/no-img-element -- signed R2 link, not optimisable by next/image
     return (
+      // eslint-disable-next-line @next/next/no-img-element -- signed R2 link, not optimisable by next/image
       <img
         src={m.url}
         alt=""
