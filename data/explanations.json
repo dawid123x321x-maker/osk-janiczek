@@ -3190,5 +3190,341 @@
   "source": "§ 58 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
   "note": "Klatki są małe; znak przy prawej krawędzi jest nieczytelny."
+ },
+ {
+  "id": 10421,
+  "explanation": "Nie. Na nagraniu nie ma znaku D-42 „obszar zabudowany”, który oznacza wjazd na taki obszar.",
+  "source": "§ 58 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Znak przy prawej krawędzi na ostatniej klatce jest nieczytelny."
+ },
+ {
+  "id": 10432,
+  "explanation": "Tak. Jedziesz drogą jednokierunkową na obszarze zabudowanym. W takim miejscu zatrzymanie przy lewej krawędzi jezdni jest wyjątkowo dozwolone.",
+  "source": "art. 49 ust. 1 pkt 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10451,
+  "explanation": "Tak. Znak ostrzega o przejściu dla pieszych, a obok jest przystanek. Zbliżając się do przejścia, trzeba zachować szczególną ostrożność.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10472,
+  "explanation": "Tak. Zbliżasz się do przejścia dla pieszych, przy którym stoją piesi. Przed przejściem obowiązuje szczególna ostrożność.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10476,
+  "explanation": "Tak. Przy drodze stoi znak D-26 „stacja obsługi technicznej”, który informuje o warsztacie w pobliżu.",
+  "source": "§ 54 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Na klatkach znak jest mały; proszę potwierdzić, że to D-26."
+ },
+ {
+  "id": 10480,
+  "explanation": "Nie. Jedziesz drogą ekspresową lub autostradą. Zatrzymywać się wolno na niej tylko w miejscach do tego wyznaczonych, na przykład na parkingu.",
+  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Nie widzę znaku początku drogi ekspresowej na klatkach; wnioskuję z wyglądu drogi."
+ },
+ {
+  "id": 10497,
+  "explanation": "Tak. Według bazy pytań możesz jechać dalej zajmowanym pasem. Jeśli zmieniasz pas, rób to z zachowaniem szczególnej ostrożności.",
+  "source": "art. 16 ust. 4 i art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Nie znalazłem przepisu, który wprost pozwala tu zostać na lewym pasie; proszę o wyjaśnienie, czego dotyczy pytanie."
+ },
+ {
+  "id": 10698,
+  "explanation": "Nie. Część pojazdów stoi w poprzek lub zajmuje miejsce przeznaczone dla pojazdu uprzywilejowanego. Na jezdni z trzema pasami kierujący ze skrajnego lewego pasa zjeżdżają w lewo, a z pozostałych pasów jak najbliżej prawej krawędzi.",
+  "source": "art. 9 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10700,
+  "explanation": "Tak. Pojazdy z lewego pasa zjechały do lewej krawędzi, a z pozostałych pasów do prawej. Między nimi powstał „korytarz życia” dla pojazdu uprzywilejowanego.",
+  "source": "art. 9 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10701,
+  "explanation": "Nie. Z drogi przejazdu pojazdu uprzywilejowanego mogą korzystać tylko pojazdy uprzywilejowane oraz pojazdy zarządcy drogi i pomocy drogowej biorące udział w akcji ratowniczej. Pozostali muszą zostać na swoim pasie.",
+  "source": "art. 9 ust. 3 i 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10709,
+  "explanation": "Nie. Na jezdni z dwoma pasami w jednym kierunku kierujący z lewego pasa zjeżdżają do lewej krawędzi, a z prawego do prawej. Tutaj korytarz nie powstał w całości.",
+  "source": "art. 9 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Ze zdjęcia trudno ocenić, który pojazd blokuje przejazd."
+ },
+ {
+  "id": 10710,
+  "explanation": "Nie. Nie wszyscy kierujący zjechali do odpowiednich krawędzi pasów, więc pojazd uprzywilejowany nie ma swobodnego przejazdu.",
+  "source": "art. 9 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Ze zdjęcia trudno ocenić, który pojazd blokuje przejazd."
+ },
+ {
+  "id": 10711,
+  "explanation": "Tak. Zakaz korzystania z korytarza życia nie dotyczy pojazdów zarządców dróg ani pomocy drogowej biorących udział w akcji ratowniczej.",
+  "source": "art. 9 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10720,
+  "explanation": "Tak. Kierujący ze skrajnego lewego pasa zjechali w lewo, a z pozostałych pasów w prawo, tworząc wolny korytarz między nimi.",
+  "source": "art. 9 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10721,
+  "explanation": "Tak. Pojazd pomocy drogowej biorący udział w akcji ratowniczej może jechać drogą przejazdu pojazdu uprzywilejowanego.",
+  "source": "art. 9 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10723,
+  "explanation": "Tak. Każdy uczestnik ruchu ma obowiązek ułatwić przejazd pojazdu uprzywilejowanego, w szczególności przez niezwłoczne usunięcie się z jego drogi.",
+  "source": "art. 9 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10724,
+  "explanation": "Tak. Pojazd nr 1 jedzie prawym pasem, więc aby utworzyć korytarz życia, musi zjechać jak najbliżej prawej krawędzi pasa.",
+  "source": "art. 9 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, którym pasem jedzie pojazd nr 1 na animacji."
+ },
+ {
+  "id": 10730,
+  "explanation": "Tak. Kierujący z lewego pasa zjechali w lewo, a z prawego w prawo. Wóz strażacki ma wolny przejazd środkiem.",
+  "source": "art. 9 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10731,
+  "explanation": "Nie. Ciężarówka stanęła tak, że zablokowała korytarz życia. Kierujący powinien zjechać jak najbliżej krawędzi swojego pasa.",
+  "source": "art. 9 ust. 1 i 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, na czym polega błąd ciężarówki."
+ },
+ {
+  "id": 10732,
+  "explanation": "Nie. Część kierujących nie zjechała do krawędzi swoich pasów, więc pojazd uprzywilejowany nie ma swobodnego przejazdu.",
+  "source": "art. 9 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Ze zdjęcia trudno ocenić, który pojazd blokuje przejazd."
+ },
+ {
+  "id": 10754,
+  "explanation": "Tak. Przez przejście dla pieszych przechodzą dorośli z dziećmi. Zbliżając się do przejścia, musisz zachować szczególną ostrożność i ustąpić im pierwszeństwa.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10762,
+  "explanation": "Tak. Musisz ułatwić przejazd pojazdu uprzywilejowanego, usuwając się z jego drogi, na przykład zbliżając się do prawej krawędzi jezdni, a w razie potrzeby zatrzymując się.",
+  "source": "art. 9 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 12562,
+  "explanation": "Nie. Ciężarówka wjeżdża na drogę, czyli włącza się do ruchu. To jej kierujący musi zachować szczególną ostrożność i ustąpić Ci pierwszeństwa.",
+  "source": "art. 17 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 12575,
+  "explanation": "Nie. Trzeba jechać możliwie blisko prawej krawędzi jezdni, więc gdy prawy pas jest wolny, należy na niego zjechać.",
+  "source": "art. 16 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, czy to obszar zabudowany; to może zmieniać odpowiedź w podobnych pytaniach."
+ },
+ {
+  "id": 13069,
+  "explanation": "Nie. Przed przejściem dla pieszych sama szczególna ostrożność nie wystarczy. Musisz też zmniejszyć prędkość i ustąpić pierwszeństwa pieszym na przejściu lub na nie wchodzącym.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13071,
+  "explanation": "Nie. Zbliżasz się do przejścia dla pieszych, a tam obowiązuje szczególna ostrożność, nie tylko zwykła ostrożność.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13074,
+  "explanation": "Nie. Przed skrzyżowaniem i przejściem dla pieszych szczególna ostrożność obowiązuje zawsze, także wtedy, gdy nie widzisz innych uczestników ruchu.",
+  "source": "art. 25 ust. 1 i art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13108,
+  "explanation": "Tak. Na przejście wjeżdża osoba na wózku. Musisz ustąpić jej pierwszeństwa, więc trzeba się zatrzymać.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13109,
+  "explanation": "Nie. Przez przejazd dla rowerów przejeżdża rowerzysta. Musisz ustąpić mu pierwszeństwa.",
+  "source": "art. 27 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, że rowerzysta jest na przejeździe dla rowerów, a nie na przejściu dla pieszych."
+ },
+ {
+  "id": 13152,
+  "explanation": "Nie. Na skrzyżowaniu ruchem kieruje policjant, a jego polecenia i sygnały mają pierwszeństwo przed sygnałami świetlnymi. Jego postawa nakazuje Ci się zatrzymać.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Na klatkach policjant jest daleko; proszę potwierdzić jego sygnał."
+ },
+ {
+  "id": 13153,
+  "explanation": "Tak. Ruchem kieruje policjant, a jego sygnały mają pierwszeństwo przed światłami. Jego postawa oznacza dla Ciebie zakaz wjazdu.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Na klatkach policjant jest daleko; proszę potwierdzić jego sygnał."
+ },
+ {
+  "id": 13154,
+  "explanation": "Tak. Mimo czerwonego światła policjant daje Ci sygnał do jazdy. Polecenia osoby kierującej ruchem mają pierwszeństwo przed sygnałami świetlnymi.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13213,
+  "explanation": "Tak. W strefie zamieszkania (znak D-40) zatrzymanie jest dozwolone. Zabroniony jest postój poza miejscami do tego wyznaczonymi.",
+  "source": "art. 49 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13243,
+  "explanation": "Tak. Przy drodze stoi znak D-42 „obszar zabudowany”, który oznacza wjazd na obszar zabudowany.",
+  "source": "§ 58 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13294,
+  "explanation": "Nie. Poza obszarem zabudowanym na drodze dwukierunkowej nie wolno zatrzymywać się przy lewej krawędzi jezdni.",
+  "source": "art. 49 ust. 1 pkt 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13427,
+  "explanation": "Nie. Przepisy nie nakładają w strefie zamieszkania obowiązku stałej szczególnej ostrożności. Obowiązuje ostrożność, a pieszy ma tu pierwszeństwo i może korzystać z całej szerokości drogi.",
+  "source": "art. 3 ust. 1 i art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13437,
+  "explanation": "Tak. Znak ostrzega o silnym bocznym wietrze. Podmuch może zepchnąć motocyklistę z toru jazdy, dlatego trzeba zachować większy odstęp.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13439,
+  "explanation": "Tak. Długi pojazd członowy skręcający w lewo z drogi podporządkowanej potrzebuje dużo miejsca i czasu. Może zająć Twój pas, więc bądź gotów zwolnić.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13440,
+  "explanation": "Tak. Pojazd jadący poboczem może nagle wjechać na jezdnię przed Ciebie. Obserwuj go i bądź gotów zareagować.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13442,
+  "explanation": "Nie. Koparko-ładowarka jedzie swoim pasem i nie wykonuje manewrów, które zagrażałyby Twojej jeździe.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Na klatkach pojazd jest daleko; proszę potwierdzić sytuację z filmu."
+ },
+ {
+  "id": 13468,
+  "explanation": "Nie. Znak B-32 z napisem „Rogatka uszkodzona” nakazuje zatrzymać się. Dalej możesz jechać tylko za zgodą uprawnionej osoby lub po sygnale zezwalającym na ruch.",
+  "source": "§ 26 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6317,
+  "explanation": "Tak. Leki uspokajające i nasenne spowalniają reakcje i osłabiają koordynację. Mogą utrudniać utrzymanie toru jazdy.",
+  "source": "wpływ leków na kierowcę",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6322,
+  "explanation": "Tak. Przed jazdą sprawdź ulotkę lub zapytaj lekarza, czy lek nie wpływa na prowadzenie pojazdów. Jazda po środku działającym podobnie do alkoholu jest zabroniona.",
+  "source": "art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7235,
+  "explanation": "Nie. Silne emocje, takie jak złość czy pośpiech, pogarszają uwagę i ocenę sytuacji. Reakcje stają się mniej trafne, nie lepsze.",
+  "source": "psychologia kierowcy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8416,
+  "explanation": "Nie. Powyżej 0,1 mg alkoholu w 1 dm³ wydychanego powietrza jesteś w stanie po użyciu alkoholu, a kierowanie w takim stanie jest zabronione.",
+  "source": "art. 46 ust. 2 ustawy o wychowaniu w trzeźwości, art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8417,
+  "explanation": "Nie. Powyżej 0,2‰ alkoholu we krwi jesteś w stanie po użyciu alkoholu, a kierowanie w takim stanie jest zabronione.",
+  "source": "art. 46 ust. 2 ustawy o wychowaniu w trzeźwości, art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8419,
+  "explanation": "Tak. Prowadzenie pojazdu w stanie po użyciu alkoholu to wykroczenie. Grozi za to areszt albo grzywna oraz zakaz prowadzenia pojazdów.",
+  "source": "art. 87 § 1 Kodeksu wykroczeń",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10070,
+  "explanation": "Odpowiedź B. Im wolniej jedziesz, tym szersze jest Twoje pole widzenia. Przy dużej prędkości wzrok skupia się na wąskim wycinku przed pojazdem.",
+  "source": "technika jazdy",
+  "status": "pewne",
+  "note": ""
  }
 ]
