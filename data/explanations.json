@@ -698,5 +698,2161 @@
   "source": "symbole lampek kontrolnych (norma ISO 2575); obowiązek zapinania pasów: art. 39 ust. 1 ustawy Prawo o ruchu drogowym",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 3650,
+  "explanation": "Odpowiedź A. Poza obszarem zabudowanym w tunelu dłuższym niż 500 m kierujący samochodem do 3,5 t musi trzymać co najmniej 50 m odstępu od pojazdu przed sobą. Tunel ma 600 m, więc ta zasada obowiązuje.",
+  "source": "art. 19 ust. 4 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7446,
+  "explanation": "Odpowiedź B. Gdy w tunelu tworzy się zator i zatrzymujesz się, zostaw co najmniej 5 m odstępu od pojazdu przed sobą. Ten odstęp pozwala ominąć przeszkodę albo zrobić miejsce dla służb.",
+  "source": "art. 47a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13058,
+  "explanation": "Odpowiedź A. Prędkość zawsze musi pozwalać panować nad pojazdem w danych warunkach. Na autostradzie samochód osobowy może jechać najwyżej 140 km/h. Nie ma „dowolnej” prędkości, a 40 km/h to minimum dla pojazdów, które wolno wpuścić na autostradę, a nie zasada jazdy.",
+  "source": "art. 19 ust. 1 i art. 20 ust. 3 pkt 1 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13593,
+  "explanation": "Tak. Przy 120 km/h samochód pokonuje ponad 33 m w każdej sekundzie. Sekunda spóźnionej reakcji wydłuża więc drogę zatrzymania o ponad 30 m, czyli o kilkadziesiąt metrów.",
+  "source": "zasady bezpiecznej jazdy (droga reakcji), art. 20 ust. 3 pkt 1 lit. b ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1864,
+  "explanation": "Odpowiedź A. Czterokołowcem innym niż lekki kieruje się na podstawie prawa jazdy kategorii B1 (albo B, która je obejmuje). Kategoria AM wystarcza tylko do czterokołowca lekkiego, a A dotyczy motocykli.",
+  "source": "art. 6 ust. 1 pkt 5 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1866,
+  "explanation": "Odpowiedź A. Właściciel pojazdu ma obowiązek poddawać go okresowym badaniom technicznym. Obowiązkowe jest ubezpieczenie OC, a NW i Autocasco to ubezpieczenia dobrowolne.",
+  "source": "art. 81 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4472,
+  "explanation": "Odpowiedź C. Badanie techniczne wykrywa usterki hamulców, układu kierowniczego czy świateł niezależnie od wieku auta. Dlatego ma znaczenie przez cały czas używania pojazdu, a nie tylko w gwarancji albo po niej.",
+  "source": "art. 81 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10816,
+  "explanation": "Odpowiedź B. Policjant zatrzymuje prawo jazdy za pokwitowaniem, gdy przekroczenie prędkości wynosi więcej niż 50 km/h na obszarze zabudowanym. Przekroczenie o równe 50 km/h nie spełnia tego warunku.",
+  "source": "art. 135 ust. 1 pkt 2 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10819,
+  "explanation": "Odpowiedź A. Starosta zatrzymuje prawo jazdy decyzją, gdy kierujący przekroczył dopuszczalną prędkość o więcej niż 50 km/h na obszarze zabudowanym. Przekroczenie o równe 50 km/h tego nie powoduje.",
+  "source": "art. 102 ust. 1 pkt 4 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10822,
+  "explanation": "Odpowiedź C. Za przekroczenie prędkości o więcej niż 50 km/h na obszarze zabudowanym prawo jazdy zatrzymuje się na 3 miesiące.",
+  "source": "art. 102 ust. 1c ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10829,
+  "explanation": "Odpowiedź A. Dopuszczenie pojazdu do ruchu potwierdza dowód rejestracyjny. Karta pojazdu i nalepka kontrolna to inne dokumenty, które tego nie stwierdzają.",
+  "source": "art. 71 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10885,
+  "explanation": "Odpowiedź B. Gdy dowód rejestracyjny został zatrzymany, kierujący musi mieć przy sobie pokwitowanie, dopóki uprawnia ono do używania pojazdu. Potwierdzenia OC i zaświadczenia o badaniu technicznym zwykle nie trzeba wozić, bo policja sprawdza to w bazie.",
+  "source": "art. 38 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10886,
+  "explanation": "Odpowiedź B. Jeśli zatrzymano pozwolenie czasowe, trzeba mieć przy sobie pokwitowanie jego zatrzymania, póki uprawnia ono do jazdy. Polisy AC nie trzeba mieć, a zaświadczenie o badaniu dla auta na gaz nie należy do wymaganych dokumentów.",
+  "source": "art. 38 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10887,
+  "explanation": "Odpowiedź B. Kierujący nie musi wozić dowodu rejestracyjnego pojazdu zarejestrowanego w Polsce, ale jeśli dowód zatrzymano, musi mieć pokwitowanie, póki uprawnia ono do jazdy. Świadectwa zgodności z warunkami technicznymi nie wozi się.",
+  "source": "art. 38 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10888,
+  "explanation": "Odpowiedź A. Pokwitowanie zatrzymania pozwolenia czasowego trzeba mieć przy sobie, póki uprawnia do używania pojazdu. Dowodu rejestracyjnego auta zarejestrowanego w Polsce nie trzeba wozić, a świadectwa zgodności WE również.",
+  "source": "art. 38 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10889,
+  "explanation": "Odpowiedź A. Kierujący pojazdem zarejestrowanym za granicą musi mieć przy sobie dokument dopuszczający pojazd do ruchu oraz potwierdzenie obowiązkowego OC. Polisy NW ani kopii zaświadczenia o badaniu nie wymaga się.",
+  "source": "art. 38 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10890,
+  "explanation": "Odpowiedź B. Przy pojeździe zarejestrowanym za granicą trzeba mieć dokument potwierdzający obowiązkowe ubezpieczenie OC posiadacza pojazdu (albo dowód opłacenia składki). Dowodu własności i opłaty skarbowej się nie wymaga.",
+  "source": "art. 38 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10892,
+  "explanation": "Odpowiedź B. Krajowego prawa jazdy nie trzeba wozić, bo policja sprawdza je w bazie. Trzeba natomiast mieć przy sobie inny dokument uprawniający do kierowania, na przykład zagraniczne prawo jazdy, jeśli nie masz polskiego.",
+  "source": "art. 38 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10893,
+  "explanation": "Odpowiedź B. Jeśli prawo jazdy zostało zatrzymane, trzeba mieć przy sobie pokwitowanie, póki upoważnia ono do kierowania. Orzeczeń lekarskich ani psychologicznych nie okazuje się podczas kontroli.",
+  "source": "art. 38 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10894,
+  "explanation": "Odpowiedź B. Obowiązkowe jest pokwitowanie zatrzymania prawa jazdy w okresie, w którym upoważnia do kierowania. Orzeczeń psychologicznych ani lekarskich nie wozi się.",
+  "source": "art. 38 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10898,
+  "explanation": "Odpowiedź B. Policjant zatrzymuje prawo jazdy za przewożenie samochodem osobowym zbyt wielu osób, gdy nadwyżka przekracza 2 osoby ponad liczbę miejsc z dowodu rejestracyjnego. Wyprzedzanie na linii ciągłej i wymijanie na przejeździe kolejowym kończą się mandatem i punktami, ale nie zatrzymaniem prawa jazdy.",
+  "source": "art. 135 ust. 1 pkt 2 lit. b i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Przepis mówi o nadwyżce większej niż 2 osoby, a odpowiedź z bazy brzmi „przekraczającej o dwa”. Proszę sprawdzić, czy wyjaśnienie nie wprowadza w błąd."
+ },
+ {
+  "id": 10899,
+  "explanation": "Odpowiedź B. Za przewożenie samochodem osobowym zbyt wielu osób w stosunku do liczby miejsc z pozwolenia czasowego policjant zatrzymuje prawo jazdy, gdy nadwyżka przekracza 2 osoby. Pozostałe naruszenia kończą się mandatem i punktami.",
+  "source": "art. 135 ust. 1 pkt 2 lit. b i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Jak w pytaniu 10898: przepis mówi o nadwyżce większej niż 2 osoby. Proszę sprawdzić."
+ },
+ {
+  "id": 10930,
+  "explanation": "Odpowiedź B. Pokwitowanie zatrzymania prawa jazdy za przekroczenie prędkości o ponad 50 km/h na obszarze zabudowanym uprawnia do kierowania przez 24 godziny. Potem prawa jazdy już nie masz.",
+  "source": "art. 135 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10931,
+  "explanation": "Odpowiedź B. Takie pokwitowanie, wydane za przewożenie zbyt wielu osób, uprawnia do kierowania przez 24 godziny.",
+  "source": "art. 135 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11001,
+  "explanation": "Odpowiedź C. Kto ma prawo jazdy ograniczone do pojazdów z blokadą alkoholową, musi wozić zaświadczenie z badania technicznego potwierdzające tę blokadę. Potwierdzenia OC ani dowodu rejestracyjnego auta zarejestrowanego w Polsce nie trzeba mieć przy sobie.",
+  "source": "art. 38 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11003,
+  "explanation": "Odpowiedź A. Inspektor Inspekcji Transportu Drogowego, kontrolując pojazd w transporcie drogowym, może sprawdzać dane w Centralnej Ewidencji Pojazdów tak jak policja.",
+  "source": "art. 80c i art. 129a ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Odpowiedź zgodna z bazą, ale nie znalazłem jednego przepisu, który mówi to wprost. Proszę sprawdzić podstawę prawną."
+ },
+ {
+  "id": 11005,
+  "explanation": "Odpowiedź A. Jeśli dowód zatrzymano, bo pojazd zagraża bezpieczeństwu lub porządkowi ruchu, zwraca go stacja kontroli pojazdów po badaniu technicznym, które potwierdzi, że usterkę usunięto.",
+  "source": "art. 132 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11017,
+  "explanation": "Odpowiedź A. Za przekroczenie prędkości o więcej niż 50 km/h na obszarze zabudowanym prawo jazdy zatrzymuje się na 3 miesiące.",
+  "source": "art. 102 ust. 1c ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11018,
+  "explanation": "Odpowiedź A. Pokwitowanie uprawnia do kierowania przez 24 godziny od zatrzymania prawa jazdy.",
+  "source": "art. 135 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11022,
+  "explanation": "Odpowiedź A. Prawa jazdy nie zatrzymuje się, jeśli kierujący przekroczył prędkość, ratując dobro chronione prawem przed bezpośrednim niebezpieczeństwem, którego nie dało się uniknąć inaczej. Ponaglanie przez innego kierowcę ani zielone światło tego nie usprawiedliwiają.",
+  "source": "art. 135 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11528,
+  "explanation": "Odpowiedź A. Za przewożenie zbyt wielu osób prawo jazdy zatrzymuje się na 3 miesiące. Kontrolnego sprawdzenia kwalifikacji za to nie ma.",
+  "source": "art. 102 ust. 1 pkt 5 i ust. 1c ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 14062,
+  "explanation": "Odpowiedź C. Kto kieruje pojazdem mimo zatrzymanego prawa jazdy, traci uprawnienia: starosta cofa je na 5 lat od dnia, w którym to stwierdzono.",
+  "source": "art. 103 ust. 1 pkt 5 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 14063,
+  "explanation": "Odpowiedź C. Kto kieruje pojazdem mimo zatrzymanego prawa jazdy, traci uprawnienia: starosta cofa je na 5 lat od dnia, w którym to stwierdzono.",
+  "source": "art. 103 ust. 1 pkt 5 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 14064,
+  "explanation": "Odpowiedź C. Policjant zatrzymuje prawo jazdy, gdy samochodem osobowym przewozisz o więcej niż 2 osoby za dużo w stosunku do liczby miejsc z dowodu rejestracyjnego. Nadwyżka 1 lub 2 osób kończy się mandatem, a 3 osoby już zatrzymaniem prawa jazdy.",
+  "source": "art. 135 ust. 1 pkt 2 lit. b i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4370,
+  "explanation": "Odpowiedź A. Fotel ustawiony za nisko albo za wysoko sprawia, że część drogi zasłaniają deska rozdzielcza, słupki albo dach. Odpoczynek i okulary przeciwsłoneczne w słońcu nie ograniczają pola widzenia.",
+  "source": "zasady bezpiecznej jazdy (pozycja za kierownicą), brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13609,
+  "explanation": "Nie. Kierującemu nie wolno ciągnąć za pojazdem osoby na nartach, sankach, rolkach ani na żadnym urządzeniu wspomagającym ruch.",
+  "source": "art. 60 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3187,
+  "explanation": "Nie. Nawet niewielka ilość narkotyku zaburza ocenę ryzyka, wydłuża reakcję i daje fałszywe poczucie pewności. Prowadzenie po narkotykach jest zabronione.",
+  "source": "art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3232,
+  "explanation": "Tak. Alkohol osłabia podzielność uwagi, więc kierowca ma kłopot z jednoczesnym patrzeniem w lusterka, kierowaniem i zmianą biegów.",
+  "source": "art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3353,
+  "explanation": "Odpowiedź B. Podczas jazdy nie wolno korzystać z telefonu, który trzeba trzymać w ręku (słuchawki lub mikrofonu). Tempomat w mieście i przewóz pasażera nietrzeźwego nie są zabronione.",
+  "source": "art. 45 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3783,
+  "explanation": "Odpowiedź A. Nawigacja jest dozwolona. Nie wolno odpinać pasa w czasie jazdy ani używać telefonu trzymanego w ręku.",
+  "source": "art. 39 ust. 1 i art. 45 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4369,
+  "explanation": "Odpowiedź C. Alkohol zawęża pole widzenia (tak zwane widzenie tunelowe). Mruganie i odpoczynek go nie ograniczają.",
+  "source": "art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6318,
+  "explanation": "Tak. Po alkoholu pole widzenia się zawęża i kierowca gorzej widzi to, co dzieje się z boku drogi.",
+  "source": "art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9012,
+  "explanation": "Odpowiedź C. Od kierowcy zależą jego koncentracja, samopoczucie i zdrowie, a one mocno wpływają na ostrość widzenia. Pogoda, nawierzchnia i pora dnia od kierowcy nie zależą.",
+  "source": "zasady bezpiecznej jazdy (psychofizyka kierowcy), brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8320,
+  "explanation": "Tak. Tramwaj wyprzedza się z prawej strony, ale na jezdni jednokierunkowej wolno go wyprzedzić także z lewej.",
+  "source": "art. 24 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13460,
+  "explanation": "Tak. Jeśli nie możesz usunąć unieruchomionego pojazdu z przejazdu ani z torów, musisz ostrzec kierującego pojazdem szynowym o niebezpieczeństwie.",
+  "source": "art. 28 ust. 4 i 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13461,
+  "explanation": "Nie. W pierwszej kolejności trzeba niezwłocznie usunąć pojazd z przejazdu. Ostrzegasz maszynistę dopiero wtedy, gdy usunięcie pojazdu jest niemożliwe.",
+  "source": "art. 28 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13463,
+  "explanation": "Tak. Zapory są tak zbudowane, że można je wyłamać, jadąc przed siebie, gdy auto zostało zamknięte na przejeździe. Wtedy trzeba po prostu z niego wyjechać.",
+  "source": "zasady bezpieczeństwa na przejazdach kolejowych, art. 28 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13553,
+  "explanation": "Tak. Przy przystanku bez wysepki, gdzie pasażerowie wychodzą na jezdnię, musisz zatrzymać się tak, żeby piesi mogli swobodnie dojść do autobusu albo tramwaju i od niego odejść.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13623,
+  "explanation": "Tak. Zbliżając się do przejazdu, trzeba zachować szczególną ostrożność i obserwować sygnały świetlne, dźwięki, dzwonki i zapory, bo mogą oznaczać nadjeżdżający pociąg.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2161,
+  "explanation": "Odpowiedź B. Gdy nie ma jałowego opatrunku, ranę zabezpiecza się tym, co jest pod ręką, na przykład czystą odzieżą poszkodowanego. Czekanie przedłuża krwawienie.",
+  "source": "zasady pierwszej pomocy, art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2164,
+  "explanation": "Odpowiedź C. Opatrunek uciskowy zakłada się przy krwotoku, żeby zatamować krew. Przy wycieku z ucha nie uciska się rany, a przy zmiażdżeniu kończyny postępuje się inaczej.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3658,
+  "explanation": "Tak. Uczestnik wypadku musi udzielić pomocy rannym. Nie potrzeba kwalifikacji medycznych: wystarczy zabezpieczyć miejsce, wezwać pomoc i zrobić to, co potrafisz.",
+  "source": "art. 44 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4562,
+  "explanation": "Odpowiedź A. Odpowiedzialność karną za nieudzielenie pomocy ponosi każdy, kto mógł pomóc bez narażania siebie lub innych na niebezpieczeństwo utraty życia albo ciężkiego uszczerbku na zdrowiu. Nie dotyczy to tylko lekarzy ani uczestników wypadku.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4563,
+  "explanation": "Odpowiedź B. Poszkodowanego wyciąga się z auta, gdy trzeba go reanimować, bo w fotelu nie da się prowadzić resuscytacji. Ewakuacja w każdym przypadku może pogorszyć urazy, a czekanie przy zatrzymaniu krążenia kosztuje życie.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4578,
+  "explanation": "Odpowiedź A. Dyspozytor musi wiedzieć, dokąd wysłać pomoc i ilu jest poszkodowanych oraz w jakim są stanie. Sama liczba aut czy ofiar nie wystarcza.",
+  "source": "zasady powiadamiania służb ratunkowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4579,
+  "explanation": "Odpowiedź A. Płonącą osobę kładzie się na ziemi i gasi ogień, przykrywając ją kurtką lub kocem, który odcina tlen. Czekanie na straż jest zbyt długie, a gaśnica może poparzyć lub udusić.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4600,
+  "explanation": "Tak. 112 to ogólnopolski i europejski numer alarmowy. Dyspozytor przekazuje zgłoszenie do pogotowia, straży pożarnej albo policji.",
+  "source": "ustawa o systemie powiadamiania ratunkowego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1888,
+  "explanation": "Odpowiedź A. Nie wolno ciągnąć za pojazdem osoby na sankach, nartach czy rolkach. Radio CB jest dozwolone, a dziecko w foteliku można wieźć z przodu, jeśli zasady jego montażu są zachowane.",
+  "source": "art. 60 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2538,
+  "explanation": "Odpowiedź B. Opony zimowe lepiej trzymają się śniegu i krótko hamują w niskiej temperaturze. Gwałtowne przyspieszanie i hamowanie ręcznym kończą się poślizgiem.",
+  "source": "technika jazdy w zimie, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3523,
+  "explanation": "Odpowiedź C. Przed rozległą kałużą płynnie zmniejsz prędkość. Szybki wjazd grozi aquaplaningiem, a gwałtowne hamowanie poślizgiem.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym, technika jazdy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3630,
+  "explanation": "Odpowiedź C. Wyprzedzając kolumnę pieszych, zachowaj bezpieczny odstęp, w żadnym razie nie mniejszy niż 1 m. Ten sam minimalny odstęp obowiązuje przy wyprzedzaniu roweru czy hulajnogi elektrycznej.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4375,
+  "explanation": "Odpowiedź C. Rowery można wieźć na bagażniku dachowym. Uchwyt z tyłu nie może zasłaniać świateł ani tablicy rejestracyjnej, bo ładunek nie może ograniczać widoczności świateł i oznaczeń pojazdu.",
+  "source": "art. 61 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7445,
+  "explanation": "Odpowiedź C. Nie wolno ciągnąć za pojazdem osoby na sankach. Samochodem osobowym można ciągnąć przyczepę lekką i holować inny samochód, także w mieście.",
+  "source": "art. 60 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10806,
+  "explanation": "Odpowiedź C. Dziecko w foteliku tyłem do kierunku jazdy może jechać z przodu tylko wtedy, gdy poduszka powietrzna pasażera jest wyłączona. Wybuchająca poduszka uderzyłaby w oparcie fotelika.",
+  "source": "art. 45 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10815,
+  "explanation": "Odpowiedź C. Fotelik i inne urządzenie przytrzymujące montuje się zgodnie z zaleceniami producenta, bo tylko wtedy chroni dziecko tak, jak przewidziano.",
+  "source": "art. 39 ust. 3a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10840,
+  "explanation": "Odpowiedź B. Dziecko poniżej 150 cm wzrostu na przednim siedzeniu jedzie w foteliku albo innym urządzeniu przytrzymującym. Na kolanach nie wolno, a fotelik tyłem do kierunku jazdy przy aktywnej poduszce jest zabroniony.",
+  "source": "art. 39 ust. 3 i art. 45 ust. 2 pkt 4 i 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10869,
+  "explanation": "Odpowiedź B. Dziecko poniżej 150 cm wzrostu musi jechać w foteliku albo innym urządzeniu przytrzymującym dopasowanym do jego masy i wzrostu, także z przodu. Bez urządzenia z przodu nie wolno, a z tyłu bez zapiętych pasów też nie.",
+  "source": "art. 39 ust. 3 i art. 45 ust. 2 pkt 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10871,
+  "explanation": "Odpowiedź C. Fotelik instaluje się tak, jak zaleca producent. Wygoda dziecka czy kierowcy nie może tu decydować.",
+  "source": "art. 39 ust. 3a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10872,
+  "explanation": "Odpowiedź C. Każde urządzenie przytrzymujące dla dziecka montuje się zgodnie z zaleceniami producenta.",
+  "source": "art. 39 ust. 3a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10876,
+  "explanation": "Odpowiedź B. Fotelik musi spełniać warunki techniczne z przepisów UE albo regulaminów EKG ONZ i pasować do masy i wzrostu dziecka. Wygląd i wygoda są drugorzędne.",
+  "source": "art. 39 ust. 3 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10878,
+  "explanation": "Odpowiedź A. Z tyłu można przewieźć dziecko przypięte tylko pasami, jeśli ma co najmniej 135 cm wzrostu, a jego masa i wzrost nie pozwalają dobrać fotelika. Granica to 135 cm, a nie 125 cm.",
+  "source": "art. 39 ust. 3b ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10880,
+  "explanation": "Odpowiedź C. Samymi pasami można przypiąć z tyłu dziecko, które ma co najmniej 135 cm wzrostu i ze względu na masę i wzrost nie mieści się w urządzeniu przytrzymującym. Przepis nie przewiduje ograniczenia prędkości.",
+  "source": "art. 39 ust. 3b ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10882,
+  "explanation": "Odpowiedź A. Trzecie dziecko, które ma co najmniej 3 lata, może jechać z tyłu przypięte pasami bezpieczeństwa, jeśli dwoje dzieci siedzi już w fotelikach i trzeciego nie da się zamontować. Na kolanach dorosłego nie wolno.",
+  "source": "art. 39 ust. 3c ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10883,
+  "explanation": "Odpowiedź B. Gdy dwoje dzieci jedzie w urządzeniach przytrzymujących, a trzeciego nie da się zamontować, trzylatka przypina się pasami bezpieczeństwa na tylnym siedzeniu.",
+  "source": "art. 39 ust. 3c ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10992,
+  "explanation": "Odpowiedź A. Trzecie dziecko może jechać z tyłu tylko w pasach, jeśli dwoje dzieci siedzi w fotelikach, trzeciego fotelika nie da się zainstalować, a trzecie dziecko ma co najmniej 3 lata.",
+  "source": "art. 39 ust. 3c ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10994,
+  "explanation": "Odpowiedź C. Dziecko poniżej 150 cm może jechać z przodu bez fotelika tylko wtedy, gdy ma zaświadczenie lekarskie o przeciwwskazaniu do przewożenia w foteliku. Sam wzrost 135 cm uprawnia do jazdy w pasach wyłącznie z tyłu.",
+  "source": "art. 39 ust. 4 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11028,
+  "explanation": "Odpowiedź B. Gdy poduszka pasażera jest aktywna, dziecko może jechać z przodu w foteliku przodem do kierunku jazdy. Fotelik i inne urządzenie tyłem do kierunku jazdy są wtedy zabronione.",
+  "source": "art. 45 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13382,
+  "explanation": "Odpowiedź B. Dziecko poniżej 150 cm można przewieźć bez fotelika, jeśli ma zaświadczenie lekarskie o przeciwwskazaniu do jazdy w foteliku. Wolna jazda ani oznakowanie auta tego nie zmieniają.",
+  "source": "art. 39 ust. 4 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13402,
+  "explanation": "Odpowiedź A. Biała laska oznacza osobę niewidomą lub niedowidzącą. Gdy przechodzi przez jezdnię, musisz się zatrzymać, żeby mogła spokojnie przejść. Klakson może ją przestraszyć.",
+  "source": "art. 26 ust. 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13404,
+  "explanation": "Tak. Gdy przez jezdnię przechodzi osoba niepełnosprawna ze specjalnym znakiem albo o widocznie ograniczonej sprawności ruchowej, kierujący musi się zatrzymać i umożliwić jej przejście.",
+  "source": "art. 26 ust. 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13522,
+  "explanation": "Tak. Obowiązek zatrzymania się wobec osoby o widocznie ograniczonej sprawności ruchowej dotyczy przechodzenia przez jezdnię w każdym miejscu, nie tylko na przejściu dla pieszych.",
+  "source": "art. 26 ust. 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13540,
+  "explanation": "Tak. Omijając pieszego, zachowaj bezpieczny odstęp, a w razie potrzeby zmniejsz prędkość.",
+  "source": "art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13552,
+  "explanation": "Tak. Poza obszarem zabudowanym podczas mgły kierujący pojazdem silnikowym daje krótkie sygnały dźwiękowe w czasie wyprzedzania lub omijania, żeby ostrzec innych.",
+  "source": "art. 30 ust. 1 pkt 1 lit. b ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13604,
+  "explanation": "Nie. Kierującemu hulajnogą elektryczną nie wolno przewozić innej osoby, zwierzęcia ani ładunku.",
+  "source": "art. 33a ust. 3 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13615,
+  "explanation": "Tak, ale tylko wyjątkowo: gdy chodnik biegnie wzdłuż jezdni z dozwoloną prędkością ponad 30 km/h i nie ma drogi dla rowerów, drogi dla pieszych i rowerów ani pasa dla rowerów.",
+  "source": "art. 33a ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13684,
+  "explanation": "Odpowiedź C. Rozważny kierowca zwiększa uwagę przed przejściem dla pieszych. Jazda zawsze z maksymalną prędkością i gwałtowne przyspieszanie zwiększają ryzyko.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13769,
+  "explanation": "Nie. Przy wymijaniu przepis wymaga bezpiecznego odstępu, ale nie podaje minimum. Odstęp co najmniej 1 m obowiązuje przy wyprzedzaniu hulajnogi elektrycznej.",
+  "source": "art. 23 ust. 1 pkt 1 i art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 14107,
+  "explanation": "Nie. Kierującemu pojazdem, także urządzeniem transportu osobistego, nie wolno jechać wzdłuż po przejściu dla pieszych.",
+  "source": "art. 26 ust. 3 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1876,
+  "explanation": "Odpowiedź A. Ciśnienie w oponach sprawdza się na zimnych oponach, tuż przed wyjazdem. Po jeździe opony są ciepłe i wynik jest zawyżony.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1877,
+  "explanation": "Odpowiedź B. Ładunek nie może naruszać stateczności pojazdu, musi być zabezpieczony przed przesunięciem i nie może zasłaniać świateł.",
+  "source": "art. 61 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1878,
+  "explanation": "Odpowiedź A. Ładunek trzeba zabezpieczyć przed zmianą położenia i przemieszczaniem się, niezależnie od prędkości.",
+  "source": "art. 61 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1879,
+  "explanation": "Odpowiedź C. Ładunek sypki wolno przewozić tylko w szczelnej skrzyni ładunkowej, zabezpieczony przed wysypywaniem się.",
+  "source": "art. 61 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1880,
+  "explanation": "Odpowiedź A. Pasy i liny mocujące ładunek muszą być zabezpieczone przed rozluźnieniem się lub spadnięciem w czasie jazdy.",
+  "source": "art. 61 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1881,
+  "explanation": "Odpowiedź C. Ładunek nie może ograniczać widoczności drogi ani zasłaniać świateł, tablic rejestracyjnych i innych oznaczeń pojazdu.",
+  "source": "art. 61 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1882,
+  "explanation": "Odpowiedź A. Najcięższe rzeczy kładzie się nisko i jak najbliżej środka auta. Środek ciężkości jest wtedy niski, a przy hamowaniu bagaż nie uderzy w oparcia.",
+  "source": "art. 61 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1883,
+  "explanation": "Odpowiedź A. Ładunek na przyczepie nie może zasłaniać jej świateł. Umieszczenie go po jednej stronie albo zawsze z tyłu psuje stateczność.",
+  "source": "art. 61 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1905,
+  "explanation": "Odpowiedź C. Gaśnica musi być zamocowana, na przykład pod fotelem. Luźna, na półce lub między siedzeniami, przy hamowaniu albo zderzeniu staje się pociskiem.",
+  "source": "art. 61 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2026,
+  "explanation": "Odpowiedź C. ESP stabilizuje tor jazdy, na przykład na łuku drogi: przyhamowuje pojedyncze koła, gdy auto zaczyna wpadać w poślizg. Blokowaniu kół przy hamowaniu zapobiega ABS.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2535,
+  "explanation": "Odpowiedź C. W deszczu przede wszystkim zmniejsz prędkość, bo droga hamowania się wydłuża. Koleiny są pełne wody, a kontrola trakcji pomaga utrzymać przyczepność.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2536,
+  "explanation": "Odpowiedź A. W koleinie z wodą płynnie zmniejsz prędkość, nie hamując gwałtownie. Szarpnięcie hamulcem albo gazem grozi aquaplaningiem i poślizgiem.",
+  "source": "technika jazdy, art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3429,
+  "explanation": "Odpowiedź A. We mgle zmniejsz prędkość. Światła drogowe odbijają się od mgły i oślepiają, a jazda tuż za innym autem nie zostawia miejsca na hamowanie.",
+  "source": "art. 30 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3723,
+  "explanation": "Odpowiedź A. Trójkąt ostrzegawczy jest obowiązkowym wyposażeniem każdego samochodu osobowego, tak jak gaśnica. Apteczki i koła zapasowego przepisy nie wymagają.",
+  "source": "rozporządzenie w sprawie warunków technicznych pojazdów oraz zakresu ich niezbędnego wyposażenia",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3724,
+  "explanation": "Odpowiedź B. Gaśnica jest obowiązkowym wyposażeniem samochodu osobowego, obok trójkąta ostrzegawczego. Apteczka i koło zapasowe nie są wymagane.",
+  "source": "rozporządzenie w sprawie warunków technicznych pojazdów oraz zakresu ich niezbędnego wyposażenia",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3784,
+  "explanation": "Odpowiedź A. Bieżnik opony bez wskaźnika zużycia musi mieć co najmniej 1,6 mm głębokości.",
+  "source": "rozporządzenie w sprawie warunków technicznych pojazdów oraz zakresu ich niezbędnego wyposażenia",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3856,
+  "explanation": "Odpowiedź A. Zbyt słaby nacisk na hamulec wydłuża drogę hamowania. Blokowanie kół i utrata sterowności grożą przy zbyt mocnym hamowaniu bez ABS.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3860,
+  "explanation": "Odpowiedź A. ABS nie pozwala kołom się zablokować, więc nawet w poślizgu bocznym podczas hamowania auto da się skręcić. Działa na prostej i na zakręcie, a nie tylko w jednym z tych przypadków.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3861,
+  "explanation": "Odpowiedź B. Jeśli zwolnisz hamulec postojowy, zanim sprzęgło złapie i silnik zacznie ciągnąć, auto stoczy się do tyłu.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3882,
+  "explanation": "Odpowiedź B. Czerwona lampka układu hamulcowego to sygnał poważnej usterki, na przykład zbyt niskiego poziomu płynu hamulcowego. Zatrzymaj się i sprawdź, zamiast jechać dalej.",
+  "source": "obsługa pojazdu, art. 66 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3885,
+  "explanation": "Odpowiedź A. Czerwona lampka układu chłodzenia ostrzega przed przegrzaniem, czyli zbyt wysoką temperaturą płynu chłodniczego.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3890,
+  "explanation": "Odpowiedź A. Gęsty czarny lub niebieski dym z rury wydechowej świadczy o usterce, na przykład o spalaniu oleju albo złym składzie mieszanki. Lampka ciśnienia oleju świecąca przed uruchomieniem silnika to normalny test.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3891,
+  "explanation": "Odpowiedź C. Koło dojazdowe przeznaczone jest do krótkiej jazdy po uszkodzeniu opony, więc jego krótkotrwałe użycie jest dozwolone. Zużyte hamulce i uszkodzone amortyzatory zagrażają bezpieczeństwu.",
+  "source": "obsługa pojazdu, art. 66 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4160,
+  "explanation": "Odpowiedź C. Gdy mgła ogranicza widoczność do mniej niż 50 m, możesz włączyć tylne światła przeciwmgłowe. Drogowe oślepiają we mgle, a mniejszy odstęp jest niebezpieczny.",
+  "source": "art. 30 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4362,
+  "explanation": "Odpowiedź A. Na początku deszczu woda miesza się z kurzem, olejem i gumą na jezdni i tworzy śliską warstwę. Później deszcz ją spłukuje.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4368,
+  "explanation": "Odpowiedź C. Źle ustawione światła oświetlają za krótki albo przesunięty kawałek drogi i oślepiają innych. Niższa prędkość nie ogranicza pola widzenia, a ABS nie ma z nim związku.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4534,
+  "explanation": "Odpowiedź A. Na śniegu unikaj gwałtownych ruchów kierownicą, gazem i hamulcem. Kontrola trakcji pomaga, a przyspieszanie na podjeździe grozi buksowaniem.",
+  "source": "technika jazdy w zimie, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4592,
+  "explanation": "Odpowiedź C. Bez działających świateł stop jadący z tyłu nie widzą, że hamujesz, więc auto nie może jechać. Czujniki parkowania i klimatyzacja nie wpływają na bezpieczeństwo ruchu.",
+  "source": "art. 66 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4593,
+  "explanation": "Odpowiedź C. Czerwona lampka ciśnienia oleju oznacza ryzyko zatarcia silnika. Natychmiast zatrzymaj auto w bezpiecznym miejscu i wyłącz silnik.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6340,
+  "explanation": "Odpowiedź C. Poduszki powietrzne zmniejszają obrażenia osób w aucie podczas zderzenia. Nie chronią samego auta i nie dają pełnej ochrony, zwłaszcza bez zapiętych pasów.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6378,
+  "explanation": "Odpowiedź B. W dobrze ustawionych lusterkach zewnętrznych widzisz obszar za autem i kawałek jego boku, co ułatwia ocenę odległości.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7451,
+  "explanation": "Odpowiedź C. Ładunek wystający z tyłu samochodu osobowego może być oznaczony czerwoną chorągiewką o wymiarach co najmniej 50 × 50 cm.",
+  "source": "art. 61 ust. 9 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7452,
+  "explanation": "Odpowiedź B. Rzeczywista masa całkowita przyczepy ciągniętej przez samochód osobowy nie może przekraczać rzeczywistej masy całkowitej samochodu, który ją ciągnie.",
+  "source": "art. 62 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7454,
+  "explanation": "Odpowiedź A. Holowanie na autostradzie jest zabronione. Wyjątek dotyczy tylko pojazdów przeznaczonych do holowania, które ściągają auto do najbliższego wyjazdu lub miejsca obsługi podróżnych. Na drodze ekspresowej i w strefie zamieszkania holować wolno.",
+  "source": "art. 31 ust. 2 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7457,
+  "explanation": "Odpowiedź C. Łańcuchów przeciwślizgowych wolno używać tylko na drodze pokrytej śniegiem. Pora roku i temperatura nie mają tu znaczenia.",
+  "source": "art. 60 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7463,
+  "explanation": "Odpowiedź B. ABS nie dopuszcza do zablokowania kół podczas gwałtownego hamowania, więc auto da się dalej skręcać. Nie zawsze skraca drogę hamowania, a poślizgowi przy ruszaniu zapobiega ASR.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7518,
+  "explanation": "Odpowiedź C. Szybsze miganie kontrolki kierunkowskazów najczęściej oznacza przepaloną żarówkę jednego z kierunkowskazów.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7519,
+  "explanation": "Odpowiedź C. Poziom oleju sprawdza się przed uruchomieniem zimnego silnika albo kilka minut po jego wyłączeniu, gdy olej spłynie do miski. Przy pracującym silniku albo od razu po wyłączeniu odczyt jest fałszywy.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7708,
+  "explanation": "Odpowiedź B. Samochodem osobowym rusza się na pierwszym biegu. Na drugim łatwo zgasić silnik i przegrzać sprzęgło.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9065,
+  "explanation": "Odpowiedź C. ASR ogranicza buksowanie kół napędowych, więc najbardziej pomaga przy nagłym przyspieszaniu na mokrej nawierzchni. Przy zjeżdżaniu ze wzniesienia nic nie robi.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9067,
+  "explanation": "Odpowiedź C. ASR zapobiega buksowaniu kół napędowych, czyli najlepiej działa przy gwałtownym ruszaniu na śliskiej nawierzchni.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9068,
+  "explanation": "Odpowiedź A. ESP stabilizuje tor jazdy. Najbardziej pomaga na ostrym zakręcie, gdy auto zaczyna zjeżdżać z zamierzonego toru.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9070,
+  "explanation": "Odpowiedź C. ESP przyhamowuje pojedyncze koła, gdy auto zaczyna uciekać z toru jazdy. Najbardziej przydaje się na kilku zakrętach następujących po sobie.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10081,
+  "explanation": "Odpowiedź A. Nie wolno holować pojazdu z niesprawnym układem kierowniczym, chyba że sposób holowania (na przykład na lawecie) wyklucza potrzebę kierowania nim. Obszar nie ma tu znaczenia.",
+  "source": "art. 31 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10109,
+  "explanation": "Odpowiedź B. Motocykl holuje się na połączeniu giętkim, a pojazd holowany na połączeniu giętkim musi mieć sprawne dwa układy hamulcowe.",
+  "source": "art. 31 ust. 1 pkt 4 i 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7465,
+  "explanation": "Tak. Postój dozwolony jest tylko tam i tak, by pojazd nie stwarzał zagrożenia. Na wzniesieniu zaciągnij hamulec postojowy, wrzuć bieg i skręć koła, żeby auto się nie stoczyło.",
+  "source": "art. 46 ust. 1 i 5 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Przepis nie mówi wprost o stoczeniu się pojazdu. Proszę sprawdzić, czy ta podstawa wystarczy."
+ },
+ {
+  "id": 2025,
+  "explanation": "Odpowiedź C. ASR przeciwdziała buksowaniu kół napędowych podczas ruszania i przyspieszania. Blokowaniu kół przy hamowaniu zapobiega ABS.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3340,
+  "explanation": "Odpowiedź A. Żeby ruszyć płynnie, stopniowo zwalniaj sprzęgło, lekko dodając gazu. Gwałtowne puszczenie sprzęgła kończy się szarpnięciem albo zgaśnięciem silnika.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3626,
+  "explanation": "Odpowiedź B. Co najmniej 1 m odstępu trzeba zachować przy wyprzedzaniu roweru, a także motocykla, hulajnogi elektrycznej czy kolumny pieszych. Przy wymijaniu i omijaniu przepis wymaga tylko bezpiecznego odstępu.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3634,
+  "explanation": "Odpowiedź B. Droga hamowania rośnie z kwadratem prędkości. Dwa razy szybciej oznacza mniej więcej cztery razy dłuższe hamowanie.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3651,
+  "explanation": "Odpowiedź A. Droga zatrzymania to droga przejechana w czasie reakcji kierowcy plus droga hamowania. Czas reakcji wpływa na nią bezpośrednio.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3652,
+  "explanation": "Odpowiedź B. Na drogę zatrzymania bezpośrednio wpływają prędkość i stan nawierzchni: im szybciej i bardziej ślisko, tym dłużej.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3857,
+  "explanation": "Odpowiedź B. Bez ABS zbyt mocne hamowanie blokuje koła, a zablokowanymi kołami nie da się skręcić. Auto traci sterowność.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3858,
+  "explanation": "Odpowiedź B. Z ABS hamuje się szybko i mocno, trzymając pedał wciśnięty. Pulsacyjne hamowanie jest potrzebne tylko w aucie bez ABS.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3859,
+  "explanation": "Odpowiedź A. Pulsowanie pedału oznacza, że ABS działa. Utrzymuj nacisk, a nie odpuszczaj hamulca.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4364,
+  "explanation": "Odpowiedź A. Im szybciej jedziesz, tym bardziej wzrok skupia się na odległym punkcie przed autem, a kąt widzenia się zawęża.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4371,
+  "explanation": "Odpowiedź B. Wraz ze wzrostem prędkości kąt widzenia się zmniejsza i coraz gorzej widzisz to, co dzieje się z boku drogi.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7461,
+  "explanation": "Odpowiedź C. Najdłużej hamuje się na lodzie, bo przyczepność opon jest tam najmniejsza. Na mokrej drodze jest gorzej niż na suchej, ale lepiej niż na oblodzonej.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9035,
+  "explanation": "Odpowiedź A. Im większa prędkość, tym węższe pole widzenia. Kierowca gorzej dostrzega pieszych i auta z boku.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10960,
+  "explanation": "Odpowiedź C. Policjant nie zatrzyma prawa jazdy, jeśli kierujący przekroczył prędkość, ratując dobro chronione prawem, na przykład życie człowieka, a niebezpieczeństwa nie dało się uniknąć inaczej.",
+  "source": "art. 135 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10961,
+  "explanation": "Odpowiedź C. Gdy przekroczenie prędkości służyło ratowaniu ludzkiego życia, a zagrożenia nie dało się uniknąć inaczej, policjant odstępuje od zatrzymania prawa jazdy.",
+  "source": "art. 135 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13052,
+  "explanation": "Odpowiedź A. Na autostradzie i drodze ekspresowej trzeba trzymać odstęp w metrach co najmniej równy połowie prędkości w km/h, na przykład 60 m przy 120 km/h. Nie dotyczy to wyprzedzania.",
+  "source": "art. 19 ust. 3a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13054,
+  "explanation": "Odpowiedź B. Pojazd z urządzeniem wystającym do przodu ponad 1,5 m od siedzenia kierowcy może jechać najwyżej 30 km/h na obszarze zabudowanym i 60 km/h poza nim.",
+  "source": "art. 20 ust. 6 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13064,
+  "explanation": "Odpowiedź A. Na obszarze zabudowanym dopuszczalna prędkość każdego pojazdu, także czterokołowca, wynosi 50 km/h. Wyjątkiem jest strefa zamieszkania (20 km/h) i przewóz dziecka do 7 lat czterokołowcem (40 km/h).",
+  "source": "art. 20 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13560,
+  "explanation": "Odpowiedź A. Każdy kierujący pojazdem, nie tylko samochodem, musi jechać z prędkością, która pozwala panować nad pojazdem, wszędzie, a nie tylko w mieście.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13561,
+  "explanation": "Odpowiedź A. Prędkość bezpieczna to taka, przy której panujesz nad pojazdem w danych warunkach. Może być niższa od limitu ze znaku.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13562,
+  "explanation": "Odpowiedź A. Prędkość dostosowuje się między innymi do widoczności: trzeba móc zatrzymać się na widocznym odcinku drogi. Dopuszczalnego limitu i tak nie wolno przekroczyć, ale w złej widoczności jedzie się wolniej.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Odpowiedź z bazy mówi „niezależnie od limitów prędkości”, co można źle zrozumieć. Proszę sprawdzić, czy wyjaśnienie dobrze to prostuje."
+ },
+ {
+  "id": 13569,
+  "explanation": "Odpowiedź C. Czas reakcji kierowcy się nie zmienia, ale przy większej prędkości auto pokonuje w nim dłuższy odcinek. Na reakcję zostaje więc mniej czasu w stosunku do odległości od zagrożenia.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13580,
+  "explanation": "Tak. Nocą na krętej, nieoświetlonej drodze widzisz tylko to, co oświetlają reflektory. Jedź tak, żeby zatrzymać się przed przeszkodą, którą zobaczysz w ostatniej chwili, nawet jeśli limit pozwala na więcej.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13592,
+  "explanation": "Tak. Szybko jadące auto wcześniej było daleko, więc inni uczestnicy ruchu źle oceniają jego odległość i prędkość i mogą go nie zauważyć na czas.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13594,
+  "explanation": "Tak. 100 km/h to 100 000 m na 3600 s, czyli około 27,8 m na sekundę.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3759,
+  "explanation": "Odpowiedź B. Podczas mgły włączasz światła mijania albo przednie przeciwmgłowe, albo oba naraz. Same światła do jazdy dziennej nie wystarczą, a drogowe odbijają się od mgły.",
+  "source": "art. 30 ust. 1 pkt 1 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3781,
+  "explanation": "Odpowiedź B. Ksenonu nie wolno wkładać do reflektora przystosowanego do halogenów, bo rozprasza światło i oślepia innych kierujących.",
+  "source": "art. 66 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3785,
+  "explanation": "Odpowiedź C. Bez działającego kierunkowskazu nie zasygnalizujesz zmiany kierunku, więc auto nie może jechać. Brudny filtr powietrza i świece nie zagrażają bezpośrednio innym.",
+  "source": "art. 66 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4367,
+  "explanation": "Odpowiedź C. Oślepiające światła aut z przeciwka na chwilę zawężają pole widzenia. Klimatyzacja i lusterko wewnętrzne tego nie robią.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6361,
+  "explanation": "Odpowiedź A. Światła drogowe przełącza się na mijania, gdy z przeciwka nadjeżdża inny pojazd. Deszcz ani wjazd do miasta same w sobie tego nie wymagają.",
+  "source": "art. 51 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6362,
+  "explanation": "Odpowiedź B. Za pojazdem poprzedzającym przełączasz drogowe na mijania wtedy, gdy możesz oślepić jego kierowcę.",
+  "source": "art. 51 ust. 3 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6443,
+  "explanation": "Odpowiedź C. Za wysoko ustawione światła mijania oślepiają kierujących jadących z przeciwka.",
+  "source": "art. 66 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6451,
+  "explanation": "Odpowiedź B. Źle ustawione światła mijania (na przykład za nisko) słabiej oświetlają drogę i pogarszają widoczność w nocy.",
+  "source": "art. 66 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3625,
+  "explanation": "Odpowiedź B. Przy wymijaniu zachowujesz bezpieczny odstęp, którego wielkość zależy od szerokości jezdni i warunków ruchu. W razie potrzeby zjeżdżasz w prawo, zwalniasz albo zatrzymujesz się.",
+  "source": "art. 23 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3627,
+  "explanation": "Odpowiedź C. Przy omijaniu przeszkody odstęp ma być bezpieczny, a jego wielkość zależy od warunków. Przepis nie podaje stałej liczby metrów.",
+  "source": "art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3628,
+  "explanation": "Odpowiedź A. Wyprzedzając samochód, zachowujesz bezpieczny odstęp zależny od warunków. Minimum 1 m dotyczy tylko wyprzedzania roweru, motocykla, hulajnogi i podobnych uczestników ruchu oraz kolumny pieszych.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3629,
+  "explanation": "Odpowiedź C. Wyprzedzając motocykl, zachowaj bezpieczny odstęp, nie mniejszy niż 1 m.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3761,
+  "explanation": "Odpowiedź B. Poza obszarem zabudowanym we mgle, podczas wyprzedzania lub omijania, dajesz krótkie sygnały dźwiękowe. Tylne przeciwmgłowe włącza się dopiero przy widoczności poniżej 50 m.",
+  "source": "art. 30 ust. 1 pkt 1 lit. b ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3778,
+  "explanation": "Odpowiedź C. Przy wymijaniu w nocy nie patrz w światła z przeciwka, bo cię oślepią. Patrz w prawo od nich, na prawą krawędź jezdni, i wypatruj tam przeszkód.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7512,
+  "explanation": "Odpowiedź B. Holowany samochód oznacza się z tyłu po lewej stronie trójkątem odblaskowym. Zamiast trójkąta może wysyłać żółte sygnały błyskowe, a przy złej widoczności ma też włączone światła pozycyjne.",
+  "source": "art. 31 ust. 1 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7515,
+  "explanation": "Odpowiedź C. Kierujący musi dbać o czytelność tablic rejestracyjnych. Nie wolno zasłaniać ich ładunkiem ani niczym innym.",
+  "source": "art. 60 ust. 1 pkt 3 i ust. 1a oraz art. 61 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7516,
+  "explanation": "Odpowiedź C. Zabronione jest umieszczanie na pojeździe znaku innego państwa niż to, w którym pojazd zarejestrowano.",
+  "source": "art. 60 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10805,
+  "explanation": "Tak. Pilot pilotujący przejazd pojazdu nienormatywnego może dawać polecenia i sygnały uczestnikom ruchu, a ty musisz się do nich stosować.",
+  "source": "art. 6 ust. 1 pkt 12 i art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1452,
+  "explanation": "Nie. Nawet gdy tunel jest pusty, jedziesz możliwie blisko prawej krawędzi jezdni, czyli prawym pasem. Lewy pas służy do wyprzedzania.",
+  "source": "art. 16 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1480,
+  "explanation": "Tak. Na autostradzie jezdnia jest jednokierunkowa, a pasy ruchu są wyznaczone, więc wyprzedzanie z prawej strony jest dozwolone przy zachowaniu ostrożności.",
+  "source": "art. 24 ust. 10 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4155,
+  "explanation": "Tak. Tablica F-14b z napisem 200 m stoi 200 m przed pasem wyłączania. Jeśli chcesz zjechać, pora zmienić pas na prawy, zawczasu i z kierunkowskazem.",
+  "source": "§ 74 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych, art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6067,
+  "explanation": "Nie. Strzałka na prawym pasie wskazuje w lewo, czyli każe zjechać na sąsiedni pas, bo ten pas się kończy. To koniec pasa, a nie początek wyjazdu z autostrady.",
+  "source": "§ 87 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych (P-9)",
+  "status": "do sprawdzenia",
+  "note": "Na zdjęciu widać strzałkę P-9 i szeroką linię przerywaną. Proszę potwierdzić, że chodzi o koniec pasa włączania."
+ },
+ {
+  "id": 6165,
+  "explanation": "Nie. W tunelu nie wolno zatrzymywać pojazdu. Wyjątkiem jest zatrzymanie wymuszone sytuacją na drodze, na przykład korkiem, albo awarią.",
+  "source": "art. 49 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6203,
+  "explanation": "Nie. Na autostradzie cofanie jest zabronione zawsze. Światła awaryjne niczego tu nie zmieniają.",
+  "source": "art. 23 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6207,
+  "explanation": "Nie. Znak D-7 oznacza drogę ekspresową, a na drodze ekspresowej cofanie jest zabronione.",
+  "source": "art. 23 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6208,
+  "explanation": "Tak. Cofanie jest zabronione na drodze ekspresowej, a także na autostradzie, w tunelu, na moście i na wiadukcie.",
+  "source": "art. 23 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6302,
+  "explanation": "Tak. Gdy na autostradzie auto stoi po wypadku, włączasz światła awaryjne i stawiasz trójkąt 100 m za pojazdem. Obowiązek trwa przez cały postój.",
+  "source": "art. 50 ust. 1 pkt 1 i ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6306,
+  "explanation": "Nie. Na zwykłej drodze poza obszarem zabudowanym postój zepsutego auta na poboczu trzeba sygnalizować tylko wtedy, gdy nie jest ono widoczne z dostatecznej odległości. Tu auto widać z daleka.",
+  "source": "art. 50 ust. 1 pkt 2 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6347,
+  "explanation": "Odpowiedź B. Gdy w tunelu zatrzymujesz się w korku, zostaw co najmniej 5 m odstępu od pojazdu przed sobą.",
+  "source": "art. 47a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6356,
+  "explanation": "Odpowiedź A. W gęstej mgle tor jazdy utrzymasz, patrząc na linie wyznaczające pasy ruchu. Znaki pionowe widać za późno, a nawigacja nie pokazuje dokładnego położenia na pasie.",
+  "source": "art. 30 ust. 1 ustawy Prawo o ruchu drogowym, technika jazdy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6366,
+  "explanation": "Odpowiedź C. Na autostradzie patrzysz głównie przed siebie, ale regularnie kontrolujesz w lusterkach, co dzieje się za tobą, bo inni jadą szybko i mogą wyprzedzać.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7249,
+  "explanation": "Odpowiedź B. Znak D-7 oznacza drogę ekspresową. Na jednojezdniowej drodze ekspresowej samochód osobowy może jechać najwyżej 100 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. c ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8236,
+  "explanation": "Tak. Cofanie jest zabronione w tunelu, na moście, wiadukcie, autostradzie i drodze ekspresowej.",
+  "source": "art. 23 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8428,
+  "explanation": "Nie. Na końcu nagrania widać znak D-7 „droga ekspresowa”, a nie D-9 „autostrada”. Wjeżdżasz na drogę ekspresową.",
+  "source": "§ 48 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8876,
+  "explanation": "Odpowiedź B. Na dwujezdniowej drodze ekspresowej samochód osobowy może jechać najwyżej 120 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. b ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8898,
+  "explanation": "Odpowiedź A. Samochód z przyczepą to zespół pojazdów, a zespół pojazdów może jechać autostradą najwyżej 80 km/h.",
+  "source": "art. 20 ust. 3 pkt 2 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9791,
+  "explanation": "Tak. Na autostradzie postój z powodu awarii lub wypadku sygnalizuje się zawsze: światłami awaryjnymi i trójkątem 100 m za pojazdem.",
+  "source": "art. 50 ust. 1 pkt 1 i ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9792,
+  "explanation": "Tak. Na drodze ekspresowej, tak jak na autostradzie, postój po awarii lub wypadku sygnalizuje się zawsze: światłami awaryjnymi i trójkątem 100 m za pojazdem.",
+  "source": "art. 50 ust. 1 pkt 1 i ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10060,
+  "explanation": "Odpowiedź B. Na autostradzie hamujesz dopiero po wjechaniu na pas wyłączania. Hamowanie na pasie ruchu zaskoczyłoby szybko jadących za tobą.",
+  "source": "art. 19 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10071,
+  "explanation": "Odpowiedź B. Na autostradzie obserwuj całą jezdnię i pobocze, zarówno przed autem, jak i za nim, żeby wcześnie zauważyć zagrożenie i szybciej jadących.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10080,
+  "explanation": "Odpowiedź A. Samochodem osobowym nie wolno holować na autostradzie. Do najbliższego wyjazdu lub miejsca obsługi podróżnych może holować tylko pojazd przeznaczony do holowania, czyli pomoc drogowa.",
+  "source": "art. 31 ust. 2 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10160,
+  "explanation": "Nie. Widoczne znaki to nie D-10 „koniec autostrady”. Jedziesz drogą ekspresową, a znaki dotyczą jej końca.",
+  "source": "§ 48 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Znaki na filmie są małe. Proszę sprawdzić, czy to D-8 z tabliczką T-1a."
+ },
+ {
+  "id": 10161,
+  "explanation": "Tak. Znak D-8, przekreślony symbol samochodu na niebieskim tle, oznacza koniec drogi ekspresowej.",
+  "source": "§ 48 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10183,
+  "explanation": "Nie. Pod znakiem D-8 jest tabliczka T-1a z odległością, więc droga ekspresowa skończy się dopiero po podanym odcinku, a nie bezpośrednio za znakiem.",
+  "source": "§ 48 ust. 1 i § 50 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Tabliczki na filmie nie widać wyraźnie. Proszę potwierdzić, że pod znakiem jest T-1a z odległością."
+ },
+ {
+  "id": 10398,
+  "explanation": "Nie. Tunel jest w mieście, na obszarze zabudowanym, a ponadto przepis o odstępie w długim tunelu wymaga dla samochodu osobowego 50 m, nie 100 m.",
+  "source": "art. 19 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10481,
+  "explanation": "Tak. Na autostradzie zwalniasz dopiero na pasie wyłączania, a nie na pasie ruchu. Wtedy nie zaskakujesz szybko jadących za tobą.",
+  "source": "art. 19 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10499,
+  "explanation": "Nie. Także na autostradzie jedziesz możliwie blisko prawej krawędzi jezdni. Lewe pasy służą do wyprzedzania.",
+  "source": "art. 16 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10511,
+  "explanation": "Tak. Znaki na końcu nagrania informują o końcu drogi ekspresowej. Dalej obowiązują inne zasady i inne limity prędkości.",
+  "source": "§ 48 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Znaki na filmie są małe. Proszę potwierdzić, że to D-8."
+ },
+ {
+  "id": 10536,
+  "explanation": "Nie. Na drodze nie ma znaku D-9 „autostrada”, a przy jezdni stoi znak przystanku autobusowego, którego na autostradzie być nie może.",
+  "source": "§ 48 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13037,
+  "explanation": "Odpowiedź A. Poza obszarem zabudowanym w tunelu dłuższym niż 500 m samochodem osobowym trzymasz co najmniej 50 m odstępu. 80 m dotyczy zespołów pojazdów i cięższych pojazdów.",
+  "source": "art. 19 ust. 4 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13664,
+  "explanation": "Tak. Droga ekspresowa ma tu jezdnię jednokierunkową z wyznaczonymi pasami ruchu, więc wyprzedzanie z prawej strony jest dozwolone.",
+  "source": "art. 24 ust. 10 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13670,
+  "explanation": "Nie. Samochód z przyczepą może jechać autostradą najwyżej 80 km/h, także podczas wyprzedzania.",
+  "source": "art. 20 ust. 3 pkt 2 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6387,
+  "explanation": "Odpowiedź A. Liczbę miejsc, a więc liczbę osób, które można przewieźć, określa dowód rejestracyjny.",
+  "source": "art. 63 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6391,
+  "explanation": "Odpowiedź B. Prawo jazdy kategorii B uprawnia do kierowania samochodem przeznaczonym do przewozu najwyżej 9 osób łącznie z kierowcą. 10 osób to już autobus, czyli kategoria D.",
+  "source": "art. 2 pkt 40 ustawy Prawo o ruchu drogowym, art. 6 ust. 1 pkt 6 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6401,
+  "explanation": "Odpowiedź A. Z kategorią B możesz kierować samochodem do 3,5 t z przyczepą lekką (do 750 kg). Zespół samochodu osobowego z przyczepą o łącznej DMC 4,5 t wymaga kategorii B z kodem 96 albo BE, a ciągnik z dwiema przyczepami jest niedozwolony.",
+  "source": "art. 6 ust. 1 pkt 6 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6413,
+  "explanation": "Odpowiedź C. Okresowe badanie techniczne robi się przed upływem terminu wpisanego w dowodzie rejestracyjnym. Odstęp między badaniami zależy od wieku i rodzaju auta, więc nie jest zawsze taki sam.",
+  "source": "art. 81 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6414,
+  "explanation": "Odpowiedź C. Po upływie terminu ważności prawo jazdy nie uprawnia do kierowania. Nie ma żadnego okresu przejściowego.",
+  "source": "art. 102 ust. 1 pkt 1 ustawy o kierujących pojazdami, art. 135 ust. 1 pkt 1 lit. b ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6416,
+  "explanation": "Odpowiedź B. Dodatkowe badanie techniczne robi się między innymi na skierowanie organu kontroli ruchu drogowego, na przykład policjanta. Zmiana właściciela ani koniec umowy OC takiego obowiązku nie powodują.",
+  "source": "art. 81 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6419,
+  "explanation": "Odpowiedź C. Badania techniczne przeprowadza się wyłącznie w podstawowej albo okręgowej stacji kontroli pojazdów, a nie w warsztacie.",
+  "source": "art. 83 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10089,
+  "explanation": "Odpowiedź C. Nieważne prawo jazdy nie uprawnia do kierowania. Nie ma żadnego tygodnia ani 30 dni tolerancji.",
+  "source": "art. 4 ustawy o kierujących pojazdami",
+  "status": "do sprawdzenia",
+  "note": "Proszę sprawdzić podstawę prawną."
+ },
+ {
+  "id": 10090,
+  "explanation": "Odpowiedź C. Polska kategoria B pozwala kierować ciągnikiem rolniczym tylko w kraju. Za granicą do ciągnika potrzebna jest kategoria T.",
+  "source": "art. 6 ust. 3 pkt 1 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10091,
+  "explanation": "Odpowiedź A. Kto ma prawo jazdy kategorii B od co najmniej 3 lat, może w Polsce kierować motocyklem do 125 cm³ i mocy do 11 kW. Nie ma ograniczenia prędkości do 30 km/h.",
+  "source": "art. 6 ust. 1 pkt 6 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10093,
+  "explanation": "Odpowiedź C. Kategoria B pozwala kierować samochodem z przyczepą, jeśli łączna dopuszczalna masa całkowita zespołu nie przekracza 3,5 t. Prędkość nie jest ograniczona do 30 km/h.",
+  "source": "art. 6 ust. 1 pkt 6 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10094,
+  "explanation": "Odpowiedź A. Międzynarodowe prawo jazdy wydaje starosta, a nie wojewoda.",
+  "source": "art. 10 ust. 1 ustawy o kierujących pojazdami",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, że art. 10 ust. 1 obejmuje także międzynarodowe prawo jazdy."
+ },
+ {
+  "id": 10095,
+  "explanation": "Odpowiedź A. Liczbę miejsc w samochodzie, a więc dozwoloną liczbę przewożonych osób, znajdziesz w dowodzie rejestracyjnym.",
+  "source": "art. 63 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10108,
+  "explanation": "Odpowiedź B. Kategoria B obejmuje także uprawnienia kategorii AM, czyli motorower i czterokołowiec lekki, w każdym obszarze.",
+  "source": "art. 6 ust. 1 pkt 6 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 99,
+  "explanation": "Tak. Tramwaj zatrzymuje się na przystanku bez wysepki, więc pasażerowie wchodzą i wychodzą przez jezdnię. Musisz się zatrzymać, żeby mogli bezpiecznie przejść.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 100,
+  "explanation": "Tak. Tramwaj stoi na przystanku bez wysepki dla pasażerów. Pasażerowie przechodzą przez jezdnię, więc trzeba się zatrzymać i ich przepuścić.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 109,
+  "explanation": "Nie. Przy przejściu stoi osoba z tarczą „stop”, która przeprowadza dzieci przez jezdnię. Jej polecenie zatrzymania trzeba wykonać.",
+  "source": "art. 6 ust. 1 pkt 6 i art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 975,
+  "explanation": "Tak. Na tablicy nad jezdnią świecą się znaki A-30 „inne niebezpieczeństwo”, które ostrzegają przed zagrożeniem. Trzeba zachować szczególną ostrożność.",
+  "source": "art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1000,
+  "explanation": "Tak. Znak A-14 „roboty na drodze” i zapory na jezdni zapowiadają roboty drogowe, czyli zwężenia, wolniejszy ruch i pracowników na drodze.",
+  "source": "rozporządzenie w sprawie znaków i sygnałów drogowych (A-14)",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1052,
+  "explanation": "Tak. Czerwone punktowe elementy odblaskowe na jezdni wyznaczają jej prawą krawędź.",
+  "source": "§ 85 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1056,
+  "explanation": "Nie. Białe punktowe elementy odblaskowe wyznaczają pasy ruchu albo lewą krawędź jezdni. Za nimi nie ma pobocza, bo prawą krawędź oznacza się elementami czerwonymi.",
+  "source": "§ 85 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1058,
+  "explanation": "Nie. Prawą krawędź jezdni wyznaczają czerwone punktowe elementy odblaskowe. Białe oznaczają pasy ruchu albo lewą krawędź.",
+  "source": "§ 85 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1142,
+  "explanation": "Tak. Wyjeżdżasz z parkingu przy osiedlu, który nie jest drogą publiczną, więc włączasz się do ruchu. Musisz zachować szczególną ostrożność i ustąpić pierwszeństwa.",
+  "source": "art. 17 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1368,
+  "explanation": "Nie. Na tej drodze stoi znak B-2 „zakaz wjazdu”, więc nie wolno nią wjechać do myjni.",
+  "source": "rozporządzenie w sprawie znaków i sygnałów drogowych (B-2)",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1674,
+  "explanation": "Tak. Tuż przy jezdni idzie grupa dzieci, a chodnik na moście jest wąski. Odsuń się od prawej krawędzi, zachowując bezpieczny odstęp, bo dziecko może nagle wejść na jezdnię.",
+  "source": "art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę sprawdzić podstawę prawną i czy wyjaśnienie dobrze opisuje sytuację."
+ },
+ {
+  "id": 1725,
+  "explanation": "Nie. Nie wolno zatrzymywać się na przejeździe kolejowym ani bliżej niż 10 m od niego, także żeby wysadzić pasażera.",
+  "source": "art. 49 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1793,
+  "explanation": "Tak. Na obszarze zabudowanym, zbliżając się do przystanku, zwolnij, a w razie potrzeby zatrzymaj się, żeby autobus sygnalizujący odjazd mógł włączyć się do ruchu.",
+  "source": "art. 18 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2286,
+  "explanation": "Tak. Zjeżdżając z drogi do posesji, zmieniasz kierunek jazdy, a to wymaga szczególnej ostrożności.",
+  "source": "art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2287,
+  "explanation": "Tak. Wyjazd z posesji na drogę to włączanie się do ruchu. Trzeba zachować szczególną ostrożność i ustąpić pierwszeństwa.",
+  "source": "art. 17 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2292,
+  "explanation": "Tak. Wjazd z drogi gruntowej na drogę o nawierzchni twardej to włączanie się do ruchu, które wymaga szczególnej ostrożności i ustąpienia pierwszeństwa.",
+  "source": "art. 17 ust. 1 pkt 2 i ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2305,
+  "explanation": "Tak. Wjeżdżasz na jezdnię z drogi, która nie jest drogą publiczną, czyli włączasz się do ruchu. Obowiązuje szczególna ostrożność.",
+  "source": "art. 17 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, z jakiej drogi wyjeżdża pojazd na filmie."
+ },
+ {
+  "id": 2308,
+  "explanation": "Tak. Ruszając z zatoki po postoju, włączasz się do ruchu. Musisz zachować szczególną ostrożność i ustąpić pierwszeństwa jadącym jezdnią.",
+  "source": "art. 17 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2319,
+  "explanation": "Tak. Zbliżasz się do przejścia dla pieszych, przy którym idą ludzie. Przed przejściem kierujący zawsze zachowuje szczególną ostrożność.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2325,
+  "explanation": "Tak. Zbliżasz się do przejścia dla pieszych, a przed nim zawsze obowiązuje szczególna ostrożność.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2326,
+  "explanation": "Tak. Przy przejściu dla pieszych stoją ludzie, a zbliżając się do przejścia, musisz zachować szczególną ostrożność i ustąpić pierwszeństwa pieszym.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2328,
+  "explanation": "Tak. Znak D-6 zapowiada przejście dla pieszych. Zbliżając się do niego, musisz zachować szczególną ostrożność.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2332,
+  "explanation": "Tak. Zbliżasz się do przejazdu kolejowego. Tu zawsze obowiązuje szczególna ostrożność i upewnienie się, że nie nadjeżdża pociąg.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2333,
+  "explanation": "Nie. Przy przejeździe kolejowym nikt nie jest zwolniony ze szczególnej ostrożności, nawet gdy sygnalizacja nie świeci.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2335,
+  "explanation": "Tak. We mgle, gdy przejrzystość powietrza jest zmniejszona, kierujący musi zachować szczególną ostrożność.",
+  "source": "art. 30 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2345,
+  "explanation": "Tak. Rowerzysta przejeżdża przez jezdnię przed tobą, więc musisz się zatrzymać, żeby umożliwić mu bezpieczny przejazd.",
+  "source": "art. 27 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Na filmie nie widać wyraźnie oznakowania. Proszę sprawdzić, czy chodzi o przejazd dla rowerów."
+ },
+ {
+  "id": 2347,
+  "explanation": "Tak. Przez jezdnię przechodzi osoba na wózku inwalidzkim. Kierujący musi zachować szczególną ostrożność i zatrzymać się, żeby umożliwić jej przejście.",
+  "source": "art. 26 ust. 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2384,
+  "explanation": "Tak. Wyjeżdżając przez bramę, przejeżdżasz przez drogę dla pieszych, po której chodzą ludzie. Trzeba jechać powoli i ustąpić im pierwszeństwa.",
+  "source": "art. 26 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2387,
+  "explanation": "Tak. Pieszy jest już na przejściu dla pieszych. Musisz ustąpić mu pierwszeństwa, czyli zatrzymać się.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2392,
+  "explanation": "Tak. Osoba na wózku inwalidzkim przejeżdża przez przejście. Musisz się zatrzymać i umożliwić jej przejazd.",
+  "source": "art. 26 ust. 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2397,
+  "explanation": "Nie. Tramwaj stoi na przystanku bez wysepki, a pasażerowie przechodzą przez jezdnię. Trzeba się zatrzymać i ich przepuścić.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2403,
+  "explanation": "Nie. Nie wolno otwierać drzwi ani wysiadać bez upewnienia się, że nie spowoduje to zagrożenia ani utrudnienia ruchu, na przykład dla rowerzysty.",
+  "source": "art. 45 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2429,
+  "explanation": "Tak. Przed wjazdem na tory musisz upewnić się, że z żadnej strony nie zbliża się pociąg.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2434,
+  "explanation": "Tak. Zanim wjedziesz na tory, upewnij się, że w czasie przejazdu nie nadjedzie pociąg.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2442,
+  "explanation": "Nie. Przed przejazdem stoi znak B-20 „stop”. Każdy kierujący musi się przed nim zatrzymać, także wtedy, gdy przed chwilą stał za innym autem.",
+  "source": "§ 21 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2457,
+  "explanation": "Tak. Na drodze leży ranny człowiek. Każdy, kto może pomóc bez narażania siebie, musi się zatrzymać, udzielić pomocy i wezwać pogotowie, na przykład pod numer 112.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2471,
+  "explanation": "Tak. Kierowca obok wygląda na osobę w złym stanie. Trzeba się zatrzymać i sprawdzić, czy nie potrzebuje pomocy, bo może mu grozić utrata zdrowia lub życia.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2491,
+  "explanation": "Tak. Przed przejazdem stoi znak B-20 „stop”, a przed tobą stoi auto. Zatrzymaj się za nim, a gdy ruszy, i tak musisz się zatrzymać przy znaku.",
+  "source": "§ 21 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2492,
+  "explanation": "Tak. Rowerzysta jedzie po przejeździe dla rowerów, a ty musisz ustąpić mu pierwszeństwa, czyli się zatrzymać.",
+  "source": "art. 27 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2493,
+  "explanation": "Tak. Na przejeździe dla rowerów jest rowerzysta. Kierujący musi ustąpić mu pierwszeństwa, więc zatrzymuje się przed przejazdem.",
+  "source": "art. 27 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2824,
+  "explanation": "Nie. Przed mostem stoi znak B-3 „zakaz wjazdu pojazdów silnikowych, z wyjątkiem motocykli jednośladowych”, więc samochód osobowy nie może tam wjechać.",
+  "source": "rozporządzenie w sprawie znaków i sygnałów drogowych (B-3)",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2877,
+  "explanation": "Tak. Podwójna linia ciągła na środku rozdziela pasy dla przeciwnych kierunków ruchu, więc jezdnia jest dwukierunkowa.",
+  "source": "rozporządzenie w sprawie znaków i sygnałów drogowych (P-4)",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2885,
+  "explanation": "Nie. Żółta podwójna linia ciągła oddziela pasy dla przeciwnych kierunków. Pasy po lewej są dla jadących z przeciwka, a żółte linie mają pierwszeństwo przed białymi.",
+  "source": "§ 85 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2899,
+  "explanation": "Nie. Zielone drogowskazy oznaczają drogę ekspresową. Na drodze ekspresowej nie wolno zatrzymywać się poza miejscami do tego wyznaczonymi, także na poboczu.",
+  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2936,
+  "explanation": "Nie. Tramwaj stoi na przystanku bez wysepki, a pasażerowie wchodzą i wychodzą przez jezdnię. Musisz się zatrzymać, aby mogli swobodnie przejść.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2990,
+  "explanation": "Tak. Auto przed tobą potrąciło pieszego. Jako świadek musisz się zatrzymać i pomóc rannemu, a do przyjazdu służb zostajesz na miejscu, żeby przekazać informacje.",
+  "source": "art. 162 § 1 Kodeksu karnego, art. 44 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Art. 44 dotyczy uczestników wypadku. Proszę sprawdzić, czy na filmie kierujący jest uczestnikiem, czy świadkiem."
+ },
+ {
+  "id": 3007,
+  "explanation": "Tak. Na jezdni przed tobą doszło do wypadku. Zatrzymaj się bezpiecznie, włącz światła awaryjne, ustaw trójkąt i zabezpiecz miejsce, żeby nikt nie wjechał w rozbite auto.",
+  "source": "art. 44 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym, art. 162 § 1 Kodeksu karnego",
+  "status": "do sprawdzenia",
+  "note": "Art. 44 dotyczy uczestników wypadku. Proszę sprawdzić podstawę dla świadka."
+ },
+ {
+  "id": 3069,
+  "explanation": "Tak. Znak B-20 „stop” oznacza obowiązek zatrzymania się w wyznaczonym miejscu, czyli przed linią zatrzymania.",
+  "source": "§ 21 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3124,
+  "explanation": "Nie. Osoba z tarczą „stop” przeprowadza dzieci przez jezdnię i daje sygnał do zatrzymania. Musisz się zatrzymać.",
+  "source": "art. 6 ust. 1 pkt 6 i art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3125,
+  "explanation": "Tak. Osoba nadzorująca przejście dzieci podnosi tarczę „stop”, a jej sygnał trzeba wykonać.",
+  "source": "art. 6 ust. 1 pkt 6 i art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3130,
+  "explanation": "Tak. Policjant kieruje ruchem i stoi przodem do ciebie, co oznacza nakaz zatrzymania. Polecenia policjanta są ważniejsze niż zielone światło.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3359,
+  "explanation": "Nie. Na przystanku z zatoką nie wolno się zatrzymywać na całej jej długości, także żeby wysadzić pasażera. Zatoka jest dla autobusów.",
+  "source": "art. 49 ust. 1 pkt 9 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3418,
+  "explanation": "Tak. Gdy na drodze przed tobą zdarzył się wypadek, zawsze musisz się zatrzymać i, jeśli możesz bez narażania siebie, pomóc poszkodowanym i wezwać służby.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "do sprawdzenia",
+  "note": "Odpowiedź z bazy mówi „zawsze”. Proszę sprawdzić, czy wyjaśnienie wystarczająco to uzasadnia."
+ },
+ {
+  "id": 3443,
+  "explanation": "Nie. Na jezdni są też żółte znaki tymczasowe, na przykład z powodu robót. Gdy białe i żółte znaki poziome wskazują co innego, stosujesz się do żółtych.",
+  "source": "§ 85 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3531,
+  "explanation": "Nie. Przy przejściu nie ma pieszych, którzy wchodzą lub są na nim. Zachowujesz szczególną ostrożność, ale nie musisz się zatrzymywać.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę sprawdzić na filmie, czego dokładnie dotyczy obowiązek zatrzymania."
+ },
+ {
+  "id": 3568,
+  "explanation": "Tak. Omijając zaparkowane auta, zjeżdżasz na lewy pas w chwili, gdy z przeciwka nadjeżdża inny pojazd. Zmuszasz go do hamowania, więc stwarzasz zagrożenie.",
+  "source": "art. 23 ust. 1 pkt 2 i art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, na czym polega zagrożenie."
+ },
+ {
+  "id": 3662,
+  "explanation": "Nie. Przed przejazdem nie ma znaku B-20 „stop” ani czerwonego światła. Zachowujesz szczególną ostrożność i upewniasz się, że nie jedzie pociąg, ale nie musisz się zatrzymywać.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3670,
+  "explanation": "Nie. Gdy w wypadku są ranni, nie usuwa się pojazdu, bo trzeba ustalić przebieg zdarzenia. Pojazd usuwa się tylko wtedy, gdy nikt nie jest ranny ani zabity.",
+  "source": "art. 44 ust. 1 pkt 3 i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3776,
+  "explanation": "Tak. Białe punktowe elementy odblaskowe wyznaczają lewą krawędź jezdni lub pasy ruchu, a czerwone prawą krawędź.",
+  "source": "§ 85 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4156,
+  "explanation": "Tak. W tunelu obowiązuje zakaz zatrzymania pojazdu, nawet bez znaku.",
+  "source": "art. 49 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4158,
+  "explanation": "Nie. Znak pokazuje, że przy prawej krawędzi jezdni jest wydzielony pas dla rowerów. Jadąc na wprost, nie możesz z niego korzystać.",
+  "source": "rozporządzenie w sprawie znaków i sygnałów drogowych (znaki pasów ruchu)",
+  "status": "do sprawdzenia",
+  "note": "Proszę sprawdzić, jaki to znak i czy wyjaśnienie dobrze go opisuje."
+ },
+ {
+  "id": 4260,
+  "explanation": "Tak. Na obszarze zabudowanym, gdy autobus sygnalizuje wyjazd z przystanku, zwalniasz, a w razie potrzeby zatrzymujesz się, żeby mógł włączyć się do ruchu.",
+  "source": "art. 18 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4356,
+  "explanation": "Nie. Przy tramwaju stojącym na przystanku bez wysepki trzeba się zatrzymać w takim miejscu, by piesi mogli swobodnie dojść do tramwaju i odejść od niego. Tu auto zablokowało im drogę.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4386,
+  "explanation": "Tak. Wjazd z pola na drogę o nawierzchni twardej to włączanie się do ruchu. Wymaga szczególnej ostrożności i ustąpienia pierwszeństwa.",
+  "source": "art. 17 ust. 1 pkt 2 i ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4388,
+  "explanation": "Tak. Jedziesz ulicą z zaparkowanymi autami i zbliżasz się do miejsca, w którym może nagle pojawić się pieszy lub wyjeżdżający pojazd. Trzeba zachować szczególną ostrożność.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Na filmie nie widać jednoznacznie przyczyny. Proszę sprawdzić."
+ },
+ {
+  "id": 4391,
+  "explanation": "Tak. Tuż przy jezdni idzie grupa dzieci. Dziecko może nagle wejść na jezdnię, więc bądź gotów do zatrzymania (zasada ograniczonego zaufania).",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6018,
+  "explanation": "Tak. Znak B-20 „stop” nakazuje zatrzymanie w wyznaczonym miejscu, czyli przed linią zatrzymania.",
+  "source": "§ 21 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6148,
+  "explanation": "Nie. Pasażerowie wysiadają z tramwaju na jezdnię i idą na chodnik. Musisz poczekać, aż swobodnie przejdą.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6154,
+  "explanation": "Tak. Policjant daje sygnał do zatrzymania i wskazuje miejsce. Jego polecenia trzeba wykonać.",
+  "source": "art. 5 ust. 1 i art. 6 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6228,
+  "explanation": "Nie. Zawsze trzeba zachować ostrożność, a szczególną tylko wtedy, gdy wymaga tego ustawa, na przykład przed przejściem, skrzyżowaniem czy we mgle.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6229,
+  "explanation": "Tak. We mgle przejrzystość powietrza jest zmniejszona, a wtedy obowiązuje szczególna ostrożność.",
+  "source": "art. 30 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6230,
+  "explanation": "Tak. Każdy uczestnik ruchu musi zawsze zachowywać ostrożność. Szczególna ostrożność jest wymagana tylko w niektórych sytuacjach.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6244,
+  "explanation": "Tak. Zbliżasz się do skrzyżowania z torowiskiem i przejściem dla pieszych. Przed skrzyżowaniem obowiązuje szczególna ostrożność.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6246,
+  "explanation": "Tak. We mgle kierujący musi zachować szczególną ostrożność, bo widoczność jest ograniczona.",
+  "source": "art. 30 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6248,
+  "explanation": "Tak. Przy przejściu i wyjeżdżającym aucie nie możesz zakładać, że inni zachowają się zgodnie z przepisami. Okoliczności wskazują, że mogą zrobić coś innego.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6255,
+  "explanation": "Tak. Pieszy przechodzi przez jezdnię w niedozwolonym miejscu. Skoro widzisz, że ktoś nie przestrzega przepisów, nie możesz liczyć, że zachowa się prawidłowo.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6258,
+  "explanation": "Tak. Na ulicy jest wielu pieszych tuż przy jezdni i torowisku. Ktoś może nagle wejść na jezdnię, więc stosujesz zasadę ograniczonego zaufania.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6263,
+  "explanation": "Tak. Zbliżasz się do przejścia, przy którym jedzie rowerzysta, a z boku wyjeżdża auto. Obowiązuje szczególna ostrożność.",
+  "source": "art. 26 ust. 1 i art. 27 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6272,
+  "explanation": "Tak. Na drodze bawi się dziecko na rowerku. Dzieci zachowują się nieprzewidywalnie, więc nie możesz liczyć, że ustąpi ci drogi.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6278,
+  "explanation": "Nie. Nie wolno wjeżdżać na przejazd, gdy podnoszenie zapór się nie zakończyło i nadal świeci czerwony sygnał.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6316,
+  "explanation": "Tak. Amfetamina pobudza, daje fałszywe poczucie pewności i zwiększa skłonność do ryzyka i agresji. Kierowanie po jej zażyciu jest zabronione.",
+  "source": "art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6320,
+  "explanation": "Tak. Dopalacze i inne substancje psychoaktywne zaburzają uwagę, ocenę sytuacji i reakcje każdego kierowcy, bez względu na doświadczenie.",
+  "source": "art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6321,
+  "explanation": "Nie. Niektóre leki działają podobnie do alkoholu: wywołują senność albo spowalniają reakcje. Przed jazdą sprawdź ulotkę i zapytaj lekarza.",
+  "source": "art. 45 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  }
 ]
