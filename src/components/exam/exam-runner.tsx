@@ -211,6 +211,9 @@ function QuestionStep({
           question={q}
           videoRef={videoRef}
           phase={phase}
+          // Start buffering the video only in the last seconds of reading time,
+          // so questions skipped early never download the film.
+          warm={phase !== "read" || phaseLeft <= VIDEO_WARMUP_SECONDS}
           onEnded={toAnswer}
         />
       </div>
@@ -367,15 +370,20 @@ function PhaseBar({
   );
 }
 
+/** Seconds before the end of reading time when the video starts buffering. */
+const VIDEO_WARMUP_SECONDS = 8;
+
 function Media({
   question,
   videoRef,
   phase,
+  warm,
   onEnded,
 }: {
   question: ExamQuestion;
   videoRef: React.RefObject<HTMLVideoElement | null>;
   phase: Phase;
+  warm: boolean;
   onEnded: () => void;
 }) {
   const m = question.media;
@@ -413,7 +421,8 @@ function Media({
         poster={m.poster ?? undefined}
         muted
         playsInline
-        preload="metadata"
+        // The poster is the first frame, so nothing is lost before buffering starts.
+        preload={warm ? "auto" : m.poster ? "none" : "metadata"}
         controls={false}
         onEnded={isBasic ? onEnded : undefined}
         className={cn(

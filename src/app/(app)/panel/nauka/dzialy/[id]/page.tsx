@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = { title: "Test z działu" };
 
 const MODES: { id: PracticeMode; label: string }[] = [
-  { id: "wszystkie", label: "Najpierw nowe" },
+  { id: "wszystkie", label: "Nowe i powtórki" },
   { id: "nowe", label: "Tylko nowe" },
   { id: "bledne", label: "Powtórz błędne" },
 ];
@@ -92,7 +92,7 @@ export default async function SectionPractice({
           {mode === "bledne"
             ? "Nie masz tu błędnych odpowiedzi. Świetnie!"
             : mode === "nowe"
-              ? "Wszystkie pytania z tego działu masz już przerobione. Wybierz „Najpierw nowe”, żeby powtarzać."
+              ? "Wszystkie pytania z tego działu masz już przerobione. Wybierz „Nowe i powtórki”, żeby powtarzać."
               : "Brak pytań w tym dziale."}
         </div>
       )}

@@ -11,8 +11,8 @@ import { site } from "@/content/site";
 export function Hero() {
   return (
     <section className="relative overflow-hidden bg-navy-800 text-white">
-      <div className="relative mx-auto grid max-w-[1240px] gap-10 px-5 pt-24 pb-14 sm:px-8 sm:pt-36 sm:pb-24 lg:min-h-[720px] lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-16 lg:pt-28">
-        <Logo className="rise mx-auto w-[230px] sm:w-[300px] lg:order-2 lg:w-full lg:max-w-[500px]" />
+      <div className="relative mx-auto grid max-w-[1240px] gap-7 px-5 pt-24 pb-14 sm:px-8 sm:pt-36 sm:pb-24 lg:min-h-[720px] lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-16 lg:pt-28">
+        <Logo className="rise mx-auto w-[170px] sm:w-[300px] lg:order-2 lg:w-full lg:max-w-[500px]" />
 
         <div className="lg:order-1">
           <h1 className="font-display rise rise-1 text-balance text-[34px] leading-[1.05] font-extrabold tracking-[-0.02em] sm:text-[48px] lg:text-[56px]">

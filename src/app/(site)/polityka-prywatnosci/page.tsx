@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { site } from "@/content/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/polityka-prywatnosci" },
   title: "Polityka prywatności",
   description: `Jak ${site.shortName} przetwarza dane osobowe kursantów i osób zapisujących się na kurs: administrator, cele, okres przechowywania i Twoje prawa.`,
 };

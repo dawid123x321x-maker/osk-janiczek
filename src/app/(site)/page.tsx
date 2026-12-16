@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { siteUrl } from "@/lib/site-url";
 import { Contact } from "@/components/sections/contact";
 import { Course } from "@/components/sections/course";
@@ -7,6 +8,8 @@ import { Hero } from "@/components/sections/hero";
 import { OnlineLearning } from "@/components/sections/online-learning";
 import { Steps } from "@/components/sections/steps";
 import { site } from "@/content/site";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const jsonLd = {
   "@context": "https://schema.org",

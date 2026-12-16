@@ -35,9 +35,32 @@ function shuffle<T>(xs: T[]) {
   return xs;
 }
 
+/** Wrong answers mixed into every regular series, so they come back until answered right. */
+export const REVIEW_PER_SERIES = 6;
+
+type Progress = {
+  question_id: number;
+  last_correct: boolean;
+  attempts: number;
+  correct_count: number;
+  last_at: string;
+};
+
+/** Puts one review question after every two new ones, then the rest of the new ones. */
+function interleave(fresh: number[], review: number[]) {
+  const out: number[] = [];
+  let f = 0;
+  for (const r of review) {
+    out.push(...fresh.slice(f, f + 2), r);
+    f += 2;
+  }
+  return [...out, ...fresh.slice(f)];
+}
+
 /**
  * Picks up to 20 questions of a section. "nowe": not answered yet, "bledne": last answer wrong,
- * "wszystkie": unseen first, then wrong, then the rest.
+ * "wszystkie": new questions with up to 6 review questions mixed in (wrong ones, oldest mistake
+ * first, then ones once wrong and answered right over a day ago), then the rest, longest unseen first.
  */
 export async function practiceSet(
   supabase: SupabaseClient,
@@ -52,26 +75,45 @@ export async function practiceSet(
       .eq("is_active", true),
     supabase
       .from("question_progress")
-      .select("question_id, last_correct, questions!inner(section)")
+      .select(
+        "question_id, last_correct, attempts, correct_count, last_at, questions!inner(section)",
+      )
       .eq("questions.section", section),
   ]);
   if (error) throw error;
   const seen = new Map(
-    (progress ?? []).map((p) => [
-      p.question_id as number,
-      p.last_correct as boolean,
-    ]),
+    ((progress ?? []) as Progress[]).map((p) => [p.question_id, p]),
   );
   const ids = shuffle((qs ?? []).map((q) => q.id as number));
+  const at = (id: number) => seen.get(id)!.last_at;
+  const oldestFirst = (a: number, b: number) => at(a).localeCompare(at(b));
   const unseen = ids.filter((id) => !seen.has(id));
-  const wrong = ids.filter((id) => seen.get(id) === false);
-  const right = ids.filter((id) => seen.get(id) === true);
+  const wrong = ids
+    .filter((id) => seen.get(id)?.last_correct === false)
+    .sort(oldestFirst);
+  const right = ids.filter((id) => seen.get(id)?.last_correct === true);
+  const onceWrong = right
+    .filter((id) => seen.get(id)!.attempts > seen.get(id)!.correct_count)
+    .sort(oldestFirst);
+  const solid = right
+    .filter((id) => seen.get(id)!.attempts === seen.get(id)!.correct_count)
+    .sort(oldestFirst);
+  // Questions once answered wrong get one more check a day later, even after a right answer.
+  const dayAgo = new Date(Date.now() - 86_400_000).toISOString();
+  const recheck = onceWrong.filter((id) => at(id) < dayAgo);
+  const review = [...wrong, ...recheck].slice(0, REVIEW_PER_SERIES);
+  const inReview = new Set(review);
   const pick =
     mode === "nowe"
       ? unseen
       : mode === "bledne"
         ? wrong
-        : [...unseen, ...wrong, ...right];
+        : [
+            ...interleave(unseen, review),
+            ...[...wrong, ...onceWrong, ...solid].filter(
+              (id) => !inReview.has(id),
+            ),
+          ];
   const chosen = pick.slice(0, PRACTICE_SIZE);
   if (!chosen.length) return [];
 

@@ -4,6 +4,10 @@ import { SectionHeading } from "./section-heading";
 
 const features = [
   {
+    title: "Kurs teorii krok po kroku",
+    text: "Cały program kat. B w kolejności z kursu: zasada z przepisów, schematy sytuacji, filmy z bazy pytań z omówieniem i krótki test po każdej lekcji.",
+  },
+  {
     title: "Nauka po działach",
     text: "Znaki, pierwszeństwo, skrzyżowania, pierwsza pomoc i pozostałe tematy. Bez limitu czasu, z natychmiastową informacją o poprawnej odpowiedzi.",
   },
@@ -13,7 +17,11 @@ const features = [
   },
   {
     title: "Twoje błędy wracają",
-    text: "Możesz powtarzać tylko te pytania, na które odpowiedziałeś źle, aż je opanujesz.",
+    text: "Pytania, na które odpowiadasz źle, pojawiają się w kolejnych seriach częściej, aż je opanujesz. Możesz też powtarzać same błędne.",
+  },
+  {
+    title: "Znaki, mandaty i punkty karne",
+    text: "Atlas znaków drogowych z tym, co mówią o nich przepisy, taryfikator mandatów i punkty karne w jednym miejscu.",
   },
   {
     title: "Postępy i gotowość",

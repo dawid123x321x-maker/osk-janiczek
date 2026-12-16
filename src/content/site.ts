@@ -35,6 +35,6 @@ export const nav = [
   { href: "/#kurs", label: "Kurs kat. B" },
   { href: "/#jak-zdobyc", label: "Krok po kroku" },
   { href: "/#nauka-online", label: "Nauka online" },
-  { href: "/#faq", label: "Pytania" },
+  { href: "/#faq", label: "Częste pytania" },
   { href: "/#kontakt", label: "Kontakt" },
 ] as const;

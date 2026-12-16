@@ -3,6 +3,7 @@ import { EnrollForm } from "@/components/enroll/enroll-form";
 import { site } from "@/content/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/zapisy" },
   title: "Zapisz się na kurs",
   description: "Formularz zapisu na kurs prawa jazdy kat. B w OSK Piotr Janiczek w Żegocinie.",
 };
