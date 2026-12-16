@@ -413,7 +413,7 @@ function Media({
         poster={m.poster ?? undefined}
         muted
         playsInline
-        preload="auto"
+        preload="metadata"
         controls={false}
         onEnded={isBasic ? onEnded : undefined}
         className={cn(

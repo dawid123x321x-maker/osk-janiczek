@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Archivo } from "next/font/google";
 import "./globals.css";
 import { site } from "@/content/site";
+import { siteUrl } from "@/lib/site-url";
 
 const archivo = Archivo({
   variable: "--font-archivo",
@@ -11,7 +12,7 @@ const archivo = Archivo({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Kurs prawa jazdy kat. B, Żegocina i powiat bocheński | OSK Piotr Janiczek",
     template: "%s | OSK Piotr Janiczek",

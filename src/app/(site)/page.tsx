@@ -1,3 +1,4 @@
+import { siteUrl } from "@/lib/site-url";
 import { Contact } from "@/components/sections/contact";
 import { Course } from "@/components/sections/course";
 import { Faq } from "@/components/sections/faq";
@@ -11,6 +12,11 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "DrivingSchool",
   name: site.name,
+  url: siteUrl,
+  logo: `${siteUrl}/apple-touch-icon.png`,
+  image: `${siteUrl}/brand/og-image.png`,
+  foundingDate: String(site.since),
+  hasMap: `https://www.google.com/maps?q=${site.geo.lat},${site.geo.lng}`,
   telephone: `+48 ${site.phone}`,
   address: {
     "@type": "PostalAddress",
@@ -19,7 +25,11 @@ const jsonLd = {
     addressLocality: site.address.city,
     addressCountry: "PL",
   },
-  geo: { "@type": "GeoCoordinates", latitude: site.geo.lat, longitude: site.geo.lng },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: site.geo.lat,
+    longitude: site.geo.lng,
+  },
   areaServed: ["Żegocina", "powiat bocheński", "Nowy Sącz"],
   sameAs: [site.facebook],
 };
@@ -27,7 +37,10 @@ const jsonLd = {
 export default function HomePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Hero />
       <Announcements />
       <Course />
