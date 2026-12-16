@@ -34,8 +34,12 @@ function Legend({
   walker,
   officer,
   order,
+  emergency,
+  hazard,
 }: {
   order: boolean;
+  emergency: boolean;
+  hazard: boolean;
   priority: boolean;
   tram: boolean;
   walker: boolean;
@@ -79,6 +83,20 @@ function Legend({
           tramwaj
         </li>
       )}
+      {emergency && (
+        <li className="flex items-center gap-1.5">
+          <span className="relative h-3.5 w-2.5 overflow-hidden rounded-[3px] bg-white ring-1 ring-navy-950">
+            <span className="absolute inset-x-0 top-1/2 h-1 bg-[#e5322d]" />
+          </span>
+          pojazd uprzywilejowany
+        </li>
+      )}
+      {hazard && (
+        <li className="flex items-center gap-1.5">
+          <span className="size-2.5 rounded-full bg-[#ff8a00]" />
+          kierunkowskaz lub światła awaryjne
+        </li>
+      )}
     </ul>
   );
 }
@@ -101,6 +119,8 @@ function DiagramFigure({ b, id }: { b: Diagram; id: string }) {
           tram={b.diagram.vehicles.some((v) => v.kind === "tram")}
           walker={Boolean(b.diagram.walkers?.length)}
           officer={Boolean(b.diagram.officer)}
+          emergency={b.diagram.vehicles.some((v) => v.kind === "emergency")}
+          hazard={b.diagram.vehicles.some((v) => v.hazard)}
           order={
             b.diagram.vehicles.some((v) => v.order) ||
             Boolean(b.diagram.walkers?.some((w) => w.order))

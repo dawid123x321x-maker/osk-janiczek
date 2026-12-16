@@ -3,7 +3,7 @@ export type Approach = "S" | "W" | "N" | "E";
 export type Move = "straight" | "left" | "right";
 
 /** Straight road layout: lane index from the left and distance from the top (0–320). */
-export type RoadSpot = { lane: number; y: number };
+export type RoadSpot = { lane: number; y: number; /** Sideways shift from the lane centre, in px. */ dx?: number };
 
 export type DiagramVehicle = {
   /**
@@ -12,8 +12,10 @@ export type DiagramVehicle = {
    */
   at: Approach | { ring: number } | RoadSpot;
   you?: boolean;
-  kind?: "car" | "tram" | "truck";
-  move?: Move | "exit" | "overtake" | "overtake-right";
+  kind?: "car" | "tram" | "truck" | "emergency";
+  move?: Move | "exit" | "overtake" | "overtake-right" | "merge-left" | "merge-right" | "reverse";
+  /** Hazard lights on (both indicators). */
+  hazard?: boolean;
   /** Direction indicator that is on. */
   blink?: "left" | "right";
   /** Order of passage shown in a badge; equal numbers go at the same time. */
@@ -49,6 +51,16 @@ export type Diagram = {
   solidAxis?: boolean;
   /** Straight road: zebra crossing at this distance from the top. */
   crossingY?: number;
+  /** Straight road: paved shoulder (pas awaryjny / pobocze) on the right; its lane index is `lanes.length`. */
+  shoulder?: boolean;
+  /** Straight road: railway crossing at this distance from the top, with barriers if set. */
+  rail?: { y: number; barriers?: "up" | "down"; train?: boolean };
+  /** Straight road: distance marks drawn along the side, e.g. "10 m". */
+  dims?: { y0: number; y1: number; text: string; side?: "left" | "right" }[];
+  /** Straight road: the leftmost lane ends above this point (narrowing towards the top). */
+  laneEndY?: number;
+  /** Straight road: warning triangle at this point. */
+  triangle?: { lane: number; y: number };
 };
 
 /** Legal basis; without `href` when we have no page for it (most paragraphs of the signs regulation). */

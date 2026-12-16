@@ -84,13 +84,17 @@ function ringPath(deg: number, through: boolean) {
 
 const BLINK = "#ff8a00";
 
-function Blinkers({ side, half }: { side?: "left" | "right"; half: number }) {
+function Blinkers({ side, half }: { side?: "left" | "right" | "both"; half: number }) {
   if (!side) return null;
-  const x = side === "left" ? -11 : 11;
+  const xs = side === "both" ? [-11, 11] : [side === "left" ? -11 : 11];
   return (
     <g fill={BLINK} stroke="#ffffff" strokeWidth={1}>
-      <circle cx={x} cy={-half + 3} r={3.6} />
-      <circle cx={x} cy={half - 3} r={3.6} />
+      {xs.map((x) => (
+        <g key={x}>
+          <circle cx={x} cy={-half + 3} r={3.6} />
+          <circle cx={x} cy={half - 3} r={3.6} />
+        </g>
+      ))}
     </g>
   );
 }
@@ -99,13 +103,27 @@ function Car({
   you,
   tram,
   truck,
+  emergency,
   blink,
 }: {
   you?: boolean;
   tram?: boolean;
   truck?: boolean;
-  blink?: "left" | "right";
+  emergency?: boolean;
+  blink?: "left" | "right" | "both";
 }) {
+  if (emergency) {
+    return (
+      <g>
+        <rect x={-11} y={-22} width={22} height={44} rx={5} fill="#ffffff" stroke={NAVY} strokeWidth={1.5} />
+        <rect x={-8} y={-16} width={16} height={7} rx={2} fill={NAVY} opacity={0.85} />
+        <rect x={-11} y={2} width={22} height={5} fill="#e5322d" />
+        <rect x={-8} y={-7} width={7} height={4} rx={1} fill="#2563eb" />
+        <rect x={1} y={-7} width={7} height={4} rx={1} fill="#2563eb" />
+        <Blinkers side={blink} half={22} />
+      </g>
+    );
+  }
   if (truck) {
     return (
       <g>
@@ -272,28 +290,47 @@ function walkerPoint(w: DiagramWalker): [number, number] {
 function RoadDiagram({ diagram, id, label }: { diagram: Diagram; id: string; label: string }) {
   const lanes = diagram.lanes ?? ["down", "up"];
   const W = 36;
-  const left = C - (lanes.length * W) / 2;
-  const laneX = (i: number) => left + W / 2 + i * W;
+  const SH = 26; // shoulder width
+  const width = lanes.length * W + (diagram.shoulder ? SH : 0);
+  const left = C - width / 2;
+  const right = left + width;
+  const laneX = (i: number) => (i >= lanes.length ? left + lanes.length * W + SH / 2 : left + W / 2 + i * W);
+  const isUp = (i: number) => i >= lanes.length || lanes[i] === "up";
   const pathFor = (v: DiagramVehicle, spot: RoadSpot) => {
-    const up = lanes[spot.lane] === "up";
-    const x = laneX(spot.lane);
+    const up = isUp(spot.lane);
+    const x = laneX(spot.lane) + (spot.dx ?? 0);
     const y = spot.y + (up ? -22 : 22);
+    const s = up ? -1 : 1;
     if (v.move === "overtake" || v.move === "overtake-right") {
       const xl = laneX(spot.lane + (v.move === "overtake" ? -1 : 1));
       return `M${x} ${y} C${x} ${y - 30} ${xl} ${y - 40} ${xl} ${y - 70} L${xl} ${y - 150} C${xl} ${y - 180} ${x} ${y - 190} ${x} ${y - 220}`;
     }
+    if (v.move === "merge-left" || v.move === "merge-right") {
+      const xl = laneX(spot.lane + (v.move === "merge-left" ? -1 : 1));
+      return `M${x} ${y} C${x} ${y + s * 30} ${xl} ${y + s * 40} ${xl} ${y + s * 70} L${xl} ${y + s * 80}`;
+    }
+    if (v.move === "reverse") {
+      const y2 = spot.y + (up ? 22 : -22);
+      return `M${x} ${y2} L${x} ${y2 - s * 70}`;
+    }
     if (v.move === "straight") return `M${x} ${y} L${x} ${up ? Math.max(24, y - 200) : Math.min(296, y + 200)}`;
     return null;
   };
+  const onRoad = (v: DiagramVehicle): v is DiagramVehicle & { at: RoadSpot } =>
+    typeof v.at === "object" && "lane" in v.at;
 
   return (
     <svg viewBox="0 0 320 320" role="img" aria-label={label} className="h-auto w-full">
       <Markers id={id} />
       <rect width={320} height={320} rx={18} fill="#e7ebe1" />
-      <rect x={left} y={0} width={lanes.length * W} height={320} fill={ASPHALT} />
-      {[left + 3, left + lanes.length * W - 3].map((x) => (
+      <rect x={left} y={0} width={width} height={320} fill={ASPHALT} />
+      {diagram.shoulder && <rect x={right - SH} y={0} width={SH} height={320} fill="#59637a" />}
+      {[left + 3, right - 3].map((x) => (
         <line key={x} x1={x} y1={0} x2={x} y2={320} stroke="#ffffff" strokeWidth={1.5} opacity={0.7} />
       ))}
+      {diagram.shoulder && (
+        <line x1={right - SH} y1={0} x2={right - SH} y2={320} stroke="#ffffff" strokeWidth={2.5} />
+      )}
       {lanes.slice(1).map((dir, i) => {
         const x = left + (i + 1) * W;
         const axis = dir !== lanes[i];
@@ -319,33 +356,151 @@ function RoadDiagram({ diagram, id, label }: { diagram: Diagram; id: string; lab
           />
         );
       })}
-      {diagram.crossingY !== undefined && (
-        <Zebra x0={left} x1={left + lanes.length * W} y0={diagram.crossingY - 9} y1={diagram.crossingY + 9} />
+      {diagram.laneEndY !== undefined && (
+        <g>
+          <path
+            d={`M${left - 1} ${diagram.laneEndY} L${left + W + 2} ${diagram.laneEndY - 60} L${left + W + 2} 0 L${left - 1} 0 Z`}
+            fill="#e7ebe1"
+          />
+          <line
+            x1={left + 3}
+            y1={diagram.laneEndY}
+            x2={left + W + 3}
+            y2={diagram.laneEndY - 60}
+            stroke="#ffffff"
+            strokeWidth={1.5}
+            opacity={0.7}
+          />
+        </g>
       )}
+      {diagram.crossingY !== undefined && (
+        <Zebra x0={left} x1={right} y0={diagram.crossingY - 9} y1={diagram.crossingY + 9} />
+      )}
+      {diagram.rail && <Rail left={left} right={right} {...diagram.rail} />}
       {diagram.vehicles.map((v, i) => {
-        if (typeof v.at !== "object" || !("lane" in v.at)) return null;
+        if (!onRoad(v)) return null;
         const d = pathFor(v, v.at);
         return d ? <Arrow key={`a${i}`} d={d} you={v.you} id={id} /> : null;
       })}
       {diagram.vehicles.map((v, i) => {
-        if (typeof v.at !== "object" || !("lane" in v.at)) return null;
-        const up = lanes[v.at.lane] === "up";
+        if (!onRoad(v)) return null;
+        const up = isUp(v.at.lane);
         return (
-          <g key={`v${i}`} transform={`translate(${laneX(v.at.lane)} ${v.at.y}) rotate(${up ? 0 : 180})`}>
-            <Car you={v.you} truck={v.kind === "truck"} blink={v.blink} />
+          <g
+            key={`v${i}`}
+            transform={`translate(${laneX(v.at.lane) + (v.at.dx ?? 0)} ${v.at.y}) rotate(${up ? 0 : 180})`}
+          >
+            <Car
+              you={v.you}
+              truck={v.kind === "truck"}
+              emergency={v.kind === "emergency"}
+              blink={v.hazard ? "both" : v.blink}
+            />
           </g>
         );
       })}
+      {diagram.triangle && <Triangle x={laneX(diagram.triangle.lane)} y={diagram.triangle.y} />}
       {diagram.walkers?.map((w, i) => (
         <Walker key={`w${i}`} at={walkerPoint(w)} order={w.order} />
       ))}
+      {diagram.dims?.map((d, i) => {
+        const x = d.side === "left" ? left - 14 : right + 14;
+        const tx = d.side === "left" ? x - 6 : x + 6;
+        return (
+          <g key={`d${i}`} stroke={NAVY} strokeWidth={1.5}>
+            <line x1={x} y1={d.y0} x2={x} y2={d.y1} />
+            <line x1={x - 5} y1={d.y0} x2={x + 5} y2={d.y0} />
+            <line x1={x - 5} y1={d.y1} x2={x + 5} y2={d.y1} />
+            <text
+              x={tx}
+              y={(d.y0 + d.y1) / 2 + 4}
+              textAnchor={d.side === "left" ? "end" : "start"}
+              fontSize={12}
+              fontWeight={700}
+              fill={NAVY}
+              stroke="none"
+            >
+              {d.text}
+            </text>
+          </g>
+        );
+      })}
       {diagram.vehicles.map((v, i) => {
-        if (!v.order || typeof v.at !== "object" || !("lane" in v.at)) return null;
+        if (!v.order || !onRoad(v)) return null;
         const x = laneX(v.at.lane);
         const side = v.at.lane === 0 ? -1 : 1;
         return <Badge key={`b${i}`} at={[x + side * 26, v.at.y + 16]} n={v.order} you={v.you} />;
       })}
     </svg>
+  );
+}
+
+function Rail({
+  y,
+  left,
+  right,
+  barriers,
+  train,
+}: {
+  y: number;
+  left: number;
+  right: number;
+  barriers?: "up" | "down";
+  train?: boolean;
+}) {
+  const rails = [y - 7, y + 7];
+  return (
+    <g>
+      <rect x={0} y={y - 16} width={320} height={32} fill="#b9b2a4" opacity={0.55} />
+      {Array.from({ length: 27 }, (_, i) => (
+        <rect key={i} x={i * 12 + 2} y={y - 12} width={5} height={24} fill="#6b5a45" opacity={0.7} />
+      ))}
+      {rails.map((ry) => (
+        <line key={ry} x1={0} y1={ry} x2={320} y2={ry} stroke="#2b2f36" strokeWidth={2.5} />
+      ))}
+      {train && (
+        <g>
+          <rect x={-4} y={y - 13} width={96} height={26} rx={5} fill="#1f6f43" stroke={NAVY} strokeWidth={1.5} />
+          <rect x={78} y={y - 9} width={10} height={18} rx={2} fill="#e8f0ea" opacity={0.9} />
+        </g>
+      )}
+      {barriers && (
+        <g>
+          {/* barrier posts on the right side of each direction: bottom-right and top-left */}
+          {[
+            { px: right + 8, py: y + 30, dir: -1 },
+            { px: left - 8, py: y - 30, dir: 1 },
+          ].map(({ px, py, dir }) => {
+            const len = (right - left) / 2 + 8;
+            const x2 = barriers === "down" ? px + dir * len : px;
+            const y2 = barriers === "down" ? py : py - dir * 34;
+            return (
+              <g key={px}>
+                <line x1={px} y1={py} x2={x2} y2={y2} stroke="#ffffff" strokeWidth={6} strokeLinecap="round" />
+                <line
+                  x1={px}
+                  y1={py}
+                  x2={x2}
+                  y2={y2}
+                  stroke="#e5322d"
+                  strokeWidth={6}
+                  strokeDasharray="8 8"
+                />
+                <circle cx={px} cy={py} r={5} fill={NAVY} />
+              </g>
+            );
+          })}
+        </g>
+      )}
+    </g>
+  );
+}
+
+function Triangle({ x, y }: { x: number; y: number }) {
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <path d="M0 -10 L10 8 L-10 8 Z" fill="#ffffff" stroke="#e5322d" strokeWidth={3} strokeLinejoin="round" />
+    </g>
   );
 }
 
