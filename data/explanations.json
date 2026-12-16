@@ -11086,5 +11086,425 @@
   "source": "art. 49 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
   "note": "Proszę potwierdzić powód zakazu."
+ },
+ {
+  "id": 13391,
+  "explanation": "Nie. Zabrania się zatrzymania w odległości mniejszej niż 15 m od słupka lub tablicy oznaczającej przystanek. Dotyczy to także chodnika.",
+  "source": "art. 49 ust. 1 pkt 9 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13394,
+  "explanation": "Tak. Miejsce oznaczone symbolem wózka inwalidzkiego jest przeznaczone dla pojazdu osoby niepełnosprawnej lub pojazdu, który ją przewozi, jeśli za szybą jest karta parkingowa.",
+  "source": "§ 92 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13436,
+  "explanation": "Nie. Pojazd stoi na chodniku w sposób, który nie zagraża ani nie utrudnia ruchu innym.",
+  "source": "art. 47 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, że pojazd stoi prawidłowo."
+ },
+ {
+  "id": 904,
+  "explanation": "Tak. Znak A-17 ostrzega o miejscu uczęszczanym przez dzieci. Dzieci mogą nagle wbiec na jezdnię, więc należy zacząć hamować.",
+  "source": "§ 8 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych i art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, co skłania do hamowania."
+ },
+ {
+  "id": 918,
+  "explanation": "Tak. Przy prędkości 30 km/h masz dość miejsca, aby spokojnie zatrzymać się przed sygnalizatorem. Sygnał żółty zabrania wjazdu, chyba że zatrzymanie wymagałoby gwałtownego hamowania.",
+  "source": "§ 95 ust. 1 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie kolor sygnału."
+ },
+ {
+  "id": 1033,
+  "explanation": "Tak. Znak A-31 ostrzega o niebezpiecznym poboczu, miękkim lub obniżonym. Wjeżdżając na nie, rób to ostrożnie i przy znacznie zmniejszonej prędkości.",
+  "source": "§ 12 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1133,
+  "explanation": "Tak. Na obszarze zabudowanym, zbliżając się do przystanku, zmniejszasz prędkość, a w razie potrzeby się zatrzymujesz, aby autobus sygnalizujący odjazd mógł włączyć się do ruchu.",
+  "source": "art. 18 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1672,
+  "explanation": "Tak. Przy przejściu stoją dzieci, które mogą nagle wejść na jezdnię. Zmniejsz prędkość i bądź gotów ustąpić im pierwszeństwa.",
+  "source": "art. 26 ust. 1 i art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2215,
+  "explanation": "Tak. Znak A-17 ostrzega o miejscu uczęszczanym przez dzieci. Dzieci mogą nagle wejść na jezdnię, więc należy zacząć hamować.",
+  "source": "§ 8 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych i art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, co skłania do hamowania."
+ },
+ {
+  "id": 2254,
+  "explanation": "Tak. Piesi idą skrajem jezdni. Zmniejszasz prędkość i omijasz ich z bezpiecznym odstępem, bo mogą nagle zmienić kierunek.",
+  "source": "art. 4 i art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3346,
+  "explanation": "Tak. Znak D-37 oznacza tunel. W tunelu, gdy zatrzymujesz się w korku, zachowujesz odstęp od poprzedzającego pojazdu nie mniejszy niż 5 m.",
+  "source": "art. 47a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3566,
+  "explanation": "Tak. Znak A-5 ostrzega o skrzyżowaniu dróg równorzędnych, a widoczność w prawo jest ograniczona. Musisz zmniejszyć prędkość, bo ustępujesz pierwszeństwa pojazdom z prawej.",
+  "source": "art. 19 ust. 1 i art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3615,
+  "explanation": "Odpowiedź B. Na autostradzie zespół pojazdów, np. samochód osobowy z przyczepą, może jechać najwyżej 80 km/h.",
+  "source": "art. 20 ust. 3 pkt 2 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3617,
+  "explanation": "Odpowiedź C. Znak D-9 oznacza autostradę. Samochodem osobowym możesz jechać po niej najwyżej 140 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3618,
+  "explanation": "Odpowiedź C. Znak D-43 oznacza koniec obszaru zabudowanego. Na zwykłej drodze poza obszarem zabudowanym samochód osobowy może jechać najwyżej 90 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. d ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3620,
+  "explanation": "Odpowiedź A. Znak D-40 oznacza strefę zamieszkania, gdzie prędkość dopuszczalna wynosi 20 km/h.",
+  "source": "art. 20 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3623,
+  "explanation": "Odpowiedź B. Znak D-7 oznacza drogę ekspresową. Na dwujezdniowej drodze ekspresowej samochód osobowy może jechać najwyżej 120 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. b ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, że droga na zdjęciu jest dwujezdniowa."
+ },
+ {
+  "id": 4201,
+  "explanation": "Tak. Przy autobusie szkolnym dzieci mogą nagle wyjść na jezdnię. Przejeżdżając obok niego, zachowujesz szczególną ostrożność, czyli zwalniasz.",
+  "source": "art. 57a ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4372,
+  "explanation": "Odpowiedź B. Przed zakrętem w prawo ustaw się przy linii środkowej na swojej połowie jezdni. Dzięki temu łagodniej pokonasz łuk i wcześniej zobaczysz, co jest za zakrętem.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4373,
+  "explanation": "Odpowiedź C. Przed zakrętem w lewo ustaw się przy prawej krawędzi jezdni. Łuk będzie łagodniejszy i lepiej widać, co jest za zakrętem.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4378,
+  "explanation": "Tak. Ciągnik wyjeżdża z bocznej drogi i może nie ustąpić Ci pierwszeństwa. Zgodnie z zasadą ograniczonego zaufania zaczynasz hamować.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6022,
+  "explanation": "Nie. Ograniczenie prędkości ze znaku B-33 obowiązuje do miejsca, w którym zostanie odwołane, np. znakiem B-34 lub innym znakiem B-33.",
+  "source": "§ 27 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "W tekście rozporządzenia z 2019 r. (§ 32 ust. 2) B-33 obowiązuje do najbliższego skrzyżowania. Proszę sprawdzić aktualny stan przepisu i sytuację na zdjęciu."
+ },
+ {
+  "id": 6028,
+  "explanation": "Tak. Na drodze dwujezdniowej z co najmniej dwoma pasami w każdym kierunku poza obszarem zabudowanym samochód osobowy może jechać 100 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. c ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj drogi i oznakowanie na filmie."
+ },
+ {
+  "id": 6029,
+  "explanation": "Nie. To autostrada, a na niej samochód osobowy może jechać do 140 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6030,
+  "explanation": "Nie. Za znakiem D-40 zaczyna się strefa zamieszkania, gdzie prędkość dopuszczalna wynosi 20 km/h.",
+  "source": "art. 20 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6035,
+  "explanation": "Nie. Zielona tablica z nazwą miejscowości (E-17a) oznacza tylko wjazd do miejscowości. Obszar zabudowany i limit 50 km/h zaczyna znak D-42.",
+  "source": "§ 66 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6041,
+  "explanation": "Tak. Za znakiem D-40 jest strefa zamieszkania, gdzie możesz jechać najwyżej 20 km/h.",
+  "source": "art. 20 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6120,
+  "explanation": "Tak. Sygnał żółty zabrania wjazdu za sygnalizator, chyba że jesteś tak blisko, że zatrzymanie wymagałoby gwałtownego hamowania.",
+  "source": "§ 95 ust. 1 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6136,
+  "explanation": "Nie. Gdy zapala się sygnał żółty, a zatrzymanie wymagałoby gwałtownego hamowania, możesz wjechać za sygnalizator.",
+  "source": "§ 95 ust. 1 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6198,
+  "explanation": "Tak. Przy krawędzi jezdni poruszają się piesi i rowerzysta. Zmniejsz prędkość, bo mogą nagle zmienić tor ruchu.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6324,
+  "explanation": "Odpowiedź A. Znak D-43 oznacza koniec obszaru zabudowanego. Na zwykłej drodze poza nim samochód osobowy może jechać najwyżej 90 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. d ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6333,
+  "explanation": "Odpowiedź C. Znak D-40 oznacza strefę zamieszkania, w której prędkość dopuszczalna wynosi 20 km/h.",
+  "source": "art. 20 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6338,
+  "explanation": "Odpowiedź C. W aucie z ABS najkrótszą drogę hamowania uzyskasz, wciskając pedał hamulca maksymalnie mocno. ABS sam nie dopuści do zablokowania kół.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6346,
+  "explanation": "Odpowiedź A. Droga hamowania rośnie z kwadratem prędkości, więc przy dwa razy większej prędkości jest około cztery razy dłuższa.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6351,
+  "explanation": "Odpowiedź A. Bezpieczny odstęp zależy przede wszystkim od prędkości. Im szybciej jedziesz, tym dłuższa droga hamowania i tym większy odstęp.",
+  "source": "art. 19 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6352,
+  "explanation": "Odpowiedź C. Na śliskiej nawierzchni przyczepność kół jest mniejsza, więc gwałtowne hamowanie może skończyć się poślizgiem.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6364,
+  "explanation": "Odpowiedź A. Na śliskiej drodze unikaj dużej prędkości, bo droga hamowania jest dłuższa, a łatwiej o poślizg.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6380,
+  "explanation": "Odpowiedź C. Przy hamowaniu z dużej prędkości najpierw hamujesz z włączonym biegiem, a sprzęgło wciskasz, gdy prędkość spadnie do najniższej dla danego biegu. Silnik pomaga wtedy hamować.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6438,
+  "explanation": "Odpowiedź C. Opony ze zużytym bieżnikiem gorzej odprowadzają wodę, więc na mokrej nawierzchni tarcie jest mniejsze, a droga hamowania dłuższa.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6439,
+  "explanation": "Odpowiedź B. Zużyte amortyzatory nie dociskają kół do jezdni, więc maleje przyczepność i sterowność pojazdu.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7237,
+  "explanation": "Odpowiedź C. W strefie zamieszkania prędkość dopuszczalna wynosi 20 km/h, więc nie możesz jechać 25 km/h.",
+  "source": "art. 20 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7248,
+  "explanation": "Odpowiedź A. Znak B-33 z prędkością większą niż 50 km/h na obszarze zabudowanym dotyczy m.in. samochodów do 3,5 t. Twoje auto ma 2,5 t, więc możesz jechać 70 km/h.",
+  "source": "§ 27 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7455,
+  "explanation": "Odpowiedź A. Znak D-42 oznacza obszar zabudowany. Holując pojazd na obszarze zabudowanym, możesz jechać najwyżej 30 km/h.",
+  "source": "art. 31 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7710,
+  "explanation": "Odpowiedź A. W aucie z ABS przy hamowaniu awaryjnym szybko i mocno wciskasz pedał hamulca i trzymasz go.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7780,
+  "explanation": "Odpowiedź B. Znak oznacza koniec obszaru zabudowanego. Holując pojazd poza obszarem zabudowanym, możesz jechać najwyżej 60 km/h.",
+  "source": "art. 31 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8424,
+  "explanation": "Nie. Za znakiem D-40 jest strefa zamieszkania, gdzie prędkość dopuszczalna wynosi 20 km/h, więc 30 km/h to za dużo.",
+  "source": "art. 20 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, że to znak D-40."
+ },
+ {
+  "id": 8957,
+  "explanation": "Odpowiedź A. Na drogę hamowania bezpośrednio wpływa prędkość jazdy. Im większa prędkość, tym dłuższa droga hamowania.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8961,
+  "explanation": "Odpowiedź B. Na drogę hamowania bezpośrednio wpływa stan hamulców. Zużyte hamulce wydłużają drogę hamowania.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8986,
+  "explanation": "Odpowiedź B. Stojąc przed skrzyżowaniem, utrzymujesz bezpieczny odstęp, który pozwala uniknąć zderzenia i w razie potrzeby ominąć pojazd przed Tobą.",
+  "source": "art. 19 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8988,
+  "explanation": "Odpowiedź C. Przepisy nie podają tu konkretnej liczby metrów. Masz utrzymać odstęp bezpieczny, niezbędny do uniknięcia zderzenia.",
+  "source": "art. 19 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8995,
+  "explanation": "Odpowiedź A. Wraz ze wzrostem prędkości droga hamowania się wydłuża, i to szybciej niż sama prędkość.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8998,
+  "explanation": "Odpowiedź B. Prędkość dobierasz do warunków: rodzaju i stanu nawierzchni, pogody, widoczności, natężenia ruchu i rzeźby terenu.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10034,
+  "explanation": "Odpowiedź A. Odstęp od poprzedzającego pojazdu zależy przede wszystkim od prędkości.",
+  "source": "art. 19 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10038,
+  "explanation": "Odpowiedź C. Znak D-9 oznacza autostradę, gdzie samochód osobowy może jechać najwyżej 140 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10041,
+  "explanation": "Odpowiedź A. Dobierając prędkość, zawsze uwzględniasz stan pojazdu i jego ładunku, bez względu na obszar.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10056,
+  "explanation": "Odpowiedź C. Droga zatrzymania to droga przebyta w czasie reakcji plus droga hamowania. Dłuższy czas reakcji wydłuża całą drogę zatrzymania.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10057,
+  "explanation": "Odpowiedź C. O odstępie od pojazdu przed Tobą decyduje przede wszystkim prędkość.",
+  "source": "art. 19 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10059,
+  "explanation": "Odpowiedź C. Droga hamowania rośnie z kwadratem prędkości, więc przy dwukrotnie większej prędkości jest około czterokrotnie dłuższa.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10061,
+  "explanation": "Odpowiedź C. Rzeźba terenu, np. wzniesienia i spadki, wpływa na widoczność i drogę hamowania, więc musisz ją uwzględniać przy doborze prędkości.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10069,
+  "explanation": "Odpowiedź A. Im większa prędkość, tym węższe pole widzenia kierowcy, czyli tzw. efekt tunelowy.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
  }
 ]
