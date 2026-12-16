@@ -1,0 +1,1202 @@
+{
+ "source": "Rozporządzenie MSWiA z dnia 29 maja 2026 r. w sprawie ewidencji kierujących pojazdami naruszających przepisy ruchu drogowego, załącznik nr 1 (Dz.U. 2026 poz. 724)",
+ "rows": [
+  {
+   "code": "A 01",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Naruszenie, w wyniku którego czyn został zakwalifikowany jako przestępstwo z:",
+   "qualification": "art. 173, art. 174, art. 177 § 1, 2 lub 2a, art. 178b, art. 178c § 1 pkt 2, art. 178d, art. 180a, art. 244, art. 355 § 1 lub 2 k.k.",
+   "provision": "",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "A 02",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Naruszenie powodujące zagrożenie bezpieczeństwa w ruchu drogowym, którego następstwem było naruszenie czynności narządu ciała lub rozstrój zdrowia",
+   "qualification": "art. 86 § 1a lub 2 k.w.",
+   "provision": "",
+   "points": 12,
+   "pointsText": null
+  },
+  {
+   "code": "A 03",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Kierowanie pojazdem mechanicznym w stanie po użyciu alkoholu lub podobnie działającego środka",
+   "qualification": "art. 87 § 1 k.w.",
+   "provision": "art. 45 ust. 1 pkt 1 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "A 04",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Nieudzielenie pomocy ofiarom wypadku",
+   "qualification": "art. 162 § 1 k.k. lub art. 93 § 1 k.w.",
+   "provision": "art. 44 ust. 2 pkt 1 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "A 05",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Kierowanie pojazdem mechanicznym w stanie nietrzeźwości lub pod wpływem środka odurzającego",
+   "qualification": "art.178a § 1 lub 4 k.k.",
+   "provision": "art. 45 ust. 1 pkt 1 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "A 06",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Naruszenie powodujące zagrożenie bezpieczeństwa w ruchu drogowym, w którym nie doszło do naruszenia czynności narządu ciała oraz rozstroju zdrowia",
+   "qualification": "art. 86 § 1 lub 2 k.w.",
+   "provision": "",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "A 07",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Naruszenie powodujące zagrożenie bezpieczeństwa innej osoby popełnione poza drogą publiczną, strefą zamieszkania i strefą ruchu",
+   "qualification": "art. 98 k.w.",
+   "provision": "",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "A 08",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Naruszenie powodujące tamowanie lub utrudnienie ruchu na drodze publicznej, w strefie zamieszkania lub strefie ruchu",
+   "qualification": "art. 90 § 2 k.w.",
+   "provision": "",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "A 09",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Używanie pojazdu w sposób zagrażający bezpieczeństwu osoby znajdującej się w pojeździe lub poza nim",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 60 ust. 1 pkt 1 p.r.d.",
+   "points": 12,
+   "pointsText": null
+  },
+  {
+   "code": "A 10",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Celowe wprowadzenie pojazdu mechanicznego w poślizg lub doprowadzenie do utraty styczności z nawierzchnią chociażby jednego z kół pojazdu",
+   "qualification": "art. 86c § 1 k.w.",
+   "provision": "art. 60 ust. 5 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "A 11",
+   "section": "A. Naruszenia o charakterze szczególnym",
+   "description": "Spowodowanie zagrożenia bezpieczeństwa w ruchu drogowym, w następstwie naruszenia określonego kodem A 10",
+   "qualification": "art. 86c § 2 k.w.",
+   "provision": "",
+   "points": 12,
+   "pointsText": null
+  },
+  {
+   "code": "B 01",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Omijanie pojazdu, który jechał w tym samym kierunku, lecz zatrzymał się w celu ustąpienia pierwszeństwa pieszemu",
+   "qualification": "art. 86b § 1 pkt 4 k.w.",
+   "provision": "art. 26 ust. 3 pkt 2 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "B 02",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Wyprzedzanie pojazdu na przejściu dla pieszych, na którym ruch nie jest kierowany, lub bezpośrednio przed tym przejściem",
+   "qualification": "art. 86b § 1 pkt 3 k.w.",
+   "provision": "art. 26 ust. 3 pkt 1 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "B 03",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Nieustąpienie pierwszeństwa pieszemu znajdującemu się na przejściu dla pieszych albo wchodzącemu na to przejście",
+   "qualification": "art. 86b § 1 pkt 1 k.w.",
+   "provision": "art. 26 ust. 1 albo 1a p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "B 04",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Niezatrzymanie pojazdu w razie przechodzenia przez jezdnię osoby niepełnosprawnej, używającej specjalnego znaku, lub osoby o widocznej ograniczonej sprawności ruchowej w celu umożliwienia jej przejścia",
+   "qualification": "art. 86b § 1 pkt 2 k.w.",
+   "provision": "art. 26 ust. 7 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "B 05",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Nieustąpienie pierwszeństwa przez kierującego pojazdem, który skręca w drogę poprzeczną, pieszemu przechodzącemu na skrzyżowaniu przez jezdnię drogi, na którą wjeżdża",
+   "qualification": "art. 86b § 1 pkt 1 k.w.",
+   "provision": "art. 26 ust. 2 p.r.d.",
+   "points": 12,
+   "pointsText": null
+  },
+  {
+   "code": "B 06",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Nieustąpienie pierwszeństwa pieszemu przy cofaniu pojazdem",
+   "qualification": "art. 86b § 1 pkt 1 k.w.",
+   "provision": "art. 23 ust. 1 pkt 3 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "B 07",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Naruszenie zakazu jazdy wzdłuż po drodze dla pieszych lub przejściu dla pieszych",
+   "qualification": "art. 86b § 1 pkt 5 k.w.",
+   "provision": "art. 26 ust. 3 pkt 3 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "B 08",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Nieustąpienie pierwszeństwa pieszemu przy przejeżdżaniu przez drogę dla pieszych lub drogę dla pieszych i rowerów albo podczas jazdy po placu, na którym ruch pieszych i pojazdów odbywa się po tej samej powierzchni",
+   "qualification": "art. 86b § 1 pkt 1 k.w.",
+   "provision": "art. 26 ust. 4 albo 5 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "B 09",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Nieustąpienie pierwszeństwa pieszemu przez kierującego pojazdem podczas włączania się do ruchu",
+   "qualification": "art. 86b § 1 pkt 1 k.w.",
+   "provision": "art. 17 ust. 2 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "B 10",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Nieustąpienie pierwszeństwa pieszemu przez kierującego pojazdem w strefie zamieszkania",
+   "qualification": "art. 86b § 1 pkt 1 k.w.",
+   "provision": "art. 11 ust. 5 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "B 11",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Naruszenie zakazu rozdzielania kolumny pieszych",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 25 ust. 4 pkt 2 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "B 12",
+   "section": "B. Naruszenia polegające na nieprawidłowym zachowaniu się wobec pieszych",
+   "description": "Naruszenie obowiązku zatrzymania pojazdu w takim miejscu i na taki czas, aby na przystanku umożliwić pieszym swobodny dostęp do pojazdu komunikacji publicznej lub na drogę dla pieszych lub drogę dla pieszych i rowerów, jeżeli przystanek nie jest wyposażony w wysepkę dla pasażerów",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 26 ust. 6 p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "C 01",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niezastosowanie się, w celu uniknięcia kontroli, do sygnału osoby uprawnionej do kontroli ruchu drogowego, nakazującego zatrzymanie pojazdu",
+   "qualification": "art. 92 § 2 k.w.",
+   "provision": "§ 109 ust. 1 i 3 z.s.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "C 02",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niezastosowanie się do: – sygnałów świetlnych",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 95, § 97, § 98, § 102 ust. 2, § 104 lub § 106 z.s.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "C 03",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "− sygnałów i poleceń podawanych przez osoby uprawnione do kierowania ruchem drogowym",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 108 ust. 2–5, § 109 ust. 4 albo § 110 z.s.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "C 04",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "− sygnałów i poleceń dawanych przez osoby uprawnione do kontroli ruchu drogowego",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 109 z.s.d. lub art. 129 ust. 2 pkt 1, 7 i 12 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "C 05",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niezatrzymanie pojazdu przed sygnalizatorem S-2 przez kierującego pojazdem skręcającym (zawracającym) w kierunku wskazanym zieloną strzałką",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 96 ust. 3 z.s.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "C 06",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – B-2 „zakaz wjazdu”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 17 ust. 1 z.s.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "C 07",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – B-1 „zakaz ruchu w obu kierunkach”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 16 z.s.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "C 08",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – B-21 „zakaz skręcania w lewo” lub B-22 „zakaz skręcania w prawo”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 22 ust. 1 z.s.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "C 09",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – C-1 do C-12 „nakaz jazdy ...”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 35 i § 36 z.s.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "C 10",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – D-11 „początek pasa ruchu dla autobusów”, D- 12 „pas ruchu dla autobusów”, F-10 „kierunki na pasach ruchu”, F-11 „kierunki na pasie ruchu”, F-15 „niesymetryczny podział jezdni dla przeciwnych kierunków ruchu”, F-18 „przeciwny kierunek dla określonych pojazdów”, F-19 „pas ruchu dla określonych pojazdów”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 49 ust. 1 i 2, § 72 albo § 75 z.s.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "C 11",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – P-8a do P-8c „strzałka kierunkowa …”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 87 ust. 1 lub 2a z.s.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "C 12",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – P-4 „linia podwójna ciągła”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 86 ust. 5 z.s.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "C 13",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – B-31 „pierwszeństwo dla nadjeżdżających z przeciwka”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 25 z.s.d.",
+   "points": 4,
+   "pointsText": null
+  },
+  {
+   "code": "C 14",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – B-3 do B-7 „zakaz wjazdu ...”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 18 ust. 1–8 z.s.d.",
+   "points": 3,
+   "pointsText": null
+  },
+  {
+   "code": "C 15",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – B-13 do B-19 „zakaz wjazdu ...”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 19 lub § 20 z.s.d.",
+   "points": 2,
+   "pointsText": null
+  },
+  {
+   "code": "C 16",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niezatrzymanie pojazdu w związku ze znakiem B-20 „stop”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 21 ust. 1 pkt 1 i ust. 2 lub ust. 4 z.s.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "C 17",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – D-18 „parking” lub D-18b „parking zadaszony”, z umieszczoną pod znakiem tabliczką T-29, albo D-18a „parking – miejsce zastrzeżone”, z umieszczoną pod znakiem tabliczką T-29",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 52 ust. 6 w zw. z § 2 ust. 4 albo § 52 ust. 4 w zw. z § 2 ust. 4 z.s.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "C 18",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – P-18 „stanowisko postojowe” i P-24 „miejsce dla pojazdu osoby niepełnosprawnej” albo P-20 „koperta” i P-24 „miejsce dla pojazdu osoby niepełnosprawnej”, umieszczonego samodzielnie bez znaku pionowego D-18, D-18a lub D-18b",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 90 ust. 2 i § 92 albo § 90 ust. 4 i § 92 z.s.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "C 19",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do znaków: – B-35 „zakaz postoju”, B-36 „zakaz zatrzymywania się”, B-37 „zakaz postoju w dni nieparzyste”, B-38 „zakaz postoju w dni parzyste” lub B-39 „strefa ograniczonego postoju”",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "§ 28 lub § 29 ust. 1 i 2 z.s.d.",
+   "points": 1,
+   "pointsText": null
+  },
+  {
+   "code": "C 20",
+   "section": "C. Naruszenia polegające na niestosowaniu się do znaków i sygnałów drogowych",
+   "description": "Niestosowanie się do pozostałych, niewyszczególnionych w niniejszym katalogu znaków i sygnałów drogowych, z wyłączeniem znaków dotyczących zatrzymania i postoju pojazdów",
+   "qualification": "art. 92 § 1 k.w.",
+   "provision": "",
+   "points": 1,
+   "pointsText": null
+  },
+  {
+   "code": "D 01",
+   "section": "D. Naruszenia przepisów obowiązujących na skrzyżowaniach lub w innych miejscach przecinania się kierunków ruchu lub toru jazdy pojazdów",
+   "description": "Nieustąpienie pierwszeństwa lub miejsca innemu pojazdowi lub osobie poruszającej się przy użyciu urządzenia wspomagającego ruch",
+   "qualification": "art. 90 § 2 albo art. 86 § 1, 1a lub 2 k.w.",
+   "provision": "art. 16 ust. 6, art. 17 ust. 2, art. 22 ust. 4, art. 23 ust. 1 pkt 3 lub art. 27 ust. 1–3 p.r.d.",
+   "points": null,
+   "pointsText": "Liczba punktów przypisana naruszeniom oznaczonym odpowiednio kodem A 02, A 06 albo A 08"
+  },
+  {
+   "code": "D 02",
+   "section": "D. Naruszenia przepisów obowiązujących na skrzyżowaniach lub w innych miejscach przecinania się kierunków ruchu lub toru jazdy pojazdów",
+   "description": "Nieułatwienie przejazdu pojazdowi uprzywilejowanemu",
+   "qualification": "art. 90 § 2 albo art. 86 § 1, 1a lub 2 k.w.",
+   "provision": "art. 9 p.r.d.",
+   "points": null,
+   "pointsText": "Liczba punktów przypisana naruszeniom oznaczonym odpowiednio kodem A 02, A 06 albo A 08"
+  },
+  {
+   "code": "D 03",
+   "section": "D. Naruszenia przepisów obowiązujących na skrzyżowaniach lub w innych miejscach przecinania się kierunków ruchu lub toru jazdy pojazdów",
+   "description": "Naruszenie zakazu zawracania",
+   "qualification": "art. 97 albo 92 § 1 k.w.",
+   "provision": "art. 22 ust. 6 pkt 1 i 4 p.r.d. albo § 22 ust. 5 i § 87 ust. 2 z.s.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "D 04",
+   "section": "D. Naruszenia przepisów obowiązujących na skrzyżowaniach lub w innych miejscach przecinania się kierunków ruchu lub toru jazdy pojazdów",
+   "description": "Naruszenie zakazu zawracania na autostradzie albo na drodze ekspresowej",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 22 ust. 6 pkt 2 i 3 p.r.d.",
+   "points": 12,
+   "pointsText": null
+  },
+  {
+   "code": "D 05",
+   "section": "D. Naruszenia przepisów obowiązujących na skrzyżowaniach lub w innych miejscach przecinania się kierunków ruchu lub toru jazdy pojazdów",
+   "description": "Niesygnalizowanie lub błędne sygnalizowanie zamiaru zmiany kierunku jazdy lub pasa ruchu albo niezaprzestanie sygnalizowania po wykonaniu manewru",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 22 ust. 5 p.r.d.",
+   "points": 4,
+   "pointsText": null
+  },
+  {
+   "code": "D 06",
+   "section": "D. Naruszenia przepisów obowiązujących na skrzyżowaniach lub w innych miejscach przecinania się kierunków ruchu lub toru jazdy pojazdów",
+   "description": "Nieustąpienie pierwszeństwa przejazdu innemu pojazdowi",
+   "qualification": "art. 90 § 2 albo art. 86 § 1, 1a lub 2 k.w.",
+   "provision": "art. 25 ust. 1–3 p.r.d. albo § 5 ust. 5–7 albo § 21 ust. 1 pkt 2 z.s.d.",
+   "points": null,
+   "pointsText": "Liczba punktów przypisana naruszeniom oznaczonym odpowiednio kodem A 02, A 06 albo A 08"
+  },
+  {
+   "code": "E 01",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Przekroczenie dopuszczalnej prędkości: – o więcej niż 70 km/h",
+   "qualification": "art. 92a § 2 k.w.",
+   "provision": "art. 20, art. 31 ust. 1 pkt 1, art. 63 ust. 2 pkt 4 i ust. 3 pkt 2 lit. d p.r.d. albo § 27, § 31 ust. 1 lub § 81 ust. 1 i 2 z.s.d. albo art. 21 ust. 4 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "E 02",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Przekroczenie dopuszczalnej prędkości: – od 61 do 70 km/h",
+   "qualification": "art. 92a § 2 k.w.",
+   "provision": "art. 20, art. 31 ust. 1 pkt 1, art. 63 ust. 2 pkt 4 i ust. 3 pkt 2 lit. d p.r.d. albo § 27, § 31 ust. 1 lub § 81 ust. 1 i 2 z.s.d. albo art. 21 ust. 4 p.r.d.",
+   "points": 14,
+   "pointsText": null
+  },
+  {
+   "code": "E 03",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Przekroczenie dopuszczalnej prędkości: – od 51 do 60 km/h",
+   "qualification": "art. 92a § 2 k.w.",
+   "provision": "art. 20, art. 31 ust. 1 pkt 1, art. 63 ust. 2 pkt 4 i ust. 3 pkt 2 lit. d p.r.d. albo § 27, § 31 ust. 1 lub § 81 ust. 1 i 2 z.s.d. albo art. 21 ust. 4 p.r.d.",
+   "points": 13,
+   "pointsText": null
+  },
+  {
+   "code": "E 04",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Przekroczenie dopuszczalnej prędkości: – od 41 do 50 km/h",
+   "qualification": "art. 92a § 2 k.w.",
+   "provision": "art. 20, art. 31 ust. 1 pkt 1, art. 63 ust. 2 pkt 4 i ust. 3 pkt 2 lit. d p.r.d. albo § 27, § 31 ust. 1 lub § 81 ust. 1 i 2 z.s.d. albo art. 21 ust. 4 p.r.d.",
+   "points": 11,
+   "pointsText": null
+  },
+  {
+   "code": "E 05",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Przekroczenie dopuszczalnej prędkości: – od 31 do 40 km/h",
+   "qualification": "art. 92a § 2 k.w.",
+   "provision": "art. 20, art. 31 ust. 1 pkt 1, art. 63 ust. 2 pkt 4 i ust. 3 pkt 2 lit. d p.r.d. albo § 27, § 31 ust. 1 lub § 81 ust. 1 i 2 z.s.d. albo art. 21 ust. 4 p.r.d.",
+   "points": 9,
+   "pointsText": null
+  },
+  {
+   "code": "E 06",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Przekroczenie dopuszczalnej prędkości: – od 26 do 30 km/h",
+   "qualification": "art. 92a § 1 k.w.",
+   "provision": "art. 20, art. 31 ust. 1 pkt 1, art. 63 ust. 2 pkt 4 i ust. 3 pkt 2 lit. d p.r.d. albo § 27, § 31 ust. 1 lub § 81 ust. 1 i 2 z.s.d. albo art. 21 ust. 4 p.r.d.",
+   "points": 7,
+   "pointsText": null
+  },
+  {
+   "code": "E 07",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Przekroczenie dopuszczalnej prędkości: – od 21 do 25 km/h",
+   "qualification": "art. 92a § 1 k.w.",
+   "provision": "art. 20, art. 31 ust. 1 pkt 1, art. 63 ust. 2 pkt 4 i ust. 3 pkt 2 lit. d p.r.d. albo § 27, § 31 ust. 1 lub § 81 ust. 1 i 2 z.s.d. albo art. 21 ust. 4 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "E 08",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Przekroczenie dopuszczalnej prędkości: – od 16 do 20 km/h",
+   "qualification": "art. 92a § 1 k.w.",
+   "provision": "art. 20, art. 31 ust. 1 pkt 1, art. 63 ust. 2 pkt 4 i ust. 3 pkt 2 lit. d p.r.d. albo § 27, § 31 ust. 1 lub § 81 ust. 1 i 2 z.s.d. albo art. 21 ust. 4 p.r.d.",
+   "points": 3,
+   "pointsText": null
+  },
+  {
+   "code": "E 09",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Przekroczenie dopuszczalnej prędkości: – od 11 do 15 km/h",
+   "qualification": "art. 92a § 1 k.w.",
+   "provision": "art. 20, art. 31 ust. 1 pkt 1, art. 63 ust. 2 pkt 4 i ust. 3 pkt 2 lit. d p.r.d. albo § 27, § 31 ust. 1 lub § 81 ust. 1 i 2 z.s.d. albo art. 21 ust. 4 p.r.d.",
+   "points": 2,
+   "pointsText": null
+  },
+  {
+   "code": "E 10",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Przekroczenie dopuszczalnej prędkości: – do 10 km/h",
+   "qualification": "art. 92a § 1 k.w.",
+   "provision": "art. 20, art. 31 ust. 1 pkt 1, art. 63 ust. 2 pkt 4 i ust. 3 pkt 2 lit. d p.r.d. albo § 27, § 31 ust. 1 lub § 81 ust. 1 i 2 z.s.d. albo art. 21 ust. 4 p.r.d.",
+   "points": 1,
+   "pointsText": null
+  },
+  {
+   "code": "E 11",
+   "section": "E. Naruszenia przepisów dotyczących dopuszczalnej prędkości",
+   "description": "Niezachowanie minimalnego odstępu od poprzedzającego pojazdu podczas przejazdu autostradą albo drogą ekspresową lub podczas przejazdu tunelem o długości przekraczającej 500 m poza obszarem zabudowanym",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 19 ust. 3a, 4 lub 5 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "F 01",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Wyprzedzanie pojazdu z niewłaściwej strony",
+   "qualification": "art. 92b k.w.",
+   "provision": "art. 24 ust. 3–5 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "F 02",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Naruszenie zakazu wyprzedzania pojazdu: – na przejeździe dla rowerzystów i bezpośrednio przed nim, z wyjątkiem przejazdu, na którym ruch jest kierowany",
+   "qualification": "art. 92b k.w.",
+   "provision": "art. 27 ust. 4 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "F 03",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Naruszenie zakazu wyprzedzania pojazdu: – silnikowego jadącego po jezdni przy dojeżdżaniu do wierzchołka wzniesienia",
+   "qualification": "art. 92b k.w.",
+   "provision": "art. 24 ust. 7 pkt 1 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "F 04",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Naruszenie zakazu wyprzedzania pojazdu: – silnikowego jadącego po jezdni na zakręcie oznaczonym znakami ostrzegawczymi",
+   "qualification": "art. 92b k.w.",
+   "provision": "art. 24 ust. 7 pkt 2 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "F 05",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Naruszenie zakazu wyprzedzania pojazdu: – silnikowego jadącego po jezdni na skrzyżowaniu, z wyjątkiem skrzyżowania o ruchu okrężnym lub na którym ruch jest kierowany",
+   "qualification": "art. 92b k.w.",
+   "provision": "art. 24 ust. 7 pkt 3 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "F 06",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Naruszenie zakazu wyprzedzania pojazdu: – na przejeździe kolejowym i bezpośrednio przed nim",
+   "qualification": "art. 92b k.w.",
+   "provision": "art. 28 ust. 3 pkt 3 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "F 07",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Naruszenie zakazu wyprzedzania pojazdu: – przy przejeżdżaniu przez tory tramwajowe lub bezpośrednio przed nimi, z wyjątkiem skrzyżowania lub przejazdu tramwajowego, na którym ruch jest kierowany",
+   "qualification": "art. 92b k.w.",
+   "provision": "art. 28 ust. 6 w zw. z art. 28 ust. 3 pkt 3 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "F 08",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Niestosowanie się do znaku B-25 lub B-26 „zakaz wyprzedzania”",
+   "qualification": "art. 92b k.w.",
+   "provision": "§ 23 ust. 1–3 z.s.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "F 09",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Wyprzedzanie pojazdu uprzywilejowanego na obszarze zabudowanym",
+   "qualification": "art. 92b k.w.",
+   "provision": "art. 24 ust. 11 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "F 10",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Zwiększanie prędkości przez kierującego pojazdem wyprzedzanym",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 24 ust. 6 p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "F 11",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Wyprzedzanie bez zachowania bezpiecznego odstępu od wyprzedzanego pojazdu lub uczestnika ruchu",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 24 ust. 2 p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "F 12",
+   "section": "F. Naruszenia przepisów dotyczących wyprzedzania",
+   "description": "Naruszenie przez kierującego pojazdem kategorii N lub N * zakazu wyprzedzania pojazdu 2 3 samochodowego na autostradzie i drodze ekspresowej o wyłącznie dwóch pasach ruchu przeznaczonych dla danego kierunku jazdy Niestosowanie się podczas jazdy do obowiązku",
+   "qualification": "art. 92b k.w.",
+   "provision": "art. 24 ust. 13 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "G 01",
+   "section": "G. Naruszenia przepisów dotyczących używania świateł zewnętrznych",
+   "description": "– od zmierzchu do świtu",
+   "qualification": "art. 88 k.w.",
+   "provision": "art. 51 ust. 1 lub ust. 6 p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "G 02",
+   "section": "G. Naruszenia przepisów dotyczących używania świateł zewnętrznych",
+   "description": "– w warunkach zmniejszonej przejrzystości powietrza",
+   "qualification": "art. 88 k.w.",
+   "provision": "art. 30 ust. 1 pkt 1 lit. a lub pkt 2 lit. a p.r.d.",
+   "points": 4,
+   "pointsText": null
+  },
+  {
+   "code": "G 03",
+   "section": "G. Naruszenia przepisów dotyczących używania świateł zewnętrznych",
+   "description": "– w okresie od świtu do zmierzchu",
+   "qualification": "art. 88 k.w.",
+   "provision": "art. 51 ust. 1 p.r.d.",
+   "points": 2,
+   "pointsText": null
+  },
+  {
+   "code": "G 04",
+   "section": "G. Naruszenia przepisów dotyczących używania świateł zewnętrznych",
+   "description": "– w tunelu, niezależnie od pory doby Naruszenie warunków dopuszczalności używania",
+   "qualification": "art. 88 k.w.",
+   "provision": "art. 51 ust. 1 lub ust. 6 p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "G 05",
+   "section": "G. Naruszenia przepisów dotyczących używania świateł zewnętrznych",
+   "description": "– przednich",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 51 ust. 5 p.r.d.",
+   "points": 2,
+   "pointsText": null
+  },
+  {
+   "code": "G 06",
+   "section": "G. Naruszenia przepisów dotyczących używania świateł zewnętrznych",
+   "description": "– tylnych",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 30 ust. 3 p.r.d.",
+   "points": 2,
+   "pointsText": null
+  },
+  {
+   "code": "G 07",
+   "section": "G. Naruszenia przepisów dotyczących używania świateł zewnętrznych",
+   "description": "Pozostawienie pojazdu bez wymaganego przepisami oświetlenia",
+   "qualification": "art. 88 k.w.",
+   "provision": "art. 52 ust. 1 p.r.d.",
+   "points": 3,
+   "pointsText": null
+  },
+  {
+   "code": "G 08",
+   "section": "G. Naruszenia przepisów dotyczących używania świateł zewnętrznych",
+   "description": "Korzystanie ze świateł drogowych w sposób niezgodny z przepisami",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 51 ust. 3 p.r.d.",
+   "points": 4,
+   "pointsText": null
+  },
+  {
+   "code": "H 01",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie zakazu cofania: – na drodze ekspresowej lub autostradzie",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 23 ust. 2 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "H 02",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie zakazu cofania: – w tunelu, na moście lub wiadukcie",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 23 ust. 2 p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "H 03",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Omijanie pojazdu sygnalizującego zamiar skręcenia w lewo z jego lewej strony",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 23 ust. 1 pkt 2 p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "H 04",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Kierowanie pojazdem pomimo braku dopuszczenia pojazdu do ruchu",
+   "qualification": "art. 94 § 2 k.w.",
+   "provision": "art. 71 ust. 1–5 i ust. 6 p.r.d.",
+   "points": 3,
+   "pointsText": null
+  },
+  {
+   "code": "H 05",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Nieuprawnione umieszczanie w pojeździe lub na nim urządzeń stanowiących obowiązkowe wyposażenie pojazdu uprzywilejowanego, wysyłających sygnały świetlne w postaci niebieskich lub czerwonych świateł błyskowych albo sygnał dźwiękowy o zmiennym tonie",
+   "qualification": "art. 96a k.w.",
+   "provision": "art. 66 ust. 4 pkt 3 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "H 06",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie obowiązku „jazdy prawostronnej”",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 16 ust. 1, 2 lub 3 p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "H 07",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie obowiązku korzystania z pasów bezpieczeństwa przez kierującego pojazdem",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 39 ust. 1 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "H 08",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie przez kierującego pojazdem obowiązku używania kasku ochronnego odpowiadającego właściwym warunkom technicznym",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 40 ust. 1 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "H 09",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie zakazu korzystania podczas jazdy z telefonu wymagającego trzymania słuchawki lub mikrofonu w ręku przez kierującego pojazdem",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 45 ust. 2 pkt 1 p.r.d.",
+   "points": 12,
+   "pointsText": null
+  },
+  {
+   "code": "H 10",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie zakazu: – objeżdżania opuszczonych zapór lub półzapór oraz wjeżdżania na przejazd, jeśli opuszczanie ich zostało rozpoczęte lub podnoszenie ich nie zostało zakończone",
+   "qualification": "art. 97a pkt 1 k.w.",
+   "provision": "art. 28 ust. 3 pkt 1 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "H 11",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie zakazu: – wjeżdżania na przejeździe kolejowym za sygnalizator przy sygnale czerwonym, czerwonym migającym lub dwóch na przemian migających sygnałach czerwonych lub za inne urządzenie nadające te sygnały",
+   "qualification": "art. 97a pkt 1 k.w.",
+   "provision": "§ 98 ust. 5 z.s.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "H 12",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie zakazu: – wjeżdżania na przejazd kolejowy, jeśli po jego drugiej stronie nie ma miejsca do kontynuowania jazdy",
+   "qualification": "art. 97a pkt 2 k.w.",
+   "provision": "art. 28 ust. 3 pkt 2 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "H 13",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie zakazu: – wjeżdżania na skrzyżowanie, jeśli na skrzyżowaniu lub za nim nie ma miejsca do kontynuowania jazdy",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 25 ust. 4 pkt 1 p.r.d.",
+   "points": 4,
+   "pointsText": null
+  },
+  {
+   "code": "H 14",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Zakrywanie (zasłanianie) świateł oraz urządzeń sygnalizacyjnych, tablic rejestracyjnych lub innych wymaganych tablic albo znaków, które powinny być widoczne",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 60 ust. 1 pkt 2 lub art. 61 ust. 2 pkt 4 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "H 15",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Ozdabianie tablic rejestracyjnych oraz umieszczanie z przodu lub z tyłu pojazdu znaków, napisów lub przedmiotów ograniczających czytelność tych tablic",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 60 ust. 1 pkt 3 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "H 16",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Wjeżdżanie między jadące w kolumnie rowery, wózki rowerowe lub hulajnogi elektryczne albo pojazdy uprzywilejowane oraz pojazdy jednostek podporządkowanych Ministrowi Obrony Narodowej",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 32 ust. 6 p.r.d.",
+   "points": 2,
+   "pointsText": null
+  },
+  {
+   "code": "H 17",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Ciągnięcie za pojazdem kierującego hulajnogą elektryczną lub urządzeniem transportu osobistego, osoby poruszającej się przy użyciu urządzenia wspomagającego ruch, osoby na sankach lub innym podobnym urządzeniu, zwierzęcia lub ładunku",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 60 ust. 2 pkt 4 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "H 18",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Zatrzymanie pojazdu: – na przejściu dla pieszych lub na przejeździe dla rowerzystów oraz w odległości mniejszej niż 10 m przed tym przejściem lub przejazdem, albo w odległości 10 m za tym przejściem lub przejazdem na drodze dwukierunkowej o dwóch pasach ruchu",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 49 ust. 1 pkt 2 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "H 19",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Zatrzymanie pojazdu: – na przejeździe kolejowym lub tramwajowym, na skrzyżowaniu oraz w odległości mniejszej niż 10 m od przejazdu lub skrzyżowania",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 49 ust. 1 pkt 1 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "H 20",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Zatrzymanie pojazdu: – w tunelu, na moście lub na wiadukcie",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 49 ust. 1 pkt 3 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "H 21",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Kierowanie pojazdem mechanicznym, nie mając do tego uprawnienia",
+   "qualification": "art. 94 § 1 k.w.",
+   "provision": "art. 3 ust. 1 i 2 w zw. z art. 6 lub 7, art. 8a, art. 13 ust. 4 i 5 lub art. 104a ust. 1 i 5 u.k.p.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "H 22",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie przez kierującego pojazdem zakazu korzystania z drogi przejazdu pojazdu uprzywilejowanego utworzonej przez kierujących innymi pojazdami w warunkach zwiększonego natężenia ruchu utrudniającego swobodny przejazd pojazdu uprzywilejowanego w celu umożliwienia swobodnego przejazdu tego pojazdu",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 9 ust. 3 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "H 23",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Jazda autostradą lub drogą ekspresową w kierunku przeciwnym niż wynikający z ustawy lub znaków drogowych",
+   "qualification": "art. 97 lub art. 92 § 1 k.w.",
+   "provision": "art. 16 ust. 2, art. 22 ust. 6 pkt 2 lub 3 p.r.d. lub § 17 ust. 1 z.s.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "H 24",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Zajmowanie więcej niż jednego pasa, jeżeli na jezdni są wyznaczone pasy ruchu",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 16 ust. 4 p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "H 25",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie przez kierującego pojazdem zakazu wjeżdżania na przejazd tramwajowy, jeśli po jego drugiej stronie nie ma miejsca do kontynuowania jazdy",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 28 ust. 6 w zw. z ust. 3 pkt 2 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "H 26",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Omijanie pojazdu oczekującego na otwarcie ruchu przez przejazd kolejowy (tramwajowy) w sytuacji, w której wymagało to wjechania na część jezdni przeznaczoną dla przeciwnego kierunku ruchu",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 28 ust. 3 pkt 4 lub ust. 6 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "H 27",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Wjeżdżanie na pas między jezdniami",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 45 ust. 1 pkt 5 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "H 28",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie przepisów określających warunki oraz zakazy zatrzymywania lub postoju, z wyjątkiem naruszenia określonego kodami H 18 – H 20",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 46, art. 47, art. 49 lub art. 50 p.r.d.",
+   "points": 1,
+   "pointsText": null
+  },
+  {
+   "code": "H 29",
+   "section": "H. Naruszenia innych przepisów o bezpieczeństwie lub porządku w ruchu drogowym",
+   "description": "Naruszenie przez kierującego pojazdem kategorii N lub N * lub zespołem pojazdów o długości 2 3 ponad 7 m na autostradzie lub drodze ekspresowej o trzech lub więcej wyznaczonych pasach ruchu na jezdni w jednym kierunku obowiązku korzystania wyłącznie z dwóch pasów ruchu przeznaczonych dla danego kierunku, znajdujących się najbliżej prawej krawędzi jezdni",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 16 ust. 2a p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "J 01",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewożenie jednego dziecka w pojeździe w sposób niezgodny z przepisami",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 45 ust. 2 pkt 3 w zw. z art. 39 ust. 3, 3a–3c lub art. 45 ust. 2 pkt 4–6 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "J 02",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewożenie dwojga dzieci w pojeździe w sposób niezgodny z przepisami",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 45 ust. 2 pkt 3 w zw. z art. 39 ust. 3, 3a–3c lub art. 45 ust. 2 pkt 4–6 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "J 03",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewożenie więcej niż dwojga dzieci w pojeździe w sposób niezgodny z przepisami",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 45 ust. 2 pkt 3 w zw. z art. 39 ust. 3, 3a–3c lub art. 45 ust. 2 pkt 4–6 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "J 04",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewożenie pasażera niezgodnie z przepisami o korzystaniu z pasów bezpieczeństwa lub używaniu kasków ochronnych",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 45 ust. 2 pkt 3 w zw. z art. 39 ust. 1 lub art. 40 ust. 1 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "J 05",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewożenie więcej niż jednego pasażera niezgodnie z przepisami o korzystaniu z pasów bezpieczeństwa lub używaniu kasków ochronnych Naruszenie przepisów dotyczących przewozu dzieci",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 45 ust. 2 pkt 3 w zw. z art. 39 ust. 1 lub art. 40 ust. 1 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "J 06",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "– kierującego pojazdem przewożącym dzieci lub młodzież oraz autobusem szkolnym",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 57 ust. 1 lub ust. 3 lub art. 57a ust. 1 lub ust. 3 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "J 07",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "– kierującego innym pojazdem Naruszenie przepisów dotyczących przewozu osób",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 57 ust. 2 lub art. 57a ust. 2 p.r.d.",
+   "points": 4,
+   "pointsText": null
+  },
+  {
+   "code": "J 08",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "– kierującego pojazdem przewożącym osoby niepełnosprawne",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 58 ust. 1 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "J 09",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "– kierującego innym pojazdem",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 58 ust. 2 p.r.d.",
+   "points": 4,
+   "pointsText": null
+  },
+  {
+   "code": "J 10",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewóz osób pojazdem nieprzeznaczonym lub nieprzystosowanym do tego celu bądź w liczbie przekraczającej liczbę miejsc określonych w dowodzie rejestracyjnym pojazdu albo wynikających z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji, jeżeli liczba osób przewożonych w niewłaściwy sposób wynosi: – 1 osobę",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 1 p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "J 11",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewóz osób pojazdem nieprzeznaczonym lub nieprzystosowanym do tego celu bądź w liczbie przekraczającej liczbę miejsc określonych w dowodzie rejestracyjnym pojazdu albo wynikających z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji, jeżeli liczba osób przewożonych w niewłaściwy sposób wynosi: – 2 osoby",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 1 p.r.d.",
+   "points": 7,
+   "pointsText": null
+  },
+  {
+   "code": "J 12",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewóz osób pojazdem nieprzeznaczonym lub nieprzystosowanym do tego celu bądź w liczbie przekraczającej liczbę miejsc określonych w dowodzie rejestracyjnym pojazdu albo wynikających z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji, jeżeli liczba osób przewożonych w niewłaściwy sposób wynosi: – 3 osoby",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 1 p.r.d.",
+   "points": 8,
+   "pointsText": null
+  },
+  {
+   "code": "J 13",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewóz osób pojazdem nieprzeznaczonym lub nieprzystosowanym do tego celu bądź w liczbie przekraczającej liczbę miejsc określonych w dowodzie rejestracyjnym pojazdu albo wynikających z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji, jeżeli liczba osób przewożonych w niewłaściwy sposób wynosi: – 4 osoby",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 1 p.r.d.",
+   "points": 9,
+   "pointsText": null
+  },
+  {
+   "code": "J 14",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewóz osób pojazdem nieprzeznaczonym lub nieprzystosowanym do tego celu bądź w liczbie przekraczającej liczbę miejsc określonych w dowodzie rejestracyjnym pojazdu albo wynikających z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji, jeżeli liczba osób przewożonych w niewłaściwy sposób wynosi: – 5 osób",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 1 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  },
+  {
+   "code": "J 15",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewóz osób pojazdem nieprzeznaczonym lub nieprzystosowanym do tego celu bądź w liczbie przekraczającej liczbę miejsc określonych w dowodzie rejestracyjnym pojazdu albo wynikających z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji, jeżeli liczba osób przewożonych w niewłaściwy sposób wynosi: – 6 osób",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 1 p.r.d.",
+   "points": 11,
+   "pointsText": null
+  },
+  {
+   "code": "J 16",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewóz osób pojazdem nieprzeznaczonym lub nieprzystosowanym do tego celu bądź w liczbie przekraczającej liczbę miejsc określonych w dowodzie rejestracyjnym pojazdu albo wynikających z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji, jeżeli liczba osób przewożonych w niewłaściwy sposób wynosi: – 7 osób",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 1 p.r.d.",
+   "points": 12,
+   "pointsText": null
+  },
+  {
+   "code": "J 17",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewóz osób pojazdem nieprzeznaczonym lub nieprzystosowanym do tego celu bądź w liczbie przekraczającej liczbę miejsc określonych w dowodzie rejestracyjnym pojazdu albo wynikających z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji, jeżeli liczba osób przewożonych w niewłaściwy sposób wynosi: – 8 osób",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 1 p.r.d.",
+   "points": 13,
+   "pointsText": null
+  },
+  {
+   "code": "J 18",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewóz osób pojazdem nieprzeznaczonym lub nieprzystosowanym do tego celu bądź w liczbie przekraczającej liczbę miejsc określonych w dowodzie rejestracyjnym pojazdu albo wynikających z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji, jeżeli liczba osób przewożonych w niewłaściwy sposób wynosi: – 9 osób",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 1 p.r.d.",
+   "points": 14,
+   "pointsText": null
+  },
+  {
+   "code": "J 19",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewóz osób pojazdem nieprzeznaczonym lub nieprzystosowanym do tego celu bądź w liczbie przekraczającej liczbę miejsc określonych w dowodzie rejestracyjnym pojazdu albo wynikających z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji, jeżeli liczba osób przewożonych w niewłaściwy sposób wynosi: – 10 osób lub więcej",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 1 p.r.d.",
+   "points": 15,
+   "pointsText": null
+  },
+  {
+   "code": "J 20",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Naruszenie warunków przewozu konwojentów, drużyn roboczych lub osób wykonujących czynności ładunkowe, w przyczepie ciągniętej przez ciągnik rolniczy, jeżeli: – liczba osób przekracza 5",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 3 pkt 2: lit. a p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "J 21",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Naruszenie warunków przewozu konwojentów, drużyn roboczych lub osób wykonujących czynności ładunkowe, w przyczepie ciągniętej przez ciągnik rolniczy, jeżeli: – osoby znajdują się pomiędzy ładunkiem a przednią ścianą przyczepy",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 3 pkt 2: lit. c p.r.d.",
+   "points": 6,
+   "pointsText": null
+  },
+  {
+   "code": "J 22",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Naruszenie warunków przewozu osób w przyczepie",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 3 pkt 1, pkt 2 lit. b, pkt 3 lub pkt 4 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "J 23",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Naruszenie warunków dopuszczalności przewozu osób samochodem ciężarowym poza kabiną kierowcy",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 63 ust. 2 pkt 1–3 p.r.d.",
+   "points": 5,
+   "pointsText": null
+  },
+  {
+   "code": "J 24",
+   "section": "J. Naruszenia przepisów dotyczących przewożenia osób",
+   "description": "Przewożenie osoby w stanie nietrzeźwości, stanie po użyciu alkoholu lub środka działającego podobnie do alkoholu na motorowerze albo motocyklu poza bocznym wózkiem tabeli skróty oznaczają: ustawę z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. ustawę z dnia 20 maja 1971 r. – Kodeks wykroczeń ustawę z dnia 20 czerwca 1997 r. – Prawo o ruchu rozporządzenie Ministrów Infrastruktury oraz Spraw w sprawie znaków i sygnałów drogowych (Dz. U. z ustawę z dnia 5 stycznia 2011 r. o kierujących pojazdami mowa odpowiednio w art. 4 ust. 1 lit. b rozporządzenia Parlamentu sprawie homologacji i nadzoru rynku pojazdów silnikowych i technicznych przeznaczonych do tych pojazdów, zmieniającego uchylającego dyrektywę 2007/46/WE (Dz. Urz. UE L 151 z 14.06.2018, czerwca 1997 r. – Prawo o ruchu drogowym",
+   "qualification": "art. 97 k.w.",
+   "provision": "art. 45 ust. 2 pkt 2 p.r.d.",
+   "points": 10,
+   "pointsText": null
+  }
+ ]
+}
