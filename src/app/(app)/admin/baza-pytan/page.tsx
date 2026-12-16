@@ -36,7 +36,7 @@ export default async function QuestionBankPage() {
           ["Z filmem lub zdjęciem", s.media],
         ].map(([label, value]) => (
           <div key={label} className="rounded-3xl bg-white p-6 ring-1 ring-navy-900/10">
-            <dd className="font-display text-[34px] leading-none text-navy-950 tabular">{value}</dd>
+            <dd className="font-display text-[34px] leading-none font-extrabold text-navy-950 tabular">{value}</dd>
             <dt className="mt-2 text-[14px] text-slate-600">{label}</dt>
           </div>
         ))}
