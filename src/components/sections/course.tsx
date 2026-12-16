@@ -5,7 +5,7 @@ import { SectionHeading } from "./section-heading";
 
 const includes = [
   { term: "Zajęcia teoretyczne", detail: "30 godzin, minimum wymagane przepisami" },
-  { term: "Jazdy z instruktorem", detail: "30 godzin, minimum wymagane przepisami, w tym jazdy po Nowym Sączu" },
+  { term: "Jazdy z instruktorem", detail: "30 godzin, minimum wymagane przepisami, samochodem z manualną skrzynią biegów, w tym jazdy po Nowym Sączu" },
   { term: "2 godziny gratis", detail: "dodatkowe jazdy w prezencie, do każdego kursu" },
   { term: "Nauka teorii online", detail: "własne konto, oficjalna baza pytań, na telefonie i komputerze" },
   { term: "Egzamin próbny", detail: "tak jak w WORD: 32 pytania, 25 minut, próg 68 z 74 punktów" },

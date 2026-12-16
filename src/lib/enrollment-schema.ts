@@ -1,11 +1,5 @@
 import { z } from "zod";
 
-export const transmissionOptions = [
-  { value: "manual", label: "Manualna" },
-  { value: "automatic", label: "Automatyczna" },
-  { value: "undecided", label: "Jeszcze nie wiem" },
-] as const;
-
 export const startOptions = [
   { value: "asap", label: "Jak najszybciej" },
   { value: "1-3m", label: "W ciągu 1–3 miesięcy" },
@@ -21,7 +15,6 @@ const phoneRegex = /^(\+?48)?[\s-]?\d{3}[\s-]?\d{3}[\s-]?\d{3}$/;
 
 export const enrollmentSchema = z.object({
   course: z.enum(["B", "B-extra"], { error: "Wybierz kurs" }),
-  transmission: z.enum(["manual", "automatic", "undecided"]),
   preferredStart: z.enum(["asap", "1-3m", "later"]),
   firstName: z.string().trim().min(2, "Podaj imię").max(60),
   lastName: z.string().trim().min(2, "Podaj nazwisko").max(80),

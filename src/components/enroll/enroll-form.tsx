@@ -6,7 +6,6 @@ import { submitEnrollment } from "@/app/actions/enroll";
 import {
   courseOptions,
   startOptions,
-  transmissionOptions,
   type EnrollState,
 } from "@/lib/enrollment-schema";
 import { Button } from "@/components/ui/button";
@@ -17,7 +16,6 @@ import { cn } from "@/lib/utils";
 const steps = ["Kurs", "Dane", "Zgody"] as const;
 const fieldStep: Record<string, number> = {
   course: 0,
-  transmission: 0,
   preferredStart: 0,
   firstName: 1,
   lastName: 1,
@@ -129,9 +127,6 @@ export function EnrollForm({ onDone, layout = "sheet" }: { onDone?: () => void; 
                 </ChoiceCard>
               ))}
             </div>
-          </Group>
-          <Group label="Skrzynia biegów">
-            <Segmented name="transmission" options={transmissionOptions} defaultValue="manual" />
           </Group>
           <Group label="Kiedy chcesz zacząć?">
             <Segmented name="preferredStart" options={startOptions} defaultValue="asap" />

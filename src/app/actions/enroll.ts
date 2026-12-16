@@ -41,7 +41,7 @@ export async function submitEnrollment(_prev: EnrollState, formData: FormData): 
 
   const { error } = await supabase.from("enrollments").insert({
     course: d.course,
-    transmission: d.transmission,
+    transmission: "manual", // the school trains on manual cars only
     preferred_start: d.preferredStart,
     first_name: d.firstName,
     last_name: d.lastName,
