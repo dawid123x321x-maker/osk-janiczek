@@ -36,7 +36,8 @@ const statusTone: Record<string, string> = {
 
 export default async function EnrollmentsPage({ searchParams }: { searchParams: Promise<{ status?: string }> }) {
   await requireAdmin();
-  const { status = "all" } = await searchParams;
+  const requested = (await searchParams).status;
+  const status = enrollmentStatuses.some((s) => s.value === requested) ? requested! : "all";
   const supabase = (await createSessionClient())!;
 
   let query = supabase.from("enrollments").select("*").order("created_at", { ascending: false }).limit(200);

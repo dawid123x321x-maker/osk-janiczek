@@ -19,7 +19,8 @@ type Student = {
 
 export default async function StudentsPage({ searchParams }: { searchParams: Promise<{ dostep?: string }> }) {
   await requireAdmin();
-  const { dostep = "aktywni" } = await searchParams;
+  const requested = (await searchParams).dostep;
+  const dostep = requested === "wylaczeni" || requested === "wszyscy" ? requested : "aktywni";
   const supabase = (await createSessionClient())!;
   const { data } = await supabase
     .from("profiles")

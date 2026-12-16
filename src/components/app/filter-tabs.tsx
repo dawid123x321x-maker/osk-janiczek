@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 export function FilterTabs({ items, current }: { items: { href: string; label: string; value: string; count?: number }[]; current: string }) {
   return (
-    <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1">
+    <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
       {items.map((i) => (
         <Link
           key={i.value}
