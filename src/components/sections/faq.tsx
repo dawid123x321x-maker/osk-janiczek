@@ -1,0 +1,50 @@
+import { PlusIcon } from "@/components/icons";
+import { SectionHeading } from "./section-heading";
+
+const faqs = [
+  {
+    q: "Od ilu lat mogę zacząć kurs?",
+    a: "Od marca 2026 r. prawo jazdy kat. B może uzyskać już osoba, która ukończyła 17 lat (za zgodą rodzica i z dodatkowymi zasadami do 18. urodzin). Szkolenie można zacząć kilka miesięcy wcześniej. Przy zapisie sprawdzimy, kiedy w Twoim przypadku można ruszyć.",
+  },
+  {
+    q: "Czym jest PKK i skąd go wziąć?",
+    a: "PKK to Profil Kandydata na Kierowcę. Zakładasz go w Starostwie Powiatowym w Bochni albo przez internet: potrzebne są orzeczenie lekarskie, zdjęcie i wniosek (u osób niepełnoletnich także zgoda rodzica). Numer PKK przekazujesz nam przed rozpoczęciem jazd.",
+  },
+  {
+    q: "Ile trwa kurs?",
+    a: "Przepisy wymagają co najmniej 30 godzin teorii i 30 godzin jazd. Tempo jazd ustalamy indywidualnie, tak żeby pasowało do szkoły lub pracy.",
+  },
+  {
+    q: "Czy mogę uczyć się teorii w telefonie?",
+    a: "Tak. Każdy kursant dostaje własne konto na naszej platformie z oficjalną bazą pytań egzaminacyjnych, nauką po działach i egzaminem próbnym takim jak w WORD.",
+  },
+  {
+    q: "Gdzie zdaję egzamin państwowy?",
+    a: "W wybranym Wojewódzkim Ośrodku Ruchu Drogowego. Termin rezerwujesz w WORD lub przez info-car.pl. Pomożemy wybrać ośrodek i termin.",
+  },
+  {
+    q: "Ile kosztuje kurs i czy są raty?",
+    a: "Aktualny cennik podajemy telefonicznie. Zadzwoń lub wyślij zgłoszenie, oddzwonimy i opowiemy o płatności w ratach.",
+  },
+];
+
+export function Faq() {
+  return (
+    <section id="faq" className="bg-paper py-20 sm:py-28">
+      <div className="mx-auto grid max-w-[1240px] gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_1.5fr] lg:gap-24">
+        <SectionHeading title="Pytania przed zapisem" lead="Nie ma tu Twojego pytania? Zadzwoń, chętnie odpowiemy." />
+        <div className="divide-y divide-navy-900/10 border-y border-navy-900/10">
+          {faqs.map((f) => (
+            <details key={f.q} className="group py-1">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left [&::-webkit-details-marker]:hidden">
+                <span className="font-display text-[17px] font-bold text-navy-950 sm:text-lg">{f.q}</span>
+                <PlusIcon className="size-5 shrink-0 text-navy-600 transition-transform duration-300 group-open:rotate-45" />
+              </summary>
+              <p className="max-w-2xl pb-6 text-[15px] leading-relaxed text-slate-600">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

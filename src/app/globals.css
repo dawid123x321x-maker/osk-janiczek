@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-archivo);
+  --font-display: var(--font-archivo);
+
+  /* Brand palette derived from the original OSK logo (public/brand/tokens.css) */
+  --color-navy-950: #0f1d38;
+  --color-navy-900: #16294d;
+  --color-navy-800: #1f3767;
+  --color-navy-700: #26427a;
+  --color-navy-600: #2e4f8f;
+  --color-gold-500: #e6d023;
+  --color-gold-400: #f0de4a;
+  --color-gold-100: #fbf6d3;
+  --color-ink: #0f1d38;
+  --color-slate-600: #5b6b7c;
+  --color-slate-200: #e3e8ee;
+  --color-slate-50: #f6f8fa;
+  --color-paper: #fbfaf6;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-archivo), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Wide, geometric display face echoing the lettering in the logo */
+.font-display {
+  font-family: var(--font-archivo), system-ui, sans-serif;
+  font-stretch: 125%;
+  letter-spacing: -0.01em;
+}
+
+.font-condensed {
+  font-stretch: 85%;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: var(--color-gold-500);
+  color: var(--color-navy-950);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold-500);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Dashed road centre line used as a section motif */
+.road-line {
+  background-image: linear-gradient(to bottom, var(--color-gold-500) 55%, transparent 55%);
+  background-size: 2px 28px;
+  background-repeat: repeat-y;
+}
+.road-line-x {
+  background-image: linear-gradient(to right, var(--color-gold-500) 55%, transparent 55%);
+  background-size: 28px 2px;
+  background-repeat: repeat-x;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.rise { animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.rise-1 { animation-delay: 0.08s; }
+.rise-2 { animation-delay: 0.18s; }
+.rise-3 { animation-delay: 0.3s; }
+.rise-4 { animation-delay: 0.42s; }
+
+@keyframes sheet-in-right { from { transform: translateX(100%); } to { transform: none; } }
+@keyframes sheet-in-up { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .rise, [data-sheet], [data-overlay] { animation: none !important; }
+}
+
+/* Hero: the only orchestrated motion on the page, the logo triangle drawing itself in */
+.hero-stroke {
+  stroke-dasharray: 2600;
+  stroke-dashoffset: 2600;
+  animation: draw 1.6s cubic-bezier(0.6, 0, 0.2, 1) 0.1s forwards;
+}
+.hero-stroke-2 { animation-delay: 0.45s; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-stroke { animation: none; stroke-dashoffset: 0; }
+}
