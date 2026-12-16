@@ -18,7 +18,7 @@ export async function startExam() {
     console.error("start_exam failed", error);
     redirect("/panel/egzamin?blad=start");
   }
-  redirect(`/panel/egzamin/${data}`);
+  redirect(`/egzamin/${data}`);
 }
 
 export async function answerExam(attempt: string, idx: number, choice: Choice | null): Promise<{ ok: boolean }> {

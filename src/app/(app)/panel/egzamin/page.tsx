@@ -46,7 +46,7 @@ export default async function ExamStart({ searchParams }: { searchParams: Promis
         <button className="h-13 rounded-full bg-gold-500 px-8 text-[16px] font-bold text-navy-950 shadow-[inset_0_-2px_0_rgba(15,29,56,0.18)] hover:bg-gold-400">
           Rozpocznij egzamin
         </button>
-        <p className="text-[14px] text-slate-600">Najlepiej w spokojnym miejscu, z dźwiękiem wyłączonym. Filmy są bez dźwięku, jak w WORD.</p>
+        <p className="text-[14px] text-slate-600">Najlepiej w spokojnym miejscu. Filmy są bez dźwięku, jak w WORD.</p>
       </form>
       {blad && <p role="alert" className="rounded-2xl bg-red-50 px-4 py-3 text-[15px] text-red-800">Nie udało się rozpocząć egzaminu. Spróbuj ponownie za chwilę.</p>}
 
