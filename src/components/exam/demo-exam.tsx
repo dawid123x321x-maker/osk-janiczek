@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
 import { demoAnswers } from "@/app/actions/demo";
+import { BrandMark } from "@/components/brand-mark";
 import { EXAM, type Choice, type ExamQuestion, type ReviewQuestion } from "@/lib/exam/types";
 import { ExamReview } from "./exam-review";
 import { ExamRunner } from "./exam-runner";
@@ -40,13 +40,7 @@ export function DemoExam({ questions }: { questions: ExamQuestion[] }) {
     <div className="min-h-dvh">
       <header className="bg-navy-950">
         <div className="mx-auto flex max-w-[960px] items-center justify-between gap-4 px-5 py-3 sm:px-8">
-          <Link href="/" className="flex items-center gap-3" aria-label="OSK Piotr Janiczek, strona główna">
-            <Image src="/brand/logo-grafika-bez-nazwiska.svg" alt="" width={40} height={40} className="size-10" />
-            <span className="leading-tight">
-              <span className="block text-[15px] font-extrabold text-white">PIOTR JANICZEK</span>
-              <span className="block text-[11px] font-semibold tracking-[0.08em] text-gold-500">OŚRODEK SZKOLENIA KIEROWCÓW</span>
-            </span>
-          </Link>
+          <BrandMark />
           <Link href="/zapisy" className="hidden h-10 items-center rounded-full bg-gold-500 px-5 text-[14px] font-bold text-navy-950 hover:bg-gold-400 sm:inline-flex">
             Zapisz się na kurs
           </Link>
