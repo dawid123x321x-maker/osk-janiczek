@@ -22,3 +22,7 @@ npm run dev                  # http://localhost:3000
 - `.mcp.json` dodaje serwer **Playwright MCP** (wymaga Node.js LTS).
 - Przy pierwszym otwarciu repo w Claude Code zaakceptuj zaufanie do folderu, potem sprawdź `/plugin` i `/mcp`.
 - 21st.dev MCP (opcjonalny) dodaj tylko lokalnie, bo wymaga prywatnego klucza API: `npx @21st-dev/cli@latest init --client claude --write`.
+
+## Publikacja
+- Hosting: Vercel (projekt `osk-janiczek`), automatyczny podgląd dla każdej gałęzi i PR, produkcja z `main`.
+- Zmienne środowiskowe w Vercelu: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` (klucz publishable).
