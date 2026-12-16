@@ -10666,5 +10666,425 @@
   "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
   "note": "Proszę potwierdzić, że na zdjęciu jest droga ekspresowa."
+ },
+ {
+  "id": 1459,
+  "explanation": "Nie. Zabrania się zatrzymania pojazdu w odległości mniejszej niż 15 m od słupka lub tablicy oznaczającej przystanek.",
+  "source": "art. 49 ust. 1 pkt 9 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1460,
+  "explanation": "Nie. Zabrania się zatrzymania pojazdu na pasie między jezdniami.",
+  "source": "art. 49 ust. 1 pkt 8 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1461,
+  "explanation": "Nie. Na przystanku z zatoką zatrzymanie jest zabronione na całej długości zatoki. Jest ona przeznaczona dla autobusów komunikacji publicznej.",
+  "source": "art. 49 ust. 1 pkt 9 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1462,
+  "explanation": "Nie. Pobocze oddziela od jezdni linia ciągła. Zabrania się zatrzymania na jezdni i na poboczu obok linii ciągłej wyznaczającej krawędź jezdni.",
+  "source": "art. 49 ust. 1 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1464,
+  "explanation": "Nie. Pobocze oddziela od jezdni ciągła linia krawędziowa, a obok niej zabrania się zatrzymania na jezdni i na poboczu.",
+  "source": "art. 49 ust. 1 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić powód zakazu (linia krawędziowa ciągła)."
+ },
+ {
+  "id": 1541,
+  "explanation": "Nie. Znak B-36 „zakaz zatrzymywania się” zakazuje każdego zatrzymania pojazdu, także na chwilę. Tabliczka pod nim informuje, że pojazd zostanie usunięty na koszt właściciela.",
+  "source": "§ 28 ust. 2 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1578,
+  "explanation": "Nie. Słupek z jedną kreską stoi najbliżej przejazdu kolejowego. Od tego słupka do przejazdu postój jest zabroniony, a 5 minut to już postój.",
+  "source": "art. 49 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1592,
+  "explanation": "Nie. Znak B-36 z tabliczką ze strzałką w dół oznacza koniec odcinka, na którym obowiązuje zakaz zatrzymywania się. Przed tymi znakami zakaz nadal obowiązuje.",
+  "source": "§ 28 ust. 2 i ust. 7 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj tabliczki pod znakiem B-36."
+ },
+ {
+  "id": 1621,
+  "explanation": "Nie. Zabrania się zatrzymania pojazdu w tunelu, na moście lub na wiadukcie, więc parkowanie na moście też jest zabronione.",
+  "source": "art. 49 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2258,
+  "explanation": "Tak. Ulica jest zwężona przez zaparkowane auta i dwa pojazdy się nie zmieszczą. Gdy trzeba, zjeżdżasz na prawo i zatrzymujesz się, aby przepuścić pojazd z przeciwka.",
+  "source": "art. 23 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, po której stronie jest przeszkoda."
+ },
+ {
+  "id": 2342,
+  "explanation": "Tak. Autobus oznaczony żółtą tablicą z symbolem dzieci przewozi dzieci. Omijając go w czasie wsiadania lub wysiadania, zachowujesz szczególną ostrożność i w razie potrzeby się zatrzymujesz.",
+  "source": "art. 57 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2402,
+  "explanation": "Nie. Zabrania się wysiadania z pojazdu bez upewnienia się, że nie spowoduje to zagrożenia ani utrudnienia ruchu.",
+  "source": "art. 45 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2409,
+  "explanation": "Tak. Pojazd z otwartymi drzwiami zajmuje więcej miejsca i może utrudnić przejazd lub parkowanie innym. Zabrania się pozostawiania otwartych drzwi, jeśli może to utrudnić ruch.",
+  "source": "art. 45 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2864,
+  "explanation": "Nie. Znak D-37 oznacza wjazd do tunelu. W tunelu zatrzymanie pojazdu jest zabronione, także aby wysadzić pasażera.",
+  "source": "art. 49 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2898,
+  "explanation": "Nie. To droga ekspresowa, a na niej zatrzymanie i postój są dozwolone tylko w miejscach do tego wyznaczonych.",
+  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2909,
+  "explanation": "Tak. Pobocze oddziela od jezdni linia przerywana, a nic nie zakazuje tu zatrzymania. Zabroniony jest tylko postój na jezdni obok takiej linii.",
+  "source": "art. 49 ust. 1 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2916,
+  "explanation": "Nie. Zabrania się zatrzymania na przystanku i w odległości mniejszej niż 15 m od niego. Przystanek jest przeznaczony dla autobusów komunikacji publicznej, nie dla wysadzania pasażerów z innych aut.",
+  "source": "art. 49 ust. 1 pkt 9 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3417,
+  "explanation": "Nie. Zabrania się zatrzymania pojazdu na skrzyżowaniu i w odległości mniejszej niż 10 m od niego.",
+  "source": "art. 49 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3548,
+  "explanation": "Nie. Zabrania się postoju w miejscu utrudniającym wjazd lub wyjazd, w szczególności do i z bramy.",
+  "source": "art. 49 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3731,
+  "explanation": "Tak. Zapada zmierzch, więc widoczność jest niedostateczna. Podczas postoju musisz używać świateł pozycyjnych lub postojowych.",
+  "source": "art. 52 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3742,
+  "explanation": "Tak. Linia przystankowa P-17 wyznacza przystanek. Na całej jej długości mogą zatrzymywać się tylko pojazdy komunikacji publicznej i inne uprawnione.",
+  "source": "§ 90 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4454,
+  "explanation": "Nie. Kluczyk został w stacyjce, a drzwi są otwarte. Na czas postoju musisz zabezpieczyć pojazd przed uruchomieniem przez osobę niepowołaną.",
+  "source": "art. 46 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6058,
+  "explanation": "Nie. Linia przystankowa wyznacza przystanek, na którym zakaz zatrzymywania się innych pojazdów obowiązuje na całej długości linii, także na chwilę.",
+  "source": "§ 90 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6160,
+  "explanation": "Nie. Zabrania się zatrzymania w odległości mniejszej niż 15 m od słupka lub tablicy oznaczającej przystanek. Dotyczy to także chodnika.",
+  "source": "art. 49 ust. 1 pkt 9 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6218,
+  "explanation": "Tak. W warunkach niedostatecznej widoczności, np. w nocy na nieoświetlonej drodze, podczas postoju używasz świateł pozycyjnych lub postojowych.",
+  "source": "art. 52 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6281,
+  "explanation": "Tak. Słupek z jedną kreską stoi najbliżej przejazdu kolejowego. Od niego do przejazdu postój jest zabroniony.",
+  "source": "art. 49 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6305,
+  "explanation": "Nie. Postój uszkodzonego pojazdu poza obszarem zabudowanym sygnalizujesz trójkątem 30–50 m za pojazdem i światłami awaryjnymi, a nie światłami mijania.",
+  "source": "art. 50 ust. 2 pkt 2 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6307,
+  "explanation": "Tak. Na powierzchni wyłączonej zatrzymanie jest zabronione. Postój uszkodzonego pojazdu w takim miejscu musisz sygnalizować.",
+  "source": "art. 50 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7148,
+  "explanation": "Nie. Zatrzymując pojazd na jezdni, ustawiasz go jak najbliżej jej prawej krawędzi i równolegle do niej, a nie na środkowym pasie.",
+  "source": "art. 46 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7162,
+  "explanation": "Nie. Kierujący wysiadł i zostawił kluczyk w stacyjce. Na czas postoju musi zabezpieczyć pojazd przed uruchomieniem przez osobę niepowołaną.",
+  "source": "art. 46 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7163,
+  "explanation": "Nie. Kierujący zostawił otwarte drzwi od strony jezdni i odszedł. Utrudnia to ruch i zagraża innym, a pojazd nie jest zabezpieczony.",
+  "source": "art. 45 ust. 1 pkt 3 i art. 46 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7307,
+  "explanation": "Nie. Znak P-21 „powierzchnia wyłączona” oznacza powierzchnię, na którą wjazd i zatrzymanie są zabronione.",
+  "source": "§ 90 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7317,
+  "explanation": "Nie. Aby skręcić w lewo na chodnik, musiałbyś przejechać przez linię podwójną ciągłą, a to jest zabronione.",
+  "source": "§ 86 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7318,
+  "explanation": "Nie. Po lewej jest powierzchnia wyłączona z ruchu. Wjazd na nią i zatrzymanie są zabronione.",
+  "source": "§ 90 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie oznakowanie powierzchni po lewej."
+ },
+ {
+  "id": 7374,
+  "explanation": "Nie. Zabrania się zatrzymania w odległości mniejszej niż 15 m od znaku oznaczającego przystanek, a 11 m to za blisko.",
+  "source": "art. 49 ust. 1 pkt 9 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7376,
+  "explanation": "Nie. Zatoka jest przystankiem autobusowym, a na przystanku z zatoką zatrzymanie jest zabronione na całej jej długości.",
+  "source": "art. 49 ust. 1 pkt 9 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, że to zatoka przystankowa."
+ },
+ {
+  "id": 7381,
+  "explanation": "Nie. Na jezdni wyznaczono linię podwójną ciągłą. Zaparkowany pojazd zmusiłby innych do najechania na nią, a wtedy zatrzymanie jest zabronione.",
+  "source": "art. 49 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić powód zakazu."
+ },
+ {
+  "id": 7382,
+  "explanation": "Nie. Jezdnia jest wąska, a pośrodku jest linia ciągła. Zatrzymany pojazd zmusiłby innych do najechania na nią, więc zatrzymanie jest zabronione.",
+  "source": "art. 49 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić powód zakazu."
+ },
+ {
+  "id": 7383,
+  "explanation": "Tak. Przy lewej krawędzi jezdni wolno zatrzymać się i parkować na obszarze zabudowanym na drodze jednokierunkowej lub na jezdni dwukierunkowej o małym ruchu.",
+  "source": "art. 49 ust. 1 pkt 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8098,
+  "explanation": "Nie. Znak B-36 „zakaz zatrzymywania się” zakazuje każdego zatrzymania, także na chwilę, aby wysadzić pasażera.",
+  "source": "§ 28 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8101,
+  "explanation": "Nie. Pobocze oddziela od jezdni linia ciągła, a obok niej zatrzymanie na jezdni i na poboczu jest zabronione. Do tego to łuk drogi o ograniczonej widoczności.",
+  "source": "art. 49 ust. 1 pkt 5 i art. 46 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8102,
+  "explanation": "Nie. Znak D-18 z tabliczką wskazuje sposób postoju, czyli na chodniku. Musisz zastosować sposób postoju wskazany znakami, więc nie możesz parkować na jezdni.",
+  "source": "art. 46 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj tabliczki pod znakiem D-18."
+ },
+ {
+  "id": 8220,
+  "explanation": "Tak. Mijając zaparkowane auta, zachowaj taki odstęp, aby nagle otwarte drzwi nie uderzyły w Twój samochód.",
+  "source": "art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8356,
+  "explanation": "Nie. Na moście zatrzymanie pojazdu jest zabronione.",
+  "source": "art. 49 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9366,
+  "explanation": "Nie. W tym miejscu zatrzymanie na chodniku jest zabronione, bo pojazd stałby zbyt blisko znaku lub skrzyżowania.",
+  "source": "art. 49 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę odczytać znak na filmie i wskazać właściwy punkt art. 49 ust. 1."
+ },
+ {
+  "id": 9514,
+  "explanation": "Nie. Zbliżasz się do skrzyżowania, a pobocze oddziela od jezdni linia ciągła. Obok niej zatrzymanie na poboczu jest zabronione.",
+  "source": "art. 49 ust. 1 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić powód zakazu na zdjęciu."
+ },
+ {
+  "id": 10030,
+  "explanation": "Nie. Podczas kontroli drogowej wysiadasz z pojazdu tylko na polecenie lub za zgodą kontrolującego.",
+  "source": "zasady zachowania podczas kontroli drogowej, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10213,
+  "explanation": "Nie. To droga ekspresowa, a na niej postój jest dozwolony tylko w miejscach do tego wyznaczonych.",
+  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj drogi na filmie."
+ },
+ {
+  "id": 10214,
+  "explanation": "Nie. To droga ekspresowa, a na niej zatrzymanie jest dozwolone tylko w miejscach do tego wyznaczonych.",
+  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj drogi na filmie."
+ },
+ {
+  "id": 10237,
+  "explanation": "Nie. W tym miejscu zatrzymanie na poboczu jest zabronione ze względu na oznakowanie drogi.",
+  "source": "art. 49 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę wskazać powód zakazu widoczny na filmie."
+ },
+ {
+  "id": 10258,
+  "explanation": "Nie. To droga ekspresowa, a na niej postój jest dozwolony tylko w miejscach do tego wyznaczonych.",
+  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj drogi na filmie."
+ },
+ {
+  "id": 10340,
+  "explanation": "Nie. Znak B-35 „zakaz postoju” pozwala unieruchomić pojazd najwyżej na 1 minutę, chyba że znak lub tabliczka wskazują inny czas.",
+  "source": "§ 28 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10756,
+  "explanation": "Nie. Miejsce oznaczone dla osoby niepełnosprawnej jest zastrzeżone dla pojazdu takiej osoby z kartą parkingową, bez względu na czas postoju.",
+  "source": "§ 92 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11496,
+  "explanation": "Nie. To droga ekspresowa, a na niej zatrzymanie jest dozwolone tylko w miejscach do tego wyznaczonych. Odpocząć możesz na miejscu obsługi podróżnych.",
+  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj drogi na filmie."
+ },
+ {
+  "id": 12556,
+  "explanation": "Tak. Słupek z jedną kreską stoi najbliżej przejazdu kolejowego. Od niego do przejazdu postój jest zabroniony.",
+  "source": "art. 49 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić liczbę kresek na słupku."
+ },
+ {
+  "id": 13175,
+  "explanation": "Tak. To słupek z trzema kreskami pod znakiem ostrzegawczym. Postój jest zabroniony dopiero od słupka z jedną kreską do przejazdu.",
+  "source": "art. 49 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13212,
+  "explanation": "Tak. Za znakiem B-36 zatrzymanie jest zabronione. Na obszarze zabudowanym postój uszkodzonego pojazdu w takim miejscu sygnalizujesz światłami awaryjnymi.",
+  "source": "art. 50 ust. 1 pkt 2 lit. b i ust. 2 pkt 2 lit. b ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13234,
+  "explanation": "Tak. Na wiadukcie zatrzymanie pojazdu jest zabronione, także na chwilę.",
+  "source": "art. 49 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13267,
+  "explanation": "Nie. Pośrodku jest linia podwójna ciągła, a jezdnia jest wąska. Zatrzymany pojazd zmusiłby innych do najechania na tę linię.",
+  "source": "art. 49 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13299,
+  "explanation": "Nie. Jezdnia jest wąska, a pośrodku jest linia ciągła. Zatrzymany pojazd zmusiłby innych do najechania na nią.",
+  "source": "art. 49 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić powód zakazu."
  }
 ]
