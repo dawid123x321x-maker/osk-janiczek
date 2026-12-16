@@ -8566,5 +8566,425 @@
   "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
   "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+ },
+ {
+  "id": 13639,
+  "explanation": "Nie. Rowerzysta jedzie przejazdem dla rowerów przez Twoją jezdnię, więc musisz ustąpić mu pierwszeństwa.",
+  "source": "art. 27 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13640,
+  "explanation": "Tak. Jedziesz drogą z pierwszeństwem, więc pojazd z lewej, z drogi podporządkowanej, musi Ci ustąpić.",
+  "source": "§ 43 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+ },
+ {
+  "id": 13641,
+  "explanation": "Nie. Wyjeżdżasz ze strefy zamieszkania (znak D-41), czyli włączasz się do ruchu, więc ustępujesz wszystkim.",
+  "source": "art. 17 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić znak D-41."
+ },
+ {
+  "id": 13642,
+  "explanation": "Nie. Skręcając w lewo, ustępujesz pierwszeństwa pojazdom z przeciwka jadącym na wprost lub skręcającym w prawo.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13643,
+  "explanation": "Nie. Na skrzyżowaniu równorzędnym ustępujesz pierwszeństwa pojazdowi z prawej.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13644,
+  "explanation": "Nie. Pojazd szynowy ma pierwszeństwo, a przed torowiskiem stoi znak A-7.",
+  "source": "§ 5 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić oznakowanie przed torowiskiem."
+ },
+ {
+  "id": 13646,
+  "explanation": "Tak. Tramwaj wyjeżdżający z pętli włącza się do ruchu, więc musi ustąpić Ci pierwszeństwa.",
+  "source": "art. 17 ust. 1 pkt 4 i ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13648,
+  "explanation": "Nie. Przy znaku B-20 zatrzymujesz się raz, przed linią zatrzymania, a gdy jej brak, tam, skąd widzisz drogę z pierwszeństwem.",
+  "source": "§ 21 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13765,
+  "explanation": "Tak. W strefie zamieszkania pieszy korzysta z całej szerokości drogi i ma pierwszeństwo przed pojazdem.",
+  "source": "art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13784,
+  "explanation": "Tak. W strefie zamieszkania (znak D-40) osoba na urządzeniu wspomagającym ruch ma pierwszeństwo przed pojazdem.",
+  "source": "art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić podstawę dla osoby na urządzeniu wspomagającym ruch."
+ },
+ {
+  "id": 13785,
+  "explanation": "Nie. W strefie zamieszkania (znak D-40) pojazd nie ma pierwszeństwa przed osobą na urządzeniu wspomagającym ruch.",
+  "source": "art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić podstawę dla osoby na urządzeniu wspomagającym ruch."
+ },
+ {
+  "id": 13787,
+  "explanation": "Tak. W strefie zamieszkania (znak D-40) osoba na urządzeniu wspomagającym ruch korzysta z całej szerokości drogi i ma pierwszeństwo przed pojazdem.",
+  "source": "art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić podstawę dla osoby na urządzeniu wspomagającym ruch."
+ },
+ {
+  "id": 14060,
+  "explanation": "Tak. Zasada prawej ręki obowiązuje także wtedy, gdy kierunki ruchu przecinają się poza skrzyżowaniem, np. na parkingu.",
+  "source": "art. 25 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 589,
+  "explanation": "Tak. Pod znakiem D-3 jest tabliczka „Nie dotyczy rowerów”, a na jezdni wyznaczono pas dla rowerów jadących pod prąd.",
+  "source": "§ 44 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić § dla tabliczki „Nie dotyczy” pod D-3."
+ },
+ {
+  "id": 630,
+  "explanation": "Nie. Przed przejściem dla pieszych pasy rozdziela linia ciągła, której nie wolno przekraczać.",
+  "source": "§ 86 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić rodzaj linii przed przejściem."
+ },
+ {
+  "id": 1068,
+  "explanation": "Tak. Wyprzedzając rowerzystę, musisz zachować odstęp co najmniej 1 m.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1144,
+  "explanation": "Nie. Pieszy przechodzi spokojnie i nic nie wskazuje na niebezpieczeństwo, a w obszarze zabudowanym nie używa się sygnału dźwiękowego bez potrzeby.",
+  "source": "art. 29 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1561,
+  "explanation": "Nie. Pieszy może zachować się nieprzewidywalnie, więc musisz obserwować go i być gotów zwolnić lub się zatrzymać.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1590,
+  "explanation": "Nie. Na drodze dwukierunkowej o dwóch pasach ruchu nie wolno zatrzymać się bliżej niż 10 m także za przejściem dla pieszych.",
+  "source": "art. 49 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1591,
+  "explanation": "Nie. W strefie zamieszkania postój jest dozwolony tylko w miejscach wyznaczonych.",
+  "source": "art. 49 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1651,
+  "explanation": "Nie. Rowerzysta zbliża się do przejścia dla pieszych i wysepki. Nie wolno wyprzedzać na przejściu ani bezpośrednio przed nim.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, czy powodem jest przejście, czy brak miejsca."
+ },
+ {
+  "id": 1660,
+  "explanation": "Tak. Przy tak wąskim miejscu i nadjeżdżających pojazdach nie da się wyprzedzić rowerzysty z odstępem 1 m, więc lepiej poczekać.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić powód na filmie."
+ },
+ {
+  "id": 2219,
+  "explanation": "Nie. Pieszy może zachować się nieprzewidywalnie, więc musisz obserwować go i być gotów zwolnić lub się zatrzymać.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2357,
+  "explanation": "Tak. Przy przystanku i przejściu piesi mogą nagle wejść na jezdnię, więc trzeba się z tym liczyć.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić sytuację na filmie."
+ },
+ {
+  "id": 2374,
+  "explanation": "Tak. Wjeżdżając w bramę lub przez chodnik, musisz jechać powoli i ustąpić pierwszeństwa pieszym.",
+  "source": "art. 26 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2375,
+  "explanation": "Tak. Wjeżdżając do bramy przez chodnik, musisz jechać powoli i ustąpić pierwszeństwa pieszym.",
+  "source": "art. 26 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2391,
+  "explanation": "Tak. Przez jezdnię przechodzi osoba niewidoma z białą laską, więc musisz umożliwić jej bezpieczne przejście.",
+  "source": "art. 26 ust. 7 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, że pieszy ma białą laskę."
+ },
+ {
+  "id": 2395,
+  "explanation": "Nie. Tramwaj stoi na przystanku bez wysepki, więc musisz się zatrzymać i przepuścić pieszych idących do i od tramwaju.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2851,
+  "explanation": "Nie. Gdy na przejściu i w jego pobliżu nie ma pieszych, nie musisz zwalniać, choć zachowujesz szczególną ostrożność.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2947,
+  "explanation": "Nie. Z tyłu nadjeżdża pojazd, który już Cię wyprzedza lub może wyprzedzać, więc nie masz miejsca na bezpieczny manewr.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić sytuację w lusterku."
+ },
+ {
+  "id": 3067,
+  "explanation": "Nie. Oznakowanie na tym skrzyżowaniu nie pozwala skręcić w lewo przed przejściem.",
+  "source": "§ 17 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić znak zakazu."
+ },
+ {
+  "id": 3230,
+  "explanation": "Nie. Skręcając w lewo, ustępujesz pierwszeństwa pojazdom z przeciwka. Przyśpieszanie, by zdążyć, jest niebezpieczne.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3420,
+  "explanation": "Tak. Rowerzysta jedzie przy krawędzi i przejeździe dla rowerów, więc może nagle wjechać na jezdnię.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3421,
+  "explanation": "Nie. Wyprzedzanie rowerzysty jest tu dozwolone, jeśli zachowasz odstęp co najmniej 1 m.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić brak zakazu na filmie."
+ },
+ {
+  "id": 3459,
+  "explanation": "Tak. Kierujący zawsze musi obserwować pieszych w pobliżu jezdni, zwłaszcza przed przejściem.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3542,
+  "explanation": "Tak. Za stojącym tramwajem może nagle wyjść pieszy, więc trzeba zwiększyć uwagę.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3813,
+  "explanation": "Tak. Linia P-14 z prostokątów wskazuje miejsce zatrzymania przed przejściem dla pieszych.",
+  "source": "§ 89 ust. 3 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4203,
+  "explanation": "Nie. Pieszy może zachować się nieprzewidywalnie, więc musisz obserwować go i być gotów zwolnić lub się zatrzymać.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6010,
+  "explanation": "Nie. Widoczne znaki ostrzegają o innym zagrożeniu, a nie o przejściu dla pieszych.",
+  "source": "§ 3 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, jakie znaki ostrzegawcze są widoczne."
+ },
+ {
+  "id": 6043,
+  "explanation": "Tak. Za znakiem D-40 zaczyna się strefa zamieszkania, w której pieszy ma pierwszeństwo.",
+  "source": "art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6064,
+  "explanation": "Tak. Linia P-14 przed przejściem wskazuje miejsce warunkowego zatrzymania.",
+  "source": "§ 89 ust. 3 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6070,
+  "explanation": "Nie. Na przejściu jest pieszy, więc musisz ustąpić mu pierwszeństwa.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić sygnał na filmie."
+ },
+ {
+  "id": 6071,
+  "explanation": "Nie. Sygnał czerwony zabrania wjazdu za sygnalizator, także na przejście i przejazd dla rowerzystów.",
+  "source": "§ 95 ust. 1 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6094,
+  "explanation": "Tak. Włączając się do ruchu, ustępujesz pierwszeństwa każdemu uczestnikowi ruchu, także pieszemu poza przejściem.",
+  "source": "art. 17 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6121,
+  "explanation": "Tak. Skręcając w drogę poprzeczną, ustępujesz pierwszeństwa pieszym przechodzącym przez nią.",
+  "source": "art. 26 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6166,
+  "explanation": "Tak. Zatrzymując się na chodniku, musisz zostawić pieszym co najmniej 1,5 m szerokości.",
+  "source": "art. 47 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6170,
+  "explanation": "Nie. Nie wolno zatrzymywać się bliżej niż 10 m przed przejściem dla pieszych.",
+  "source": "art. 49 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6171,
+  "explanation": "Nie. W strefie zamieszkania postój jest dozwolony tylko w miejscach wyznaczonych.",
+  "source": "art. 49 ust. 2 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6172,
+  "explanation": "Nie. Przepisy wymagają co najmniej 1,5 m, a nie 2,5 m.",
+  "source": "art. 47 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6173,
+  "explanation": "Nie. Nawet przy szerszym przejściu nie wolno stać na chodniku, jeśli utrudnia to ruch pieszych.",
+  "source": "art. 47 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6235,
+  "explanation": "Nie. Sygnał dźwiękowy wolno użyć tylko, gdy trzeba ostrzec przed niebezpieczeństwem. Tu wystarczy zachować odstęp.",
+  "source": "art. 29 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6237,
+  "explanation": "Tak. Wjeżdżając na posesję przez chodnik, musisz jechać powoli i ustąpić pierwszeństwa pieszym.",
+  "source": "art. 26 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6238,
+  "explanation": "Tak. Na placu bez wyodrębnionej jezdni jedziesz powoli i ustępujesz pierwszeństwa pieszym.",
+  "source": "art. 26 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6240,
+  "explanation": "Tak. W strefie zamieszkania (znak D-40) pieszy zawsze ma pierwszeństwo przed pojazdem.",
+  "source": "art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6242,
+  "explanation": "Tak. Przejeżdżając obok autobusu szkolnego, zawsze zachowujesz szczególną ostrożność.",
+  "source": "art. 57a ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6243,
+  "explanation": "Nie. To strefa ruchu, a nie strefa zamieszkania. Pieszy nie ma tu pierwszeństwa w każdej sytuacji.",
+  "source": "art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić podstawę dla strefy ruchu."
+ },
+ {
+  "id": 6247,
+  "explanation": "Tak. W strefie zamieszkania pieszy korzysta z całej szerokości drogi i ma pierwszeństwo.",
+  "source": "art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6250,
+  "explanation": "Tak. Piesza idzie przy krawędzi jezdni i może nagle na nią wejść, więc obserwujesz jej zachowanie.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6251,
+  "explanation": "Nie. Pieszy jest na przejściu albo na nie wchodzi, więc musisz ustąpić mu pierwszeństwa, a nie wjeżdżać.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6254,
+  "explanation": "Tak. Ochlapanie pieszych naraża ich na szkodę, więc przy kałuży trzeba zwolnić.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  }
 ]
