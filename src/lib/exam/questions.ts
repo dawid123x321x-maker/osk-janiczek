@@ -3,7 +3,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { posterKey, signedMediaUrl } from "@/lib/media";
 import type { Choice, ExamQuestion, ReviewQuestion } from "./types";
 
-type Row = {
+export type Row = {
   id: number;
   text: string;
   answer_a: string | null;
@@ -17,7 +17,7 @@ type Row = {
   media_kind: "video" | "image" | null;
 };
 
-function toExam(r: Row): ExamQuestion {
+export function toExam(r: Omit<Row, "correct">): ExamQuestion {
   const poster = r.media ? posterKey(r.media) : null;
   const url = r.media ? signedMediaUrl(r.media) : null;
   return {
