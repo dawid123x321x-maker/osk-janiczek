@@ -69,3 +69,8 @@ create policy "enrollments: admin full access" on public.enrollments
   using (public.is_admin()) with check (public.is_admin());
 
 create index enrollments_created_at_idx on public.enrollments (created_at desc);
+
+-- Explicit table privileges (RLS still decides which rows are allowed).
+grant insert on public.enrollments to anon, authenticated;
+grant select, update, delete on public.enrollments to authenticated;
+grant select, insert, update, delete on public.profiles to authenticated;
