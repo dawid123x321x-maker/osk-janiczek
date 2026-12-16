@@ -52,7 +52,7 @@ export default function PrivacyPage() {
         <section className="space-y-3">
           <h2>Jak długo</h2>
           <p>
-            Dane ze zgłoszenia przechowujemy tylko tak długo, jak jest to potrzebne do obsługi zapisu. Dane kursantów przechowujemy
+            Dane ze zgłoszenia, które nie zakończyło się zapisem, usuwamy po 12 miesiącach. Dane kursantów przechowujemy
             przez okres szkolenia oraz tak długo, jak wymagają tego przepisy dotyczące szkolenia kierowców.
           </p>
         </section>

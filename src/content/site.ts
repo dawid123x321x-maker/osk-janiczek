@@ -1,17 +1,15 @@
 /**
  * Company data shown on the public site.
  * Source: /mnt/project-files/osk/branding/RAPORT-dane-i-branding.md (verified public registers).
- * Fields marked VERIFY still need confirmation from the owner before launch.
+ * Phone, address and start year confirmed by the owner (Dec 2026).
  */
 export const site = {
   name: "Ośrodek Szkolenia Kierowców Piotr Janiczek",
   shortName: "OSK Piotr Janiczek",
   legalName: "Ośrodek Szkolenia Kierowców Janiczek Piotr",
   owner: "Piotr Janiczek",
-  // VERIFY: phone from pkt.pl
   phone: "606 231 180",
   phoneHref: "tel:+48606231180",
-  // VERIFY: registers say 245, Panorama Firm mentions 378
   address: {
     street: "Żegocina 245",
     postalCode: "32-731",
@@ -22,7 +20,6 @@ export const site = {
   nip: "868-10-81-675",
   regon: "850475305",
   facebook: "https://www.facebook.com/783207881831432",
-  // VERIFY: Orły Nauki Jazdy says training since April 1997
   since: 1997,
   rating: {
     score: "9,7",

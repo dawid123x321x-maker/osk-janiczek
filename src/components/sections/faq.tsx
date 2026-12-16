@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: "Ile trwa kurs?",
-    a: "Przepisy wymagają co najmniej 30 godzin teorii i 30 godzin jazd.",
+    a: "Przepisy wymagają co najmniej 30 godzin teorii i 30 godzin jazd. Tempo jazd ustalamy indywidualnie, tak żeby pasowało do szkoły lub pracy.",
   },
   {
     q: "Czy mogę uczyć się teorii w telefonie?",
@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "Gdzie zdaję egzamin państwowy?",
-    a: "Naszych kursantów przygotowujemy do egzaminu w WORD w Nowym Sączu, dlatego część jazd odbywa się właśnie tam. Termin rezerwujesz w WORD lub przez info-car.pl.",
+    a: "Naszych kursantów przygotowujemy do egzaminu w WORD w Nowym Sączu, dlatego część jazd odbywa się właśnie tam. Termin rezerwujesz w WORD lub przez info-car.pl, a my pomożemy go wybrać.",
   },
   {
     q: "Ile kosztuje kurs i czy są raty?",
