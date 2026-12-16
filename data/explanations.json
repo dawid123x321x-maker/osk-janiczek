@@ -13186,5 +13186,425 @@
   "source": "art. 24 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 13653,
+  "explanation": "Nie. Zaraz po wyminięciu ciężarówki nie masz jeszcze pewności, że droga przed Tobą jest wolna i widoczna na odcinku potrzebnym do wyprzedzania.",
+  "source": "art. 24 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13656,
+  "explanation": "Nie. W tej sytuacji nie było widoczności lub miejsca do bezpiecznego wyprzedzania z lewej strony.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13657,
+  "explanation": "Nie. Kierującemu pojazdem wyprzedzanym zabrania się zwiększania prędkości w czasie wyprzedzania i bezpośrednio po nim.",
+  "source": "art. 24 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13659,
+  "explanation": "Nie. Na skrzyżowaniu, na którym ruch jest kierowany sygnalizacją świetlną, wyprzedzanie jest dozwolone.",
+  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13660,
+  "explanation": "Nie. W tej sytuacji wyprzedzanie jest zabronione lub niebezpieczne.",
+  "source": "art. 24 ust. 1 i 7 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13663,
+  "explanation": "Tak. Na obszarze zabudowanym przy co najmniej dwóch pasach ruchu w Twoim kierunku wolno wyprzedzić z prawej strony pojazd jadący lewym pasem.",
+  "source": "art. 24 ust. 10 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13665,
+  "explanation": "Nie. W tej sytuacji nie masz widoczności lub miejsca do bezpiecznego wyprzedzania.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13667,
+  "explanation": "Tak. Przy wyprzedzaniu zachowujesz szczególną ostrożność, czyli zwiększoną uwagę i gotowość do szybkiej reakcji.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13671,
+  "explanation": "Nie. Znak A-16 z tabliczką ostrzega o przejściu dla pieszych. Na przejściu i bezpośrednio przed nim nie wolno wyprzedzać, chyba że ruch jest tam kierowany.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13750,
+  "explanation": "Nie. Znak B-25 zabrania kierującym pojazdami silnikowymi, także motocyklami, wyprzedzania pojazdów silnikowych wielośladowych, np. samochodów osobowych.",
+  "source": "§ 23 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13752,
+  "explanation": "Nie. Znak B-25 zabrania wyprzedzania pojazdów silnikowych wielośladowych, a autobus do nich należy.",
+  "source": "§ 23 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 469,
+  "explanation": "Tak. Sygnały czerwony i żółty nadawane jednocześnie oznaczają, że za chwilę zapali się sygnał zielony.",
+  "source": "§ 95 ust. 1 pkt 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 478,
+  "explanation": "Tak. Zielony sygnał w kształcie strzałki w sygnalizatorze kierunkowym oznacza, że jadąc we wskazanym kierunku nie masz kolizji z innymi uczestnikami ruchu.",
+  "source": "§ 97 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 480,
+  "explanation": "Nie. Sygnał czerwony zabrania wjazdu za sygnalizator.",
+  "source": "§ 95 ust. 1 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 595,
+  "explanation": "Tak. Linia bezwzględnego zatrzymania P-12 przy znaku „stop” wskazuje, gdzie musisz się zatrzymać, nawet gdy nic nie nadjeżdża.",
+  "source": "§ 89 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 600,
+  "explanation": "Tak. Linia ciągła P-12 przy znaku „stop” wyznacza miejsce zatrzymania pojazdu.",
+  "source": "§ 89 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 639,
+  "explanation": "Tak. Poprzeczna linia przerywana złożona z prostokątów (P-14) to linia warunkowego zatrzymania.",
+  "source": "§ 89 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 891,
+  "explanation": "Tak. Znak A-1 ostrzega o niebezpiecznym zakręcie w prawo.",
+  "source": "§ 4 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 892,
+  "explanation": "Nie. Znak A-2 ostrzega o jednym niebezpiecznym zakręcie w lewo, a nie o kilku.",
+  "source": "§ 4 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 893,
+  "explanation": "Nie. Tabliczka T-4 pod znakiem wskazuje liczbę zakrętów większą niż dwa, tu trzy.",
+  "source": "§ 4 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 894,
+  "explanation": "Tak. Znak A-4 ostrzega o niebezpiecznych zakrętach, z których pierwszy jest w lewo.",
+  "source": "§ 4 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 898,
+  "explanation": "Tak. Znak A-5 ostrzega o skrzyżowaniu dróg, na którym pierwszeństwo nie jest określone znakami.",
+  "source": "§ 5 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 916,
+  "explanation": "Nie. Z upływem czasu jazdy rośnie zmęczenie, a zdolność dostrzegania znaków i sygnałów się pogarsza.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 974,
+  "explanation": "Tak. Znak ostrzegawczy, także wyświetlany na tablicy, uprzedza o miejscu, w którym występuje lub może występować niebezpieczeństwo.",
+  "source": "§ 3 ust. 1 i § 14 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 978,
+  "explanation": "Tak. Ten znak ostrzega o skrzyżowaniu z jednokierunkową drogą podporządkowaną, której wlot jest po stronie wskazanej na znaku.",
+  "source": "§ 5 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 985,
+  "explanation": "Tak. Znak A-9 ostrzega o przejeździe kolejowym wyposażonym w zapory lub półzapory.",
+  "source": "§ 6 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 986,
+  "explanation": "Nie. Znak A-10 z parowozem ostrzega o przejeździe kolejowym bez zapór. O przejeździe z zaporami ostrzega znak A-9 z płotkiem.",
+  "source": "§ 6 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 987,
+  "explanation": "Nie. Znak A-10 ostrzega o przejeździe kolejowym bez zapór i półzapór.",
+  "source": "§ 6 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 988,
+  "explanation": "Tak. Znak A-11 „nierówna droga” ostrzega o poprzecznej nierówności jezdni.",
+  "source": "§ 7 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 990,
+  "explanation": "Tak. Znak A-11 ostrzega o nierówności jezdni, a tabliczka T-2 wskazuje długość odcinka, na którym występuje niebezpieczeństwo, tu 1,2 km.",
+  "source": "§ 7 ust. 1 i § 3 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 991,
+  "explanation": "Nie. Znak A-11 ostrzega o poprzecznej nierówności jezdni. O wypukłości do spowolnienia ruchu ostrzega znak A-11a „próg zwalniający”.",
+  "source": "§ 7 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 992,
+  "explanation": "Tak. Znak A-11a „próg zwalniający” ostrzega o wypukłości na jezdni zastosowanej w celu spowolnienia ruchu.",
+  "source": "§ 7 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 994,
+  "explanation": "Tak. Tabliczka T-1 pod znakiem ostrzegawczym wskazuje jego odległość od miejsca niebezpiecznego.",
+  "source": "§ 3 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 996,
+  "explanation": "Tak. Znak A-12a ostrzega o dwustronnym zwężeniu jezdni, które może powodować utrudnienia ruchu.",
+  "source": "§ 7 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1001,
+  "explanation": "Tak. Znak A-16 ostrzega o przejściu dla pieszych.",
+  "source": "§ 8 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1003,
+  "explanation": "Tak. Znak A-17 ostrzega o miejscu szczególnie uczęszczanym przez dzieci lub o bliskości takiego miejsca.",
+  "source": "§ 8 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1005,
+  "explanation": "Tak. Znak A-18b ostrzega o możliwości napotkania na drodze dzikich zwierząt.",
+  "source": "§ 9 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1009,
+  "explanation": "Tak. Znak A-20 ostrzega o odcinku, na którym zaczyna się ruch dwukierunkowy.",
+  "source": "§ 10 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1015,
+  "explanation": "Nie. Ten znak to A-22 „niebezpieczny zjazd”, który ostrzega o znacznym spadku drogi. O stromym podjeździe ostrzega znak A-23.",
+  "source": "§ 10 ust. 4 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na zdjęciu, że to znak A-22."
+ },
+ {
+  "id": 1018,
+  "explanation": "Tak. Znak A-24 ostrzega o miejscu, w którym rowerzyści wjeżdżają na jezdnię lub przez nią przejeżdżają.",
+  "source": "§ 10 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1025,
+  "explanation": "Tak. Znak A-28 „sypki żwir” ostrzega o odcinku drogi pokrytym żwirem, który może być wyrzucany spod kół.",
+  "source": "§ 10 ust. 10 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1028,
+  "explanation": "Tak. Znak A-29 „sygnały świetlne” ostrzega o miejscu, w którym ruch jest kierowany sygnalizacją świetlną.",
+  "source": "§ 10 ust. 11 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1035,
+  "explanation": "Nie. Tabliczka „Droga kręta” (T-5) wskazuje początek drogi krętej. Na niej nie będzie osobnego ostrzeżenia o każdym zakręcie.",
+  "source": "§ 4 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1091,
+  "explanation": "Tak. Zakaz wyrażony znakiem zakazu obowiązuje od miejsca jego ustawienia, chyba że tabliczka wskazuje inaczej.",
+  "source": "§ 15 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1092,
+  "explanation": "Tak. Tabliczka T-20 pod znakiem zakazu wskazuje długość odcinka jezdni, na którym zakaz obowiązuje.",
+  "source": "§ 15 ust. 5 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1157,
+  "explanation": "Nie. Na obszarze zabudowanym sygnału dźwiękowego wolno użyć, gdy jest to konieczne w związku z bezpośrednim niebezpieczeństwem. Tu taka sytuacja zachodzi.",
+  "source": "art. 29 ust. 1 i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 1202,
+  "explanation": "Nie. Znak A-32 ostrzega o oszronieniu jezdni lub gołoledzi, a nie o opadach śniegu.",
+  "source": "§ 12 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1203,
+  "explanation": "Tak. Znak A-33 „zator drogowy” ostrzega o częstym występowaniu zablokowania ruchu pojazdów.",
+  "source": "§ 13 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1366,
+  "explanation": "Tak. Znak B-1 oznacza zakaz ruchu w obu kierunkach na drodze lub jezdni, przy której jest ustawiony.",
+  "source": "§ 16 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1423,
+  "explanation": "Nie. Przy znaku „stop” zatrzymujesz się w wyznaczonym miejscu, a gdy go nie ma, tam, skąd widzisz drogę z pierwszeństwem. Nie musi to być miejsce przed samym znakiem.",
+  "source": "§ 21 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1430,
+  "explanation": "Tak. Znaki zakazu skrętu umieszczone w obrębie skrzyżowania dotyczą tylko najbliższej jezdni, przed którą zostały ustawione.",
+  "source": "§ 22 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1533,
+  "explanation": "Tak. Tabliczka T-21 pod znakiem zakazu wskazuje odległość znaku od miejsca, od którego lub w którym obowiązuje zakaz, tu od miejsca zatrzymania przy bramkach.",
+  "source": "§ 15 ust. 5 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1891,
+  "explanation": "Tak. Tabliczka T-20 pod znakiem zakazu wskazuje długość odcinka jezdni, na którym zakaz obowiązuje.",
+  "source": "§ 15 ust. 5 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2212,
+  "explanation": "Tak. Sygnału dźwiękowego możesz użyć, gdy trzeba ostrzec o niebezpieczeństwie. Tu taka sytuacja zachodzi.",
+  "source": "art. 29 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 2340,
+  "explanation": "Tak. Jadąc za tak oznakowanym pojazdem, musisz zachować szczególną ostrożność, bo jego kierujący może zachować się nieoczekiwanie.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie oznakowanie pojazdu i podstawę prawną."
+ },
+ {
+  "id": 2465,
+  "explanation": "Nie. Po przejeździe pociągu na przejazd wjeżdżasz dopiero wtedy, gdy sygnał przestanie zabraniać wjazdu. Może nadjeżdżać kolejny pociąg.",
+  "source": "art. 28 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2511,
+  "explanation": "Tak. Podniesienie ręki przez osobę kierującą ruchem oznacza, że za chwilę zmieni się sygnał. Dla tych, którzy mieli ruch otwarty, będzie to sygnał zakazujący wjazdu.",
+  "source": "§ 108 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2841,
+  "explanation": "Nie. Znak B-25 zakazuje wyprzedzania pojazdów silnikowych wielośladowych. Motocykla jednośladowego możesz wyprzedzić.",
+  "source": "§ 23 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2842,
+  "explanation": "Nie. Tabliczka T-21 pod znakiem wskazuje, że zakaz obowiązuje dopiero w odległości 100 m od znaku, a nie od miejsca jego ustawienia.",
+  "source": "§ 15 ust. 5 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2843,
+  "explanation": "Tak. Tabliczka T-21 pod znakiem zakazu wskazuje odległość od miejsca, w którym zakaz obowiązuje.",
+  "source": "§ 15 ust. 5 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  }
 ]
