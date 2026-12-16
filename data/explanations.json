@@ -13606,5 +13606,425 @@
   "source": "§ 15 ust. 5 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 2845,
+  "explanation": "Tak. To znak D-43 „koniec obszaru zabudowanego”, który oznacza wyjazd z obszaru zabudowanego.",
+  "source": "§ 58 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2860,
+  "explanation": "Tak. Znak D-7 „droga ekspresowa” z tabliczką T-1a wskazuje, że droga ekspresowa zaczyna się w podanej odległości, tu 1000 m.",
+  "source": "§ 48 ust. 1 i § 50 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2866,
+  "explanation": "Tak. To znak D-42 „obszar zabudowany”, który oznacza wjazd na obszar zabudowany.",
+  "source": "§ 58 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2882,
+  "explanation": "Tak. Linia pojedyncza ciągła P-2 oddziela pasy ruchu w tym samym kierunku i zabrania przejeżdżania przez nią i najeżdżania na nią, więc nie wolno zmienić pasa.",
+  "source": "§ 86 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3040,
+  "explanation": "Nie. Zielona tablica z przekreśloną nazwą to znak E-18a „koniec miejscowości”. Informuje o końcu miejscowości, a nie o wyjeździe z obszaru zabudowanego, który oznacza znak D-43.",
+  "source": "§ 66 ust. 2 i § 58 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3062,
+  "explanation": "Tak. Od Twojej strony linia jest przerywana (P-3 „linia jednostronnie przekraczalna”), więc możesz ją przekroczyć, aby skręcić w lewo na parking.",
+  "source": "§ 86 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, że od strony kursanta linia jest przerywana."
+ },
+ {
+  "id": 3063,
+  "explanation": "Tak. Gdy na drodze są białe i żółte znaki poziome wskazujące różny sposób zachowania, obowiązują znaki żółte.",
+  "source": "§ 85 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3081,
+  "explanation": "Tak. Znak D-48 „zmiana pierwszeństwa” uprzedza o mającej nastąpić lub niedawno wprowadzonej zmianie zasad pierwszeństwa na najbliższym skrzyżowaniu.",
+  "source": "§ 59 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3085,
+  "explanation": "Tak. Znak D-2 „koniec drogi z pierwszeństwem” informuje, że kończy się droga z pierwszeństwem. Pod nim stoi znak A-7, więc na skrzyżowaniu ustępujesz pierwszeństwa.",
+  "source": "§ 43 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3093,
+  "explanation": "Nie. Znak D-15 „przystanek autobusowy” oznacza miejsce zatrzymywania się autobusów i niektórych innych pojazdów przewożących pasażerów na regularnych liniach lub dzieci do szkół. Zwykły samochód nie może się tam zatrzymać.",
+  "source": "§ 51 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3120,
+  "explanation": "Nie. Sygnały czerwony i żółty nadawane jednocześnie oznaczają, że za chwilę zapali się sygnał zielony.",
+  "source": "§ 95 ust. 1 pkt 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3122,
+  "explanation": "Nie. Przy sygnale czerwonym pojazd trzeba zatrzymać przed sygnalizatorem, a jeśli jest linia zatrzymania lub przejście dla pieszych, to przed nimi. Tu pojazd zatrzymał się w niewłaściwym miejscu.",
+  "source": "§ 95 ust. 1 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, w którym miejscu zatrzymał się pojazd."
+ },
+ {
+  "id": 3123,
+  "explanation": "Tak. Polecenia może dawać osoba wykonująca roboty na drodze na zlecenie lub za zgodą zarządcy drogi, a jej sygnały mają pierwszeństwo przed znakami.",
+  "source": "art. 6 ust. 1 pkt 5 i art. 5 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3135,
+  "explanation": "Tak. Sygnały osoby kierującej ruchem mają pierwszeństwo przed sygnałami świetlnymi i znakami drogowymi.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3139,
+  "explanation": "Nie. Gdy ruchem kieruje policjant, stosujesz się do jego poleceń, a nie do sygnalizatora.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3176,
+  "explanation": "Tak. Znak A-4 ostrzega o niebezpiecznych zakrętach, z których pierwszy jest w lewo, a tabliczka T-4 wskazuje liczbę zakrętów, tu trzy.",
+  "source": "§ 4 ust. 2 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3177,
+  "explanation": "Tak. Znak B-1 „zakaz ruchu w obu kierunkach” umieszczony przy prawej jezdni oznacza, że ta jezdnia jest zamknięta dla ruchu.",
+  "source": "§ 16 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3184,
+  "explanation": "Nie. Sygnały świetlne mają pierwszeństwo przed znakami dotyczącymi pierwszeństwa, więc przy ruchu kierowanym sygnalizatorem znak „stop” nie obowiązuje.",
+  "source": "art. 5 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3363,
+  "explanation": "Nie. Sygnału dźwiękowego używa się tylko do ostrzeżenia o niebezpieczeństwie. Nie zastępuje on zatrzymania pojazdu, gdy wymaga tego sytuacja.",
+  "source": "art. 29 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 3366,
+  "explanation": "Nie. Na obszarze zabudowanym nie wolno używać sygnału dźwiękowego, chyba że jest to konieczne z powodu bezpośredniego niebezpieczeństwa.",
+  "source": "art. 29 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3402,
+  "explanation": "Tak. Zielony sygnał sygnalizatora kierunkowego S-3 oznacza, że podczas jazdy we wskazanym kierunku nie występuje kolizja z innymi uczestnikami ruchu.",
+  "source": "§ 97 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3414,
+  "explanation": "Nie. Znak D-2 informuje o końcu drogi z pierwszeństwem, a nie o jej początku.",
+  "source": "§ 43 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3426,
+  "explanation": "Tak. Tabliczka T-24 pod znakiem B-36 wskazuje, że pozostawiony pojazd może zostać usunięty na koszt właściciela.",
+  "source": "§ 28 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3431,
+  "explanation": "Nie. Sygnały czerwony i żółty nadawane jednocześnie oznaczają zakaz wjazdu za sygnalizator.",
+  "source": "§ 95 ust. 1 pkt 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3432,
+  "explanation": "Tak. Sygnał czerwony oznacza zakaz wjazdu za sygnalizator.",
+  "source": "§ 95 ust. 1 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3433,
+  "explanation": "Tak. Sygnał czerwony zabrania wjazdu za sygnalizator. Zielona strzałka obok zezwala tylko na skręt we wskazanym kierunku, a nie na jazdę na wprost.",
+  "source": "§ 95 ust. 1 pkt 3 i § 96 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3439,
+  "explanation": "Tak. Tabliczka T-3 „Koniec” wskazuje koniec odcinka, na którym występuje niebezpieczeństwo, tu niebezpieczne zakręty.",
+  "source": "§ 3 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3541,
+  "explanation": "Nie. Linii ciągłej oddzielającej pasy ruchu nie wolno przejeżdżać ani na nią najeżdżać.",
+  "source": "§ 86 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3545,
+  "explanation": "Nie. Linia P-12 „stop” wskazuje miejsce bezwzględnego zatrzymania przy znaku B-20, bez względu na to, czy drogą poprzeczną ktoś nadjeżdża.",
+  "source": "§ 89 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3642,
+  "explanation": "Tak. Znak B-25 „zakaz wyprzedzania” zabrania kierującym pojazdami silnikowymi wyprzedzania pojazdów silnikowych wielośladowych.",
+  "source": "§ 23 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3643,
+  "explanation": "Nie. Znak B-25 dotyczy wyprzedzania pojazdów silnikowych wielośladowych. Jednośladów, np. motocykli, nie zabrania wyprzedzać.",
+  "source": "§ 23 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3678,
+  "explanation": "Tak. Białe punktowe elementy odblaskowe wyznaczają lewą krawędź jezdni lub linie między pasami, a czerwone prawą krawędź jezdni.",
+  "source": "§ 85 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3687,
+  "explanation": "Tak. Gdy białe i żółte znaki poziome wskazują różny sposób zachowania, stosujesz się do żółtych.",
+  "source": "§ 85 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3688,
+  "explanation": "Nie. Ruch jest kierowany sygnalizacją świetlną, a sygnały świetlne mają pierwszeństwo przed znakami dotyczącymi pierwszeństwa, także przed znakiem „STOP”.",
+  "source": "art. 5 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3695,
+  "explanation": "Tak. Znaki poziome odwzorowujące znaki ostrzegawcze powtarzają ich znaczenie, a znaki ostrzegawcze uprzedzają o miejscach, w których występuje lub może występować niebezpieczeństwo.",
+  "source": "§ 2 ust. 6 i § 3 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3765,
+  "explanation": "Tak. Znak A-20 „odcinek jezdni o ruchu dwukierunkowym” ostrzega o miejscu, w którym rozpoczyna się ruch w obu kierunkach.",
+  "source": "§ 10 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3863,
+  "explanation": "Tak. Na drogach, na których dopuszczalna prędkość nie przekracza 60 km/h, znak ostrzegawczy stoi do 100 m przed miejscem niebezpiecznym. Tu obowiązuje 40 km/h.",
+  "source": "§ 3 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3903,
+  "explanation": "Tak. Znak A-30 z tabliczką T-13 ostrzega o odcinku z koleinami, a tabliczka T-2 podaje długość tego odcinka.",
+  "source": "§ 11 ust. 2 pkt 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3905,
+  "explanation": "Nie. Tabliczka pod znakiem wskazuje odległość 90 m. Odległość 150–300 m jest typowa, gdy nie ma tabliczki, a dopuszczalna prędkość przekracza 60 km/h.",
+  "source": "§ 3 ust. 2 i 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3908,
+  "explanation": "Nie. Znak D-1 „droga z pierwszeństwem” oznacza, że jedziesz drogą z pierwszeństwem, a nie podporządkowaną.",
+  "source": "§ 43 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3941,
+  "explanation": "Nie. Sygnał czerwony oznacza zakaz wjazdu za sygnalizator.",
+  "source": "§ 95 ust. 1 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3999,
+  "explanation": "Tak. Sygnał żółty oznacza, że za chwilę zapali się sygnał czerwony.",
+  "source": "§ 95 ust. 1 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4000,
+  "explanation": "Nie. Po sygnale żółtym zapala się sygnał czerwony, a nie zielony.",
+  "source": "§ 95 ust. 1 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4159,
+  "explanation": "Tak. Sygnalizator na zwężonym odcinku drogi nadaje sygnały zielony i czerwony. Sygnał zielony zezwala na wjazd bez zatrzymania.",
+  "source": "§ 95 ust. 1 pkt 1 i ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4208,
+  "explanation": "Tak. Znak A-9 „przejazd kolejowy z zaporami” ostrzega o przejeździe wyposażonym w zapory lub półzapory.",
+  "source": "§ 6 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4256,
+  "explanation": "Tak. Znak A-8 „skrzyżowanie o ruchu okrężnym” ostrzega o skrzyżowaniu, na którym ruch odbywa się dookoła wyspy lub placu w kierunku wskazanym na znaku.",
+  "source": "§ 5 ust. 8 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4257,
+  "explanation": "Tak. Znak A-23 „stromy podjazd” ostrzega o znacznym wzniesieniu drogi, a tabliczka T-9 podaje jego wielkość.",
+  "source": "§ 10 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4397,
+  "explanation": "Nie. Na obszarze zabudowanym sygnału dźwiękowego używa się tylko w razie bezpośredniego niebezpieczeństwa, a takie tu nie występuje.",
+  "source": "art. 29 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 4411,
+  "explanation": "Tak. Białe punktowe elementy odblaskowe na linii przerywanej rozdzielają pasy ruchu.",
+  "source": "§ 85 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6011,
+  "explanation": "Tak. Znak A-12a ostrzega o zwężeniu jezdni z obu stron.",
+  "source": "§ 7 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6012,
+  "explanation": "Nie. Znak A-32 „oszronienie jezdni” ostrzega o oszronieniu jezdni lub gołoledzi, a nie o opadach.",
+  "source": "§ 12 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6014,
+  "explanation": "Tak. Znak A-32 „oszronienie jezdni” ostrzega o mogącym występować oszronieniu jezdni lub gołoledzi.",
+  "source": "§ 12 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6026,
+  "explanation": "Nie. To znak D-3 „droga jednokierunkowa”. Informuje o ruchu w jednym kierunku, a nie nakazuje jazdy prosto na skrzyżowaniu.",
+  "source": "§ 44 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6027,
+  "explanation": "Tak. Zbliżając się do przejścia oznaczonego znakiem D-6, musisz zmniejszyć prędkość i zachować szczególną ostrożność.",
+  "source": "§ 47 ust. 1 i 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6036,
+  "explanation": "Tak. To tablica F-14c, umieszczana na autostradzie 100 m przed pasem wyłączania, czyli przed zjazdem.",
+  "source": "§ 74 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6054,
+  "explanation": "Tak. Strzałka P-8c pozwala zawracać z pasa, na którym jest umieszczona.",
+  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6055,
+  "explanation": "Nie. Z pasa ze strzałką kierunkową wolno jechać tylko we wskazanym kierunku, a ta strzałka nie wskazuje jazdy na wprost.",
+  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6060,
+  "explanation": "Tak. Znak P-19 wyznacza pas przeznaczony na postój pojazdów wzdłuż krawędzi jezdni.",
+  "source": "§ 90 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6079,
+  "explanation": "Tak. Sygnały świetlne mają pierwszeństwo przed znakami drogowymi regulującymi pierwszeństwo przejazdu.",
+  "source": "art. 5 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6105,
+  "explanation": "Tak. Każdy uczestnik ruchu musi ułatwić przejazd pojazdowi uprzywilejowanemu, a w razie potrzeby zatrzymać się.",
+  "source": "art. 9 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  }
 ]
