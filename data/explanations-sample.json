@@ -1,0 +1,702 @@
+[
+ {
+  "id": 3645,
+  "explanation": "Tak. Do wyjazdu zostało jeszcze 3000 m, a wyprzedzanie na autostradzie jest dozwolone, jeśli masz widoczność i miejsce. Po wyprzedzeniu wracasz na prawy pas zawczasu, przed zjazdem.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6202,
+  "explanation": "Tak. Cofanie jest zabronione na każdej drodze ekspresowej, także jednojezdniowej, a ponadto w tunelu, na moście, wiadukcie i autostradzie.",
+  "source": "art. 23 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10505,
+  "explanation": "Tak. Drogowskaz nad jezdnią pokazuje, że zjazd w kierunku Pruszkowa odbywa się w prawo. Na pas, z którego jest zjazd, trzeba przejść zawczasu, z kierunkowskazem i z zachowaniem szczególnej ostrożności.",
+  "source": "art. 22 ust. 1 i 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4613,
+  "explanation": "Odpowiedź C. Przepisy nie wyznaczają na autostradzie prędkości minimalnej 40 ani 60 km/h. Trzeba jechać z prędkością bezpieczną, nieutrudniającą jazdy innym i nie większą niż dopuszczalna.",
+  "source": "art. 19 ust. 1 i ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6456,
+  "explanation": "Odpowiedź B. Takie objawy mogą oznaczać zawał lub inny nagły stan. Dalsza jazda grozi utratą panowania nad pojazdem, więc trzeba bezpiecznie zatrzymać się na pasie awaryjnym i wezwać pomoc pod 112 lub 999.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym; zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8891,
+  "explanation": "Odpowiedź A. Zespół pojazdów, czyli samochód osobowy z przyczepą, może jechać autostradą najwyżej 80 km/h.",
+  "source": "art. 20 ust. 3 pkt 2 lit. a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10087,
+  "explanation": "Odpowiedź C. Międzynarodowe prawo jazdy według konwencji wiedeńskiej wydaje się najwyżej na 3 lata, a według genewskiej na rok. W obu przypadkach nie dłużej niż ważność krajowego prawa jazdy.",
+  "source": "art. 10 ust. 2 ustawy o kierujących pojazdami",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10891,
+  "explanation": "Odpowiedź B. Kierujący pojazdem zarejestrowanym za granicą musi mieć przy sobie dokument dopuszczenia pojazdu do ruchu oraz polisę OC albo dowód opłacenia składki.",
+  "source": "art. 38 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10895,
+  "explanation": "Odpowiedź B. Polskiego prawa jazdy nie trzeba wozić, bo policja sprawdza je w bazie. Obowiązek dotyczy dokumentu uprawniającego do kierowania wydanego za granicą.",
+  "source": "art. 38 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2327,
+  "explanation": "Tak. Jedziesz ulicą z torowiskiem tramwajowym, przy której są przystanki i piesi. Każdy kierujący ma obowiązek ostrożności, a w takich miejscach trzeba się liczyć z pieszymi wchodzącymi na jezdnię przy tramwaju.",
+  "source": "art. 3 ust. 1 i art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Na klatkach widać tramwaj i znak przy jezdni, ale nie da się odczytać, jaki. Proszę sprawdzić na filmie, czy chodzi o przystanek, czy o znak ostrzegawczy."
+ },
+ {
+  "id": 2994,
+  "explanation": "Tak. Na filmie samochód przed Tobą potrąca człowieka. Każdy świadek musi udzielić pomocy, jeśli nie naraża przy tym siebie, i wezwać zespół ratownictwa medycznego. Ucieczka od tego obowiązku jest przestępstwem.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7430,
+  "explanation": "Tak. Zbliżasz się do przejazdu dla rowerzystów, oznaczonego znakiem i czerwoną nawierzchnią. Przed takim przejazdem trzeba zachować szczególną ostrożność i ustąpić rowerzyście, który na nim jest.",
+  "source": "art. 27 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7513,
+  "explanation": "Odpowiedź B. Właściciel lub posiadacz pojazdu musi wskazać, komu powierzył auto. Jest jeden wyjątek: pojazd użyto wbrew jego woli i wiedzy, przez nieznaną osobę, czemu nie mógł zapobiec.",
+  "source": "art. 78 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9058,
+  "explanation": "Odpowiedź B. Zakaz jest ogólny i obowiązuje wszędzie, nie tylko w obszarze zabudowanym czy w strefie zamieszkania.",
+  "source": "art. 60 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9110,
+  "explanation": "Odpowiedź B. Prostokąt z trzema falistymi strzałkami to ogrzewanie tylnej szyby. A oznacza płyn do spryskiwaczy, a C temperaturę płynu chłodzącego.",
+  "source": "symbole lampek kontrolnych (norma ISO 2575), brak przepisu ruchu drogowego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 919,
+  "explanation": "Tak. Silne emocje, takie jak złość czy stres, odciągają uwagę od drogi. Kierowca później dostrzega zagrożenia i wolniej na nie reaguje.",
+  "source": "zasady bezpiecznej jazdy (psychologia kierowcy), brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3367,
+  "explanation": "Tak. Nietrzeźwy rowerzysta może nagle się zachwiać lub skręcić. Przy omijaniu trzeba zachować bezpieczny odstęp i zmniejszyć prędkość. Art. 4 pozwala liczyć na przepisowe zachowanie innych, chyba że okoliczności wskazują inaczej, a tak jest właśnie tutaj.",
+  "source": "art. 23 ust. 1 pkt 2 i art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6323,
+  "explanation": "Nie. Senność i zmęczenie wydłużają czas reakcji i grożą zaśnięciem za kierownicą. Trzeba zatrzymać się w bezpiecznym miejscu i odpocząć. Kawa ani otwarte okno nie zastąpią przerwy.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6390,
+  "explanation": "Odpowiedź C. Zakazane jest korzystanie podczas jazdy z telefonu, który trzeba trzymać w ręku. Tryb głośnomówiący nic nie zmienia, jeśli telefon jest w dłoni. Dozwolony jest zestaw głośnomówiący lub telefon w uchwycie.",
+  "source": "art. 45 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6463,
+  "explanation": "Odpowiedź C. Osobę wychłodzoną ogrzewa się powoli, w cieple i pod okryciem, a do tego wzywa się pomoc. Alkohol rozszerza naczynia i przyspiesza utratę ciepła. Gorącego napoju nie podaje się komuś półprzytomnemu, bo może się zakrztusić.",
+  "source": "zasady pierwszej pomocy, brak przepisu ruchu drogowego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7447,
+  "explanation": "Odpowiedź C. Zakazane jest korzystanie podczas jazdy z telefonu, który wymaga trzymania słuchawki lub mikrofonu w ręku. Obsługa radia i nawigacji nie jest zakazana, ale też odciąga uwagę, więc lepiej ustawić je przed jazdą.",
+  "source": "art. 45 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2472,
+  "explanation": "Nie. Nie wolno wjeżdżać na przejazd, dopóki podnoszenie zapór lub półzapór się nie skończyło. Zapory mogą zacząć opadać, bo nadjeżdża kolejny pociąg.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6149,
+  "explanation": "Nie. Gdy tramwaj stoi na przystanku bez wysepki, musisz zatrzymać się i przepuścić pieszych idących do tramwaju lub od niego. Kiedy piesi przejdą, możesz jechać dalej. Nie musisz czekać, aż tramwaj ruszy.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę sprawdzić na filmie, czy przystanek jest bez wysepki i czy piesi już przeszli."
+ },
+ {
+  "id": 6151,
+  "explanation": "Nie. Tramwaj stoi przy przystanku, a piesi mogą przechodzić przez jezdnię do niego i od niego. Ominięcie tramwaju naraziłoby ich na potrącenie. Trzeba zatrzymać się i zapewnić im swobodne dojście.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Z klatek trudno ocenić, z której strony jest przystanek i czy tramwaj stoi, czy jedzie. Proszę obejrzeć cały film."
+ },
+ {
+  "id": 8328,
+  "explanation": "Tak. Nawet na przejeździe z sygnalizacją i półzaporami przed wjazdem na tory trzeba się upewnić, że nie nadjeżdża pociąg. Urządzenia mogą działać wadliwie.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13464,
+  "explanation": "Nie. Gdy półzapory zaczynają opadać, wjazd na przejazd jest zabroniony. Ostrożność tego nie zmienia, bo pociąg jest już blisko.",
+  "source": "art. 28 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13465,
+  "explanation": "Tak. Na przejeździe wielotorowym zaraz po pierwszym pociągu po drugim torze może nadjechać kolejny. Przed wjazdem na tory zawsze trzeba się upewnić, że nic nie nadjeżdża.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13618,
+  "explanation": "Tak. Podniesione zapory nie zwalniają z obowiązku upewnienia się, że nie zbliża się pojazd szynowy. Przy przejeździe zawsze obowiązuje szczególna ostrożność.",
+  "source": "art. 28 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1427,
+  "explanation": "Nie. Znak B-21 „zakaz skręcania w lewo” zabrania skrętu w lewo na najbliższym skrzyżowaniu, a także zawracania.",
+  "source": "§ 22 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2914,
+  "explanation": "Nie. Na Twoim pasie jest strzałka kierunkowa do skręcania w lewo (P-8b). Z takiego pasa wolno jechać tylko w kierunku wskazanym strzałką, a skręt w lewo pozwala też zawrócić.",
+  "source": "§ 87 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7300,
+  "explanation": "Tak. Na Twoim pasie pojawia się strzałka naprowadzająca (P-9), co oznacza nakaz przejścia na sąsiedni pas wskazany strzałką, bo Twój pas się kończy. Zmieniając pas, trzeba włączyć kierunkowskaz i ustąpić jadącym po tamtym pasie.",
+  "source": "§ 87 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 22 ust. 4 i 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9203,
+  "explanation": "Tak. Wjazd do strefy zamieszkania to zwykły skręt, więc zamiar trzeba zawczasu i wyraźnie zasygnalizować kierunkowskazem. Przy wyjeździe ze strefy włączasz się do ruchu.",
+  "source": "art. 22 ust. 5 i art. 17 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9234,
+  "explanation": "Nie. Cofanie jest zabronione tylko w tunelu, na moście, wiadukcie, autostradzie i drodze ekspresowej. Na drogę dwukierunkową wolno cofać, ale trzeba ustąpić pierwszeństwa innym i zachować szczególną ostrożność.",
+  "source": "art. 23 ust. 1 pkt 3 i ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6354,
+  "explanation": "Odpowiedź B. Na lodzie przyczepność opon jest bardzo mała i auto może nie skręcić mimo obrotu kierownicą. ABS pomaga utrzymać sterowność przy hamowaniu, ale nie poprawia przyczepności.",
+  "source": "technika jazdy, brak przepisu wprost; art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6365,
+  "explanation": "Odpowiedź A. Cofając, trzeba obserwować całe otoczenie auta: ludzi, pojazdy i przeszkody, także te, które dopiero się zbliżają. Jeśli nie da się tego sprawdzić samemu, trzeba poprosić kogoś o pomoc.",
+  "source": "art. 23 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10066,
+  "explanation": "Odpowiedź B. W lusterku widać pojazd na lewym pasie, tuż obok. Zmieniając pas, trzeba ustąpić pierwszeństwa jadącym po pasie, na który chcesz wjechać, więc zostajesz na swoim.",
+  "source": "art. 22 ust. 1 i 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2438,
+  "explanation": "Tak. Gdy komuś grozi utrata życia, masz obowiązek udzielić pomocy, jeśli możesz to zrobić bez narażania siebie. Wzywasz straż pożarną i pogotowie pod numer 112 lub 998.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 2445,
+  "explanation": "Tak. Z dymiącego auta poszkodowanego trzeba szybko wyciągnąć, bo grozi pożar. Najpierw oceń, czy nie narażasz siebie: wyłącz zapłon, jeśli możesz, i nie zbliżaj się do otwartego ognia.",
+  "source": "zasady pierwszej pomocy; art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6294,
+  "explanation": "Nie. Gdy w wypadku są ranni, nie wolno ruszać pojazdów, bo utrudniłoby to ustalenie przebiegu wypadku. Usunąć auto z drogi można tylko wtedy, gdy nikt nie został ranny ani zabity.",
+  "source": "art. 44 ust. 1 pkt 3 i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7241,
+  "explanation": "Nie. Uczestnik wypadku z rannymi nie może robić niczego, co utrudni ustalenie jego przebiegu, na przykład przestawiać pojazdów czy zacierać śladów. Ma udzielić pomocy, wezwać pogotowie i Policję oraz zostać na miejscu.",
+  "source": "art. 44 ust. 2 pkt 1–3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4484,
+  "explanation": "Odpowiedź B. Zagłówek ustawiony na wysokości głowy chroni kręgosłup szyjny przed gwałtownym odgięciem głowy do tyłu, zwłaszcza przy uderzeniu w tył auta.",
+  "source": "budowa i bezpieczeństwo pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6454,
+  "explanation": "Odpowiedź A. Ratownicy muszą wiedzieć, dokąd jechać: ulica i numer posesji albo numer drogi, najbliższa miejscowość i słupek kilometrowy.",
+  "source": "zasady powiadamiania służb ratunkowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6459,
+  "explanation": "Odpowiedź C. Pogotowie ratunkowe wzywa się pod numer alarmowy 112 albo 999. 997 to Policja, a 998 straż pożarna.",
+  "source": "numery alarmowe",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1685,
+  "explanation": "Tak. Tabliczka pod znakiem pokazuje, że droga z pierwszeństwem skręca na skrzyżowaniu. Jadąc nią dalej, zmieniasz kierunek, więc trzeba to zasygnalizować kierunkowskazem.",
+  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3465,
+  "explanation": "Tak. Na tym rondzie jest znak C-12 bez znaku A-7, więc obowiązuje zasada prawej ręki. Pojazd, który wjeżdża na skrzyżowanie, nadjeżdża z Twojej prawej strony i ma pierwszeństwo.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 36 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę sprawdzić na filmie, czy na wlocie z prawej nie ma znaku A-7."
+ },
+ {
+  "id": 4612,
+  "explanation": "Tak. Sygnalizator nadaje sygnał zielony, który zezwala na wjazd za sygnalizator. Trzeba tylko upewnić się, że za skrzyżowaniem jest miejsce do dalszej jazdy.",
+  "source": "§ 95 ust. 1 pkt 1 i ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Na ostatniej klatce przy skrzyżowaniu może stać policjant. Jeśli kieruje ruchem, jego sygnały są ważniejsze od świateł (art. 5 ust. 2). Proszę sprawdzić na filmie."
+ },
+ {
+  "id": 6130,
+  "explanation": "Nie. Skręcasz w prawo, a piesi przechodzą przez jezdnię, na którą wjeżdżasz. Skręcający musi ustąpić pierwszeństwa pieszemu, który przechodzi na skrzyżowaniu.",
+  "source": "art. 26 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7443,
+  "explanation": "Tak. Polecenia i sygnały osoby kierującej ruchem są ważniejsze od sygnalizacji świetlnej i od znaków drogowych.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10154,
+  "explanation": "Nie. Jesteś już na rondzie oznaczonym znakami C-12 i A-7. W takim przypadku pierwszeństwo ma kierujący, który jest na skrzyżowaniu, przed tym, kto dopiero na nie wjeżdża.",
+  "source": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, że na wlotach ronda są znaki A-7."
+ },
+ {
+  "id": 13645,
+  "explanation": "Nie. Hulajnoga przejeżdża przez jezdnię w miejscu przeznaczonym dla rowerów i hulajnóg. Kierujący pojazdem musi ustąpić jej pierwszeństwa.",
+  "source": "art. 27 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Z klatek nie widać, czy jest wyznaczony przejazd dla rowerów, czy kończy się droga dla rowerów. Proszę obejrzeć cały film i poprawić podstawę prawną."
+ },
+ {
+  "id": 13647,
+  "explanation": "Nie. Na skrzyżowaniu równorzędnym pojazd szynowy ma pierwszeństwo przed innymi pojazdami, niezależnie od tego, z której strony nadjeżdża i dokąd skręca.",
+  "source": "art. 25 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7129,
+  "explanation": "Tak. Sygnału dźwiękowego wolno użyć, gdy trzeba ostrzec o niebezpieczeństwie. W obszarze zabudowanym tylko wtedy, gdy niebezpieczeństwo jest bezpośrednie, a tak jest, gdy pieszy wchodzi przed auto.",
+  "source": "art. 29 ust. 1 i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9560,
+  "explanation": "Nie. Linii podwójnej ciągłej nie wolno przekraczać ani na nią najeżdżać, nawet nieznacznie. Jeśli bez tego nie da się zachować 1 m odstępu od rowerzysty, trzeba zaczekać.",
+  "source": "§ 86 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 12779,
+  "explanation": "Tak. Przy każdym wyprzedzaniu obowiązuje szczególna ostrożność, a odstęp od rowerzysty musi wynosić co najmniej 1 m.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13551,
+  "explanation": "Tak. Poza obszarem zabudowanym podczas mgły kierujący pojazdem silnikowym ma obowiązek dawać krótkie sygnały dźwiękowe, gdy wyprzedza lub omija.",
+  "source": "art. 30 ust. 1 pkt 1 lit. b ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3573,
+  "explanation": "Odpowiedź C. Świadek wypadku też ma obowiązek udzielić pomocy, jeśli nie naraża siebie, i wezwać pogotowie. Pomoc drogowa nie pomoże rannemu.",
+  "source": "art. 162 § 1 Kodeksu karnego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4374,
+  "explanation": "Odpowiedź B. Rozpędza się płynnie, zmieniając bieg na wyższy wtedy, gdy po zmianie silnik pracuje równo. Kręcenie silnika do maksimum zwiększa spalanie i hałas, a pomijanie biegów powoduje szarpanie.",
+  "source": "technika i ekonomia jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10874,
+  "explanation": "Odpowiedź A. Dziecka poniżej 3 lat nie wolno przewozić autem bez pasów bezpieczeństwa i fotelika lub innego urządzenia przytrzymującego.",
+  "source": "art. 45 ust. 2 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3072,
+  "explanation": "Tak. Trójkąt namalowany na jezdni powtarza symbol znaku ostrzegawczego, tu „przejście dla pieszych”, i uprzedza o miejscu niebezpiecznym.",
+  "source": "warunki techniczne znaków poziomych (rozporządzenie Dz.U. 2019 poz. 2311)",
+  "status": "do sprawdzenia",
+  "note": "Nie znalazłem w rozporządzeniu o znakach osobnego paragrafu o trójkątach powtarzających znaki ostrzegawcze. Proszę wskazać właściwy przepis albo zostawić ogólne wyjaśnienie."
+ },
+ {
+  "id": 3073,
+  "explanation": "Tak. Linia złożona z trójkątów (P-13) wskazuje miejsce, w którym trzeba się zatrzymać, jeśli trzeba ustąpić pierwszeństwa wynikającego ze znaku A-7.",
+  "source": "§ 89 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6308,
+  "explanation": "Tak. Gdy pojazd unieruchomi się na przejeździe kolejowym, trzeba go niezwłocznie usunąć z torów. Jeśli to niemożliwe, trzeba ostrzec maszynistę nadjeżdżającego pociągu o niebezpieczeństwie.",
+  "source": "art. 28 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7130,
+  "explanation": "Tak. Gdy komora silnika się pali, pełne otwarcie maski wpuszcza dużo powietrza i ogień może nagle się rozprzestrzenić. Maskę uchyla się lekko i podaje środek gaśniczy przez szczelinę.",
+  "source": "zasady gaszenia pożaru pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 4495,
+  "explanation": "Odpowiedź A. ABS nie pozwala kołom zablokować się przy mocnym hamowaniu, więc auto zachowuje stabilność i da się nim skręcać. ABS nie chroni przed każdym poślizgiem i nie pomaga w zakrętach bez hamowania.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10102,
+  "explanation": "Odpowiedź B. Źle ustawiona zbieżność kół powoduje, że opony ścierają się nierówno i szybciej. Trzeba ją sprawdzić i ustawić w serwisie.",
+  "source": "budowa i obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11307,
+  "explanation": "Odpowiedź B. We mgle widać mniej, więc trzeba zwolnić i zwiększyć odstęp, żeby zdążyć zahamować. Kierujący jest obowiązany utrzymywać odstęp pozwalający uniknąć zderzenia.",
+  "source": "art. 19 ust. 2 pkt 3 i art. 30 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1585,
+  "explanation": "Nie. Na moście obowiązuje zakaz zatrzymania pojazdu, także na chwilę, żeby wysadzić pasażerów.",
+  "source": "art. 49 ust. 1 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1616,
+  "explanation": "Nie. Za słupkiem wskaźnikowym z jedną kreską zaczyna się odcinek do przejazdu kolejowego, na którym obowiązuje zakaz postoju po obu stronach drogi.",
+  "source": "art. 49 ust. 2 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, że to słupek G-1c (z jedną kreską)."
+ },
+ {
+  "id": 8103,
+  "explanation": "Nie. Znak B-36 „zakaz zatrzymywania się” obowiązuje po tej stronie drogi, po której stoi, także na chodniku przy jezdni. Tabliczka ze strzałkami w górę i w dół oznacza, że znak jest przypomnieniem, a zakaz obowiązuje przed nim i za nim.",
+  "source": "§ 28 ust. 2 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę sprawdzić, czy w opisie tabliczki ze strzałkami użyłem właściwego oznaczenia."
+ },
+ {
+  "id": 3889,
+  "explanation": "Odpowiedź B. Plamy pod autem po postoju świadczą o wycieku oleju, płynu hamulcowego lub chłodniczego, więc auto trzeba sprawdzić. Czerwona lampka ładowania przed uruchomieniem silnika to normalny test kontrolki.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7462,
+  "explanation": "Nie. Kierującemu nie wolno oddalać się od pojazdu, gdy silnik pracuje.",
+  "source": "art. 60 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10757,
+  "explanation": "Odpowiedź C. Z miejsca dla osób niepełnosprawnych można korzystać tylko z ważną kartą parkingową. Po utracie ważności karta nie uprawnia do postoju i nie ma tu żadnego okresu przejściowego.",
+  "source": "art. 8 ust. 1 ustawy Prawo o ruchu drogowym; § 92 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7224,
+  "explanation": "Tak. Sygnał żółty zabrania wjazdu za sygnalizator, chyba że jesteś tak blisko, że nie zdołasz się zatrzymać bez gwałtownego hamowania. Wtedy wolno przejechać.",
+  "source": "§ 95 ust. 1 pkt 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10702,
+  "explanation": "Nie. To jazda na suwak: pas pojazdu nr 2 się kończy, a ruch mocno zwolnił. Kierujący nr 3 musi przed miejscem zwężenia wpuścić jeden pojazd z kończącego się pasa, więc nr 2 jedzie przed nim.",
+  "source": "art. 22 ust. 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10737,
+  "explanation": "Nie. Obowiązek jazdy na suwak powstaje tylko wtedy, gdy na jezdni znacznie zmalała prędkość. W normalnym ruchu zmieniający pas ustępuje jadącym po pasie, na który wjeżdża.",
+  "source": "art. 22 ust. 4 i 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13459,
+  "explanation": "Nie. Do przejazdu kolejowego trzeba dojeżdżać z taką prędkością, żeby móc bezpiecznie zatrzymać się, gdy zapali się sygnał zabraniający wjazdu.",
+  "source": "art. 28 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13088,
+  "explanation": "Odpowiedź B. Pojazd holujący może jechać najwyżej 30 km/h na obszarze zabudowanym i 60 km/h poza nim, niezależnie od rodzaju drogi.",
+  "source": "art. 31 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13452,
+  "explanation": "Odpowiedź B. Znaki mówią, że kończy się miejscowość i obszar zabudowany. Do drogi ekspresowej jest jeszcze 450 m, więc na zwykłej drodze poza obszarem zabudowanym obowiązuje 90 km/h.",
+  "source": "art. 20 ust. 3 pkt 1 lit. d ustawy Prawo o ruchu drogowym; § 48 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, że pod tablicą z nazwą miejscowości jest znak D-43 „koniec obszaru zabudowanego”."
+ },
+ {
+  "id": 13570,
+  "explanation": "Odpowiedź C. Im większa prędkość, tym dłuższa droga hamowania i tym większa energia zderzenia, a więc cięższe obrażenia. Dotyczy to każdego rodzaju wypadku.",
+  "source": "art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7389,
+  "explanation": "Tak. Zamiar zmiany pasa ruchu trzeba zawsze zawczasu i wyraźnie sygnalizować kierunkowskazem, a po manewrze go wyłączyć.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7414,
+  "explanation": "Nie. Jedziesz za innym pojazdem, a światła drogowe oślepiłyby jego kierowcę przez lusterka. W takiej sytuacji trzeba używać świateł mijania.",
+  "source": "art. 51 ust. 3 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10225,
+  "explanation": "Tak. Każdy zamiar zmiany kierunku jazdy, także skręt w prawo, trzeba zawczasu i wyraźnie sygnalizować kierunkowskazem.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10356,
+  "explanation": "Nie. Obowiązek sygnalizowania kierunkowskazem dotyczy każdej zmiany pasa, także na jezdni bez wymalowanych pasów.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6442,
+  "explanation": "Odpowiedź B. Światła pozycyjne pokazują innym położenie i obrys pojazdu, na przykład na postoju po zmroku. Nie oświetlają drogi.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9093,
+  "explanation": "Odpowiedź B. Zielona kontrolka z lampą, przez której promienie przechodzi falista linia, oznacza przednie światła przeciwmgłowe. A to kierunkowskazy, a C światła pozycyjne.",
+  "source": "symbole lampek kontrolnych (norma ISO 2575), brak przepisu ruchu drogowego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9094,
+  "explanation": "Odpowiedź A. Dwie zielone strzałki to kierunkowskazy. B to światła pozycyjne, a pomarańczowe C to tylne światło przeciwmgłowe.",
+  "source": "symbole lampek kontrolnych (norma ISO 2575), brak przepisu ruchu drogowego",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 1081,
+  "explanation": "Tak. Wyprzedzanie na skrzyżowaniu jest zabronione, ale nie dotyczy to ronda, oznaczonego znakiem C-12. Pojazdy jadące innymi pasami możesz więc wyprzedzać.",
+  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3657,
+  "explanation": "Nie. Oś jezdni wyznacza linia podwójna ciągła, której nie wolno przekraczać, a przed Tobą jest zakręt z ograniczoną widocznością.",
+  "source": "§ 86 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 24 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13498,
+  "explanation": "Tak. Przed wyprzedzaniem trzeba się upewnić, że kierujący za Tobą nie zaczął już wyprzedzać, bo wjechałbyś mu pod koła.",
+  "source": "art. 24 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13500,
+  "explanation": "Nie. Znak ostrzega o niebezpiecznym zakręcie. Na zakręcie oznaczonym znakami ostrzegawczymi nie wolno wyprzedzać pojazdu silnikowego, a szczególna ostrożność tego nie zmienia.",
+  "source": "art. 24 ust. 7 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6349,
+  "explanation": "Odpowiedź C. Przy wymijaniu najważniejszy jest bezpieczny odstęp od pojazdu z przeciwka. W razie potrzeby trzeba zjechać w prawo, zwolnić albo się zatrzymać.",
+  "source": "art. 23 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6358,
+  "explanation": "Odpowiedź A. Światła auta z przeciwka mogą Cię na chwilę oślepić. Wtedy łatwo nie zauważyć pieszego lub przeszkody, więc trzeba zwolnić i patrzeć na prawą krawędź jezdni.",
+  "source": "technika jazdy nocą; art. 19 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6367,
+  "explanation": "Odpowiedź C. Na prawy pas wracasz dopiero wtedy, gdy wyprzedzany kierowca nie będzie musiał hamować ani zmieniać toru jazdy. Powrót na pas to zmiana pasa, więc obowiązuje szczególna ostrożność.",
+  "source": "art. 22 ust. 1 i art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 997,
+  "explanation": "Nie. Ten znak to A-12b „zwężenie jezdni – prawostronne”. Ostrzega, że jezdnia zwęża się z prawej strony, a nie o wlocie drogi.",
+  "source": "§ 7 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 3105,
+  "explanation": "Tak. Sygnał czerwony zabrania wjazdu za sygnalizator.",
+  "source": "§ 95 ust. 1 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6017,
+  "explanation": "Tak. Znak B-18 z liczbą 3 t zakazuje wjazdu pojazdom o rzeczywistej masie całkowitej większej niż 3 t. Auto ważące dokładnie 3 t może wjechać.",
+  "source": "§ 20 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13155,
+  "explanation": "Nie. Ruchem kieruje policjant, a jego sygnały są ważniejsze od świateł. Jeśli stoi bokiem do Ciebie, zezwala na wjazd, nawet gdy świeci się czerwone.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym; § 108 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, że policjant stoi bokiem do nadjeżdżających."
+ },
+ {
+  "id": 13237,
+  "explanation": "Tak. To znak E-18a „koniec miejscowości”, czyli tablica z nazwą przekreśloną ukośnie. Oznacza wyjazd z miejscowości.",
+  "source": "§ 66 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6353,
+  "explanation": "Odpowiedź C. Znak A-32 „oszronienie jezdni” ostrzega o możliwym szronie lub gołoledzi. Na mostach jezdnia zamarza wcześniej niż na reszcie drogi.",
+  "source": "§ 12 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6448,
+  "explanation": "Odpowiedź C. Zwykłe samochody mają sygnał dźwiękowy o jednym, ciągłym i nieprzeraźliwym tonie. Sygnał o zmiennym tonie jest zarezerwowany dla pojazdów uprzywilejowanych.",
+  "source": "art. 2 pkt 38 ustawy Prawo o ruchu drogowym; rozporządzenie w sprawie warunków technicznych pojazdów",
+  "status": "do sprawdzenia",
+  "note": "Wymóg „ciągły, nieprzeraźliwy ton” pochodzi z rozporządzenia o warunkach technicznych pojazdów, którego nie ma w materiałach projektu. Proszę dopisać numer paragrafu albo zostawić tak."
+ },
+ {
+  "id": 9102,
+  "explanation": "Odpowiedź B. Czerwona postać z przekreślonym pasem to przypomnienie o niezapiętych pasach. A to usterka lub zaciągnięty hamulec postojowy, a C usterka ABS.",
+  "source": "symbole lampek kontrolnych (norma ISO 2575); obowiązek zapinania pasów: art. 39 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ }
+]
