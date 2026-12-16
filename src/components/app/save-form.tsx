@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, type ReactNode } from "react";
+import { startTransition, useActionState, type ReactNode } from "react";
 import type { ActionState } from "@/app/actions/admin";
 import { Button } from "@/components/ui/button";
 import { FormMessage } from "@/components/ui/field";
@@ -21,7 +21,15 @@ export function SaveForm({
 }) {
   const [state, formAction, pending] = useActionState(action, { status: "idle" });
   return (
-    <form action={formAction} className={className ?? "space-y-5"}>
+    <form
+      className={className ?? "space-y-5"}
+      onSubmit={(e) => {
+        // Submit manually so React does not reset the fields to their old default values.
+        e.preventDefault();
+        const data = new FormData(e.currentTarget);
+        startTransition(() => formAction(data));
+      }}
+    >
       {children}
       <FormMessage state={state} />
       <Button type="submit" variant="navy" disabled={pending}>

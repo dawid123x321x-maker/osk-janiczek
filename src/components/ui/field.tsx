@@ -22,7 +22,23 @@ export function Textarea({ className, ...props }: ComponentProps<"textarea">) {
 }
 
 export function Select({ className, ...props }: ComponentProps<"select">) {
-  return <select className={cn(control, "h-12 appearance-none bg-[length:14px] pr-10", className)} {...props} />;
+  return (
+    <div className="relative">
+      <select className={cn(control, "h-12 appearance-none pr-11", className)} {...props} />
+      <svg
+        aria-hidden
+        viewBox="0 0 20 20"
+        className="pointer-events-none absolute top-1/2 right-4 size-4 -translate-y-1/2 text-navy-700"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="m5 7.5 5 5 5-5" />
+      </svg>
+    </div>
+  );
 }
 
 export function FormMessage({ state }: { state: { status: string; message?: string } }) {

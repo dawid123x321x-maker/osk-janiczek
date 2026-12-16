@@ -117,7 +117,7 @@ export async function createStudent(_prev: ActionState, formData: FormData): Pro
   revalidatePath("/admin", "layout");
   return {
     status: "success",
-    message: `Konto dla: ${d.firstName} ${d.lastName} jest gotowe.`,
+    message: `Konto kursanta ${d.firstName} ${d.lastName} jest gotowe.`,
     password,
     email,
   };
