@@ -51,7 +51,7 @@ export default async function StudentHome() {
             Nauka
           </span>
           <span className="mt-1 block text-[15px] text-slate-600">
-            Atlas znaków z opisem prosto z przepisów
+            Atlas znaków i taryfikator mandatów, prosto z przepisów
           </span>
         </span>
         <span className="text-[22px] text-navy-700 transition group-hover:translate-x-1">
