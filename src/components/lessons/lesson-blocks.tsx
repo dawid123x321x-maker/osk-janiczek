@@ -9,36 +9,68 @@ export function LawChips({ law }: { law: LawRef[] }) {
   return (
     <ul className="mt-3 flex flex-wrap gap-2">
       {law.map((l) => (
-        <li key={l.href + l.label}>
-          <Link
-            href={l.href}
-            className="inline-flex items-center rounded-full bg-navy-100/60 px-3 py-1.5 text-[13px] font-semibold text-navy-800 hover:bg-navy-100"
-          >
-            {l.label} →
-          </Link>
+        <li key={l.label}>
+          {l.href ? (
+            <Link
+              href={l.href}
+              className="inline-flex items-center rounded-full bg-navy-100/60 px-3 py-1.5 text-[13px] font-semibold text-navy-800 hover:bg-navy-100"
+            >
+              {l.label} →
+            </Link>
+          ) : (
+            <span className="inline-flex items-center rounded-full px-3 py-1.5 text-[13px] font-semibold text-slate-600 ring-1 ring-navy-900/10">
+              {l.label}
+            </span>
+          )}
         </li>
       ))}
     </ul>
   );
 }
 
-function Legend({ priority, tram }: { priority: boolean; tram: boolean }) {
+function Legend({
+  priority,
+  tram,
+  walker,
+  officer,
+  order,
+}: {
+  order: boolean;
+  priority: boolean;
+  tram: boolean;
+  walker: boolean;
+  officer: boolean;
+}) {
   return (
     <ul className="flex flex-wrap gap-x-4 gap-y-1 text-[12px] text-slate-600">
       <li className="flex items-center gap-1.5">
         <span className="h-3.5 w-2.5 rounded-[3px] bg-gold-500 ring-1 ring-navy-950" />
         Ty
       </li>
-      <li className="flex items-center gap-1.5">
-        <span className="grid size-4 place-items-center rounded-full bg-navy-950 text-[9px] font-extrabold text-white">
-          1
-        </span>
-        kolejność przejazdu
-      </li>
+      {order && (
+        <li className="flex items-center gap-1.5">
+          <span className="grid size-4 place-items-center rounded-full bg-navy-950 text-[9px] font-extrabold text-white">
+            1
+          </span>
+          kolejność przejazdu
+        </li>
+      )}
       {priority && (
         <li className="flex items-center gap-1.5">
           <span className="h-2 w-5 rounded-full bg-gold-500/60" />
           droga z pierwszeństwem
+        </li>
+      )}
+      {walker && (
+        <li className="flex items-center gap-1.5">
+          <span className="size-3 rounded-full bg-[#0e7c66]" />
+          pieszy
+        </li>
+      )}
+      {officer && (
+        <li className="flex items-center gap-1.5">
+          <span className="h-1.5 w-3.5 rounded-full bg-[#1d3f8f]" />
+          kierujący ruchem (ramiona)
         </li>
       )}
       {tram && (
@@ -67,6 +99,12 @@ function DiagramFigure({ b, id }: { b: Diagram; id: string }) {
         <Legend
           priority={Boolean(b.diagram.priority?.length)}
           tram={b.diagram.vehicles.some((v) => v.kind === "tram")}
+          walker={Boolean(b.diagram.walkers?.length)}
+          officer={Boolean(b.diagram.officer)}
+          order={
+            b.diagram.vehicles.some((v) => v.order) ||
+            Boolean(b.diagram.walkers?.some((w) => w.order))
+          }
         />
       </figcaption>
     </figure>

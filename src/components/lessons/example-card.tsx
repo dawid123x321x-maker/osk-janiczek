@@ -143,13 +143,19 @@ export function ExampleCard({
             {law.length > 0 && (
               <ul className="mt-3 flex flex-wrap gap-2">
                 {law.map((l) => (
-                  <li key={l.href}>
-                    <Link
-                      href={l.href}
-                      className="inline-flex items-center rounded-full bg-white px-3 py-1.5 text-[13px] font-semibold text-navy-800 ring-1 ring-navy-900/15 hover:ring-navy-900/35"
-                    >
-                      {l.label} →
-                    </Link>
+                  <li key={l.label}>
+                    {l.href ? (
+                      <Link
+                        href={l.href}
+                        className="inline-flex items-center rounded-full bg-white px-3 py-1.5 text-[13px] font-semibold text-navy-800 ring-1 ring-navy-900/15 hover:ring-navy-900/35"
+                      >
+                        {l.label} →
+                      </Link>
+                    ) : (
+                      <span className="inline-flex items-center rounded-full px-3 py-1.5 text-[13px] font-semibold text-slate-600 ring-1 ring-navy-900/15">
+                        {l.label}
+                      </span>
+                    )}
                   </li>
                 ))}
               </ul>

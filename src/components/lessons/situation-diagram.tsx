@@ -2,6 +2,9 @@ import type {
   Approach,
   Diagram,
   DiagramVehicle,
+  DiagramWalker,
+  RoadSpot,
+  Signal,
 } from "@/lib/learn/lesson-types";
 
 /*
@@ -79,7 +82,40 @@ function ringPath(deg: number, through: boolean) {
   return `M${pt(from)} A${RING} ${RING} 0 ${large} 0 ${pt(to)} L${C + LANE} 30`;
 }
 
-function Car({ you, tram }: { you?: boolean; tram?: boolean }) {
+const BLINK = "#ff8a00";
+
+function Blinkers({ side, half }: { side?: "left" | "right"; half: number }) {
+  if (!side) return null;
+  const x = side === "left" ? -11 : 11;
+  return (
+    <g fill={BLINK} stroke="#ffffff" strokeWidth={1}>
+      <circle cx={x} cy={-half + 3} r={3.6} />
+      <circle cx={x} cy={half - 3} r={3.6} />
+    </g>
+  );
+}
+
+function Car({
+  you,
+  tram,
+  truck,
+  blink,
+}: {
+  you?: boolean;
+  tram?: boolean;
+  truck?: boolean;
+  blink?: "left" | "right";
+}) {
+  if (truck) {
+    return (
+      <g>
+        <rect x={-12} y={-34} width={24} height={14} rx={4} fill="#ffffff" stroke={NAVY} strokeWidth={1.5} />
+        <rect x={-9} y={-30} width={18} height={6} rx={2} fill={NAVY} opacity={0.85} />
+        <rect x={-13} y={-18} width={26} height={52} rx={3} fill="#d9dee7" stroke={NAVY} strokeWidth={1.5} />
+        <Blinkers side={blink} half={34} />
+      </g>
+    );
+  }
   if (tram) {
     return (
       <g>
@@ -103,6 +139,7 @@ function Car({ you, tram }: { you?: boolean; tram?: boolean }) {
       />
       <rect x={-7} y={-10} width={14} height={7} rx={2} fill={NAVY} opacity={0.85} />
       <rect x={-7} y={8} width={14} height={4} rx={1.5} fill={NAVY} opacity={0.5} />
+      <Blinkers side={blink} half={17} />
     </g>
   );
 }
@@ -140,6 +177,199 @@ function Arrow({ d, you, id }: { d: string; you?: boolean; id: string }) {
   );
 }
 
+
+const isRing = (a: DiagramVehicle["at"]): a is { ring: number } =>
+  typeof a === "object" && "ring" in a;
+const isArm = (a: DiagramVehicle["at"]): a is Approach => typeof a === "string";
+
+const LAMP: Record<"red" | "yellow" | "green", string> = {
+  red: "#e5322d",
+  yellow: "#f6b400",
+  green: "#1fb35a",
+};
+
+/** Signal head S-1 (and a lit green arrow S-2 beside it), drawn upright. */
+function Lights({
+  at,
+  signal,
+  arrow,
+}: {
+  at: [number, number];
+  signal: Signal;
+  arrow?: "left" | "right";
+}) {
+  const lit = (c: "red" | "yellow" | "green") =>
+    signal === c ||
+    (signal === "redyellow" && (c === "red" || c === "yellow"));
+  return (
+    <g transform={`translate(${pt(at)})`}>
+      <rect x={-9} y={-23} width={18} height={46} rx={5} fill={NAVY} stroke="#ffffff" strokeWidth={1.5} />
+      {(["red", "yellow", "green"] as const).map((c, k) => (
+        <circle
+          key={c}
+          cx={0}
+          cy={-13 + k * 13}
+          r={5}
+          fill={lit(c) ? LAMP[c] : "#2c3850"}
+        />
+      ))}
+      {arrow && (
+        <g transform="translate(17 10)">
+          <rect x={-8} y={-8} width={16} height={16} rx={4} fill={NAVY} stroke="#ffffff" strokeWidth={1.5} />
+          <path
+            d={arrow === "right" ? "M-4 0 H3 M0 -3.5 L3.5 0 L0 3.5" : "M4 0 H-3 M0 -3.5 L-3.5 0 L0 3.5"}
+            stroke={LAMP.green}
+            strokeWidth={2.4}
+            fill="none"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </g>
+      )}
+    </g>
+  );
+}
+
+/** Person directing traffic seen from above: the shoulder line points to the arms that may go. */
+function Officer({ open }: { open: "NS" | "WE" }) {
+  return (
+    <g transform={`translate(${C} ${C}) rotate(${open === "NS" ? 90 : 0})`}>
+      <circle r={17} fill="#ffffff" opacity={0.9} />
+      <rect x={-12} y={-5} width={24} height={10} rx={5} fill="#1d3f8f" />
+      <circle r={5.5} fill="#f4f6fa" stroke={NAVY} strokeWidth={1.5} />
+    </g>
+  );
+}
+
+function Walker({ at, order }: { at: [number, number]; order?: number }) {
+  return (
+    <g transform={`translate(${pt(at)})`}>
+      <circle r={9} fill="#0e7c66" stroke="#ffffff" strokeWidth={2} />
+      <circle cy={-1.5} r={3} fill="#ffffff" />
+      <path d="M-4 5 Q0 0 4 5" stroke="#ffffff" strokeWidth={2} fill="none" strokeLinecap="round" />
+      {order && <Badge at={[14, -12]} n={order} />}
+    </g>
+  );
+}
+
+function Zebra({ x0, x1, y0, y1 }: { x0: number; x1: number; y0: number; y1: number }) {
+  const stripes = [];
+  for (let x = x0 + 3; x < x1 - 4; x += 9) {
+    stripes.push(<rect key={x} x={x} y={y0} width={5} height={y1 - y0} fill="#ffffff" opacity={0.9} />);
+  }
+  return <g>{stripes}</g>;
+}
+
+const CROSS_Y0 = C + HALF + 8;
+const CROSS_Y1 = C + HALF + 24;
+
+function walkerPoint(w: DiagramWalker): [number, number] {
+  if (typeof w.at === "object") return [w.at.x, w.at.y];
+  return rot([C + (w.offset ?? 0) * LANE, (CROSS_Y0 + CROSS_Y1) / 2], ANGLE[w.at]);
+}
+
+/** A straight stretch of road seen from above, for overtaking and crossings outside junctions. */
+function RoadDiagram({ diagram, id, label }: { diagram: Diagram; id: string; label: string }) {
+  const lanes = diagram.lanes ?? ["down", "up"];
+  const W = 36;
+  const left = C - (lanes.length * W) / 2;
+  const laneX = (i: number) => left + W / 2 + i * W;
+  const pathFor = (v: DiagramVehicle, spot: RoadSpot) => {
+    const up = lanes[spot.lane] === "up";
+    const x = laneX(spot.lane);
+    const y = spot.y + (up ? -22 : 22);
+    if (v.move === "overtake" || v.move === "overtake-right") {
+      const xl = laneX(spot.lane + (v.move === "overtake" ? -1 : 1));
+      return `M${x} ${y} C${x} ${y - 30} ${xl} ${y - 40} ${xl} ${y - 70} L${xl} ${y - 150} C${xl} ${y - 180} ${x} ${y - 190} ${x} ${y - 220}`;
+    }
+    if (v.move === "straight") return `M${x} ${y} L${x} ${up ? Math.max(24, y - 200) : Math.min(296, y + 200)}`;
+    return null;
+  };
+
+  return (
+    <svg viewBox="0 0 320 320" role="img" aria-label={label} className="h-auto w-full">
+      <Markers id={id} />
+      <rect width={320} height={320} rx={18} fill="#e7ebe1" />
+      <rect x={left} y={0} width={lanes.length * W} height={320} fill={ASPHALT} />
+      {[left + 3, left + lanes.length * W - 3].map((x) => (
+        <line key={x} x1={x} y1={0} x2={x} y2={320} stroke="#ffffff" strokeWidth={1.5} opacity={0.7} />
+      ))}
+      {lanes.slice(1).map((dir, i) => {
+        const x = left + (i + 1) * W;
+        const axis = dir !== lanes[i];
+        if (axis && diagram.solidAxis) {
+          return (
+            <g key={x}>
+              <line x1={x - 2.5} y1={0} x2={x - 2.5} y2={320} stroke="#ffffff" strokeWidth={2} />
+              <line x1={x + 2.5} y1={0} x2={x + 2.5} y2={320} stroke="#ffffff" strokeWidth={2} />
+            </g>
+          );
+        }
+        return (
+          <line
+            key={x}
+            x1={x}
+            y1={0}
+            x2={x}
+            y2={320}
+            stroke="#ffffff"
+            strokeWidth={2}
+            strokeDasharray={axis ? "16 10" : "10 14"}
+            opacity={0.85}
+          />
+        );
+      })}
+      {diagram.crossingY !== undefined && (
+        <Zebra x0={left} x1={left + lanes.length * W} y0={diagram.crossingY - 9} y1={diagram.crossingY + 9} />
+      )}
+      {diagram.vehicles.map((v, i) => {
+        if (typeof v.at !== "object" || !("lane" in v.at)) return null;
+        const d = pathFor(v, v.at);
+        return d ? <Arrow key={`a${i}`} d={d} you={v.you} id={id} /> : null;
+      })}
+      {diagram.vehicles.map((v, i) => {
+        if (typeof v.at !== "object" || !("lane" in v.at)) return null;
+        const up = lanes[v.at.lane] === "up";
+        return (
+          <g key={`v${i}`} transform={`translate(${laneX(v.at.lane)} ${v.at.y}) rotate(${up ? 0 : 180})`}>
+            <Car you={v.you} truck={v.kind === "truck"} blink={v.blink} />
+          </g>
+        );
+      })}
+      {diagram.walkers?.map((w, i) => (
+        <Walker key={`w${i}`} at={walkerPoint(w)} order={w.order} />
+      ))}
+      {diagram.vehicles.map((v, i) => {
+        if (!v.order || typeof v.at !== "object" || !("lane" in v.at)) return null;
+        const x = laneX(v.at.lane);
+        const side = v.at.lane === 0 ? -1 : 1;
+        return <Badge key={`b${i}`} at={[x + side * 26, v.at.y + 16]} n={v.order} you={v.you} />;
+      })}
+    </svg>
+  );
+}
+
+function Markers({ id }: { id: string }) {
+  return (
+    <defs>
+      {(["you", "other"] as const).map((k) => (
+        <marker
+          key={k}
+          id={`${id}-${k}`}
+          viewBox="0 0 10 10"
+          refX="6"
+          refY="5"
+          markerWidth={k === "you" ? 3.2 : 3.6}
+          markerHeight={k === "you" ? 3.2 : 3.6}
+          orient="auto-start-reverse"
+        >
+          <path d="M0 0 L10 5 L0 10 z" fill={k === "you" ? GOLD : "#ffffff"} />
+        </marker>
+      ))}
+    </defs>
+  );
+}
+
 export function SituationDiagram({
   diagram,
   id,
@@ -149,6 +379,7 @@ export function SituationDiagram({
   id: string;
   label: string;
 }) {
+  if (diagram.layout === "road") return <RoadDiagram diagram={diagram} id={id} label={label} />;
   const round = diagram.layout === "roundabout";
   const arms: Approach[] = ["S", "W", "N", "E"];
   const signGap = round ? 270 : 224;
@@ -160,22 +391,7 @@ export function SituationDiagram({
       aria-label={label}
       className="h-auto w-full"
     >
-      <defs>
-        {(["you", "other"] as const).map((k) => (
-          <marker
-            key={k}
-            id={`${id}-${k}`}
-            viewBox="0 0 10 10"
-            refX="6"
-            refY="5"
-            markerWidth={k === "you" ? 3.2 : 3.6}
-            markerHeight={k === "you" ? 3.2 : 3.6}
-            orient="auto-start-reverse"
-          >
-            <path d="M0 0 L10 5 L0 10 z" fill={k === "you" ? GOLD : "#ffffff"} />
-          </marker>
-        ))}
-      </defs>
+      <Markers id={id} />
 
       <rect width={320} height={320} rx={18} fill="#e7ebe1" />
 
@@ -234,6 +450,13 @@ export function SituationDiagram({
           )),
         )}
 
+      {/* zebra crossings */}
+      {diagram.crossings?.map((a) => (
+        <g key={`z${a}`} transform={`rotate(${ANGLE[a]} ${C} ${C})`}>
+          <Zebra x0={C - HALF} x1={C + HALF} y0={CROSS_Y0} y1={CROSS_Y1} />
+        </g>
+      ))}
+
       {/* road with priority, like the thick line on plates T-6 */}
       {diagram.priority && diagram.priority.length > 0 && (
         <path
@@ -275,10 +498,11 @@ export function SituationDiagram({
       {/* movement arrows */}
       {diagram.vehicles.map((v, i) => {
         let d: string | null = null;
-        if (typeof v.at === "object") {
+        if (isRing(v.at)) {
           d = ringPath(v.at.ring, Boolean(v.move));
           return <Arrow key={`a${i}`} d={d} you={v.you} id={id} />;
         }
+        if (!isArm(v.at)) return null;
         d = round ? (v.move ? entryPath() : null) : crossPath(v.move, v.kind === "tram");
         if (!d) return null;
         return (
@@ -290,19 +514,20 @@ export function SituationDiagram({
 
       {/* vehicles */}
       {diagram.vehicles.map((v, i) => {
-        if (typeof v.at === "object") {
+        if (isRing(v.at)) {
           const p = polar(v.at.ring);
           return (
             <g key={`v${i}`} transform={`translate(${pt(p)}) rotate(${v.at.ring})`}>
-              <Car you={v.you} />
+              <Car you={v.you} blink={v.blink} />
             </g>
           );
         }
+        if (!isArm(v.at)) return null;
         const tram = v.kind === "tram";
         const y = round ? 280 : tram ? 256 : 252;
         return (
           <g key={`v${i}`} transform={`rotate(${ANGLE[v.at]} ${C} ${C}) translate(${C + LANE} ${y})`}>
-            <Car you={v.you} tram={tram} />
+            <Car you={v.you} tram={tram} blink={v.blink} />
           </g>
         );
       })}
@@ -333,11 +558,25 @@ export function SituationDiagram({
         ));
       })}
 
+      {diagram.lights?.map((l) => (
+        <Lights
+          key={`s${l.at}`}
+          at={rot([C + HALF + 16, C + HALF + 30], ANGLE[l.at])}
+          signal={l.signal}
+          arrow={l.arrow}
+        />
+      ))}
+      {diagram.officer && <Officer open={diagram.officer.open} />}
+      {diagram.walkers?.map((w, i) => (
+        <Walker key={`w${i}`} at={walkerPoint(w)} order={w.order} />
+      ))}
+
       {/* order of passage */}
       {diagram.vehicles.map((v, i) => {
         if (!v.order) return null;
         let at: [number, number];
-        if (typeof v.at === "object") at = polar(v.at.ring, RING_OUT + 14);
+        if (isRing(v.at)) at = polar(v.at.ring, RING_OUT + 14);
+        else if (!isArm(v.at)) return null;
         else {
           const tram = v.kind === "tram";
           at = rot([C + LANE - 26, round ? 292 : tram ? 286 : 270], ANGLE[v.at]);
