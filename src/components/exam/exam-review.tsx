@@ -26,7 +26,7 @@ export function ExamReview({ questions, footer }: { questions: ReviewQuestion[];
   const grid = (from: number, to: number, title: string) => (
     <div>
       <p className="mb-2 text-[13px] font-medium text-slate-600">{title}</p>
-      <div className="grid grid-cols-10 gap-1.5 sm:gap-2">
+      <div className="grid max-w-[480px] grid-cols-10 gap-1.5 sm:gap-2">
         {questions.slice(from, to).map((x, i) => {
           const n = from + i;
           return (
