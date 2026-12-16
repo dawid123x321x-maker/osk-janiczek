@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "Gdzie zdaję egzamin państwowy?",
-    a: "Naszych kursantów przygotowujemy do egzaminu w WORD w Nowym Sączu, dlatego część jazd odbywa się właśnie tam. Termin rezerwujesz w WORD lub przez info-car.pl, a my pomożemy go wybrać.",
+    a: "Naszych kursantów przygotowujemy do egzaminu w WORD w Nowym Sączu, dlatego jazdy odbywają się właśnie tam. Termin rezerwujesz w WORD lub przez info-car.pl, a my pomożemy go wybrać.",
   },
   {
     q: "Ile kosztuje kurs i czy są raty?",
