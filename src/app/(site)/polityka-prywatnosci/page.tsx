@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { site } from "@/content/site";
 
-export const metadata: Metadata = { title: "Polityka prywatności" };
+export const metadata: Metadata = {
+  title: "Polityka prywatności",
+  description: `Jak ${site.shortName} przetwarza dane osobowe kursantów i osób zapisujących się na kurs: administrator, cele, okres przechowywania i Twoje prawa.`,
+};
 
 // DRAFT: to be reviewed by the owner before launch (contact e-mail, processors, retention).
 export default function PrivacyPage() {

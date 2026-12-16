@@ -45,7 +45,7 @@ export function SiteFooter() {
         </FooterCol>
       </div>
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-[1240px] flex-col gap-2 px-5 py-6 text-xs text-white/45 sm:flex-row sm:justify-between sm:px-8">
+        <div className="mx-auto flex max-w-[1240px] flex-col gap-2 px-5 py-6 text-xs text-white/60 sm:flex-row sm:justify-between sm:px-8">
           <p>
             © {year} {site.shortName}
           </p>
@@ -60,7 +60,7 @@ function FooterCol({ title, children }: { title: string; children: React.ReactNo
   return (
     <div>
       <p className="text-[15px] font-semibold text-white">{title}</p>
-      <ul className="mt-5 space-y-3 text-sm">{children}</ul>
+      <ul className="mt-5 space-y-1 text-sm">{children}</ul>
     </div>
   );
 }
@@ -69,11 +69,11 @@ function FooterLink({ href, external, children }: { href: string; external?: boo
   return (
     <li>
       {external ? (
-        <a href={href} target="_blank" rel="noreferrer" className="transition hover:text-white">
+        <a href={href} target="_blank" rel="noreferrer" className="inline-block py-1.5 transition hover:text-white">
           {children}
         </a>
       ) : (
-        <Link href={href} className="transition hover:text-white">
+        <Link href={href} className="inline-block py-1.5 transition hover:text-white">
           {children}
         </Link>
       )}

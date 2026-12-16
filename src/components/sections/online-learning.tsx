@@ -13,11 +13,11 @@ const features = [
   },
   {
     title: "Twoje błędy wracają",
-    text: "Pytania, na które odpowiadasz źle, pojawiają się częściej, aż je opanujesz.",
+    text: "Możesz powtarzać tylko te pytania, na które odpowiedziałeś źle, aż je opanujesz.",
   },
   {
     title: "Postępy i gotowość",
-    text: "Widzisz, ile już umiesz i czy jesteś gotowy na egzamin. Instruktor też to widzi i wie, nad czym popracować.",
+    text: "Widzisz, ile już umiesz i czy jesteś gotowy na egzamin. Ośrodek też widzi Twoje postępy i wie, nad czym popracować.",
   },
 ];
 
