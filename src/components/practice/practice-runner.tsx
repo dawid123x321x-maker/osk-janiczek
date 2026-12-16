@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState, useTransition } from "react";
+import { useState, useTransition, type ReactNode } from "react";
 import { answerPractice } from "@/app/actions/practice";
 import type { Choice, ExamQuestion } from "@/lib/exam/types";
 import type { LearnLink } from "@/lib/learn/links";
@@ -18,15 +18,20 @@ type Done = {
 
 const label = (c: Choice) => (c === "T" ? "Tak" : c === "N" ? "Nie" : c);
 
-/** Practice by section: answer, see the correct answer at once, move on. No timer. */
+/**
+ * Practice by section: answer, see the correct answer at once, move on. No timer.
+ * With `finish` (lesson mini-test) the end screen shows those actions instead of the section ones.
+ */
 export function PracticeRunner({
   questions,
   sectionId,
   sectionName,
+  finish,
 }: {
   questions: ExamQuestion[];
   sectionId: string;
   sectionName: string;
+  finish?: ReactNode;
 }) {
   const [idx, setIdx] = useState(0);
   const [results, setResults] = useState<(Done | null)[]>(() =>
@@ -88,7 +93,7 @@ export function PracticeRunner({
         {track}
         <div className="rounded-3xl bg-navy-950 p-6 text-white sm:p-8">
           <p className="text-[14px] font-semibold tracking-wide text-gold-400 uppercase">
-            Seria zakończona
+            {finish ? "Test zakończony" : "Seria zakończona"}
           </p>
           <p className="mt-2 font-display text-[44px] leading-none font-extrabold tabular">
             {good}
@@ -97,33 +102,37 @@ export function PracticeRunner({
           <p className="mt-3 text-[16px] text-white/80">
             {wrong === 0
               ? "Bez błędu. Te pytania masz opanowane."
-              : `Błędne odpowiedzi: ${wrong}. Wrócą w trybie „Powtórz błędne”.`}
+              : finish
+                ? `Błędne odpowiedzi: ${wrong}. Wrócą w teście z działu, w trybie „Powtórz błędne”.`
+                : `Błędne odpowiedzi: ${wrong}. Wrócą w trybie „Powtórz błędne”.`}
           </p>
         </div>
-        <div className="flex flex-col gap-3 sm:flex-row">
-          <button
-            type="button"
-            onClick={() => go("wszystkie")}
-            className="flex h-13 items-center justify-center rounded-full bg-gold-500 px-7 text-[16px] font-bold text-navy-950 hover:bg-gold-400"
-          >
-            Kolejna seria
-          </button>
-          {wrong > 0 && (
+        {finish ?? (
+          <div className="flex flex-col gap-3 sm:flex-row">
             <button
               type="button"
-              onClick={() => go("bledne")}
-              className="flex h-13 items-center justify-center rounded-full bg-white px-7 text-[16px] font-bold text-navy-950 ring-1 ring-navy-900/15 hover:ring-navy-900/35"
+              onClick={() => go("wszystkie")}
+              className="flex h-13 items-center justify-center rounded-full bg-gold-500 px-7 text-[16px] font-bold text-navy-950 hover:bg-gold-400"
             >
-              Powtórz błędne
+              Kolejna seria
             </button>
-          )}
-          <Link
-            href="/panel/nauka/dzialy"
-            className="flex h-13 items-center justify-center rounded-full px-7 text-[16px] font-semibold text-navy-800 hover:underline"
-          >
-            Wszystkie działy
-          </Link>
-        </div>
+            {wrong > 0 && (
+              <button
+                type="button"
+                onClick={() => go("bledne")}
+                className="flex h-13 items-center justify-center rounded-full bg-white px-7 text-[16px] font-bold text-navy-950 ring-1 ring-navy-900/15 hover:ring-navy-900/35"
+              >
+                Powtórz błędne
+              </button>
+            )}
+            <Link
+              href="/panel/nauka/dzialy"
+              className="flex h-13 items-center justify-center rounded-full px-7 text-[16px] font-semibold text-navy-800 hover:underline"
+            >
+              Wszystkie działy
+            </Link>
+          </div>
+        )}
       </section>
     );
   }

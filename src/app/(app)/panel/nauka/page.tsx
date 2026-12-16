@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PageTitle } from "@/components/app/page-title";
 import { SignImage } from "@/components/learn/sign-image";
 import { FINES } from "@/lib/learn/fines";
+import { LESSONS } from "@/lib/learn/lessons";
 import { POINTS } from "@/lib/learn/points";
 import { SECTIONS } from "@/lib/learn/sections";
 import { SIGNS } from "@/lib/learn/signs";
@@ -40,6 +41,27 @@ export default function LearnPage() {
           </span>
         </span>
         <span className="ml-auto hidden text-[22px] text-gold-400 transition group-hover:translate-x-1 sm:block">
+          →
+        </span>
+      </Link>
+
+      <Link
+        href="/panel/nauka/lekcje"
+        className="group flex items-center gap-5 rounded-3xl bg-white p-5 ring-1 ring-navy-900/10 transition hover:ring-navy-900/30 sm:p-7"
+      >
+        <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-gold-500 font-display text-[15px] font-extrabold text-navy-950 sm:size-14">
+          {LESSONS.length}
+        </span>
+        <span className="min-w-0">
+          <span className="block font-display text-[22px] font-extrabold text-navy-950">
+            Kurs teorii
+          </span>
+          <span className="mt-1 block text-[15px] text-slate-600">
+            Cały program teorii kategorii B: znaki, pierwszeństwo, manewry,
+            pierwsza pomoc i więcej, ze schematami i filmami z egzaminu
+          </span>
+        </span>
+        <span className="ml-auto hidden text-[22px] text-navy-700 transition group-hover:translate-x-1 sm:block">
           →
         </span>
       </Link>
