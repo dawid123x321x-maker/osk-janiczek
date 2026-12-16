@@ -10,6 +10,7 @@ const items = [
   { href: "/admin/kursanci", label: "Kursanci" },
   { href: "/admin/oferta", label: "Cennik i oferta" },
   { href: "/admin/ogloszenia", label: "Ogłoszenia" },
+  { href: "/admin/baza-pytan", label: "Baza pytań" },
 ];
 
 export function AdminNav() {
