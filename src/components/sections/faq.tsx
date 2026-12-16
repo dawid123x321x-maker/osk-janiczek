@@ -1,4 +1,5 @@
 import { PlusIcon } from "@/components/icons";
+import { formatPln, getOffer, type Offer } from "@/lib/offer";
 import { SectionHeading } from "./section-heading";
 
 const faqs = [
@@ -26,19 +27,28 @@ const faqs = [
     q: "Gdzie zdaję egzamin państwowy?",
     a: "Naszych kursantów przygotowujemy do egzaminu w WORD w Nowym Sączu, dlatego jazdy odbywają się właśnie tam. Termin rezerwujesz w WORD lub przez info-car.pl, a my pomożemy go wybrać.",
   },
-  {
-    q: "Ile kosztuje kurs i czy są raty?",
-    a: "Aktualny cennik podajemy telefonicznie. Kurs można opłacić w ratach. Do każdego kursu dokładamy 2 godziny jazdy gratis. Zadzwoń lub wyślij zgłoszenie, a oddzwonimy.",
-  },
 ];
 
-export function Faq() {
+function priceFaq(offer: Offer) {
+  const price =
+    offer.pricePln === null
+      ? "Aktualny cennik podajemy telefonicznie."
+      : `Kurs kat. B kosztuje ${formatPln(offer.pricePln)}.${offer.priceNote ? ` ${offer.priceNote}` : ""}`;
+  const instalments = offer.instalments ? " Kurs można opłacić w ratach." : "";
+  return {
+    q: offer.instalments ? "Ile kosztuje kurs i czy są raty?" : "Ile kosztuje kurs?",
+    a: `${price}${instalments} Do każdego kursu dokładamy 2 godziny jazdy gratis. Zadzwoń lub wyślij zgłoszenie, a oddzwonimy.`,
+  };
+}
+
+export async function Faq() {
+  const items = [...faqs, priceFaq(await getOffer())];
   return (
     <section id="faq" className="bg-paper py-20 sm:py-28">
       <div className="mx-auto grid max-w-[1240px] gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_1.5fr] lg:gap-24">
         <SectionHeading title="Pytania przed zapisem" lead="Nie ma tu Twojego pytania? Zadzwoń." />
         <div className="divide-y divide-navy-900/10 border-y border-navy-900/10">
-          {faqs.map((f) => (
+          {items.map((f) => (
             <details key={f.q} className="group py-1">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left [&::-webkit-details-marker]:hidden">
                 <span className="font-display text-[17px] font-bold text-navy-950 sm:text-lg">{f.q}</span>

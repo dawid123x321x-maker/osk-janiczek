@@ -10,10 +10,14 @@ npm run dev                  # http://localhost:3000
 ```
 
 ## Struktura
-- `src/app/(site)/` – strona publiczna: start, `/zapisy`, `/polityka-prywatnosci`, `/logowanie` (panel kursanta w etapie 2)
+- `src/app/(site)/` – strona publiczna: start, `/zapisy`, `/polityka-prywatnosci`, `/logowanie`
+- `src/app/(app)/admin/` – panel administratora: zgłoszenia, kursanci (przełącznik dostępu), cennik i oferta, ogłoszenia
+- `src/app/(app)/panel/` – panel kursanta
+- `src/app/actions/` – akcje serwera (zapis zgłoszenia, logowanie, akcje admina)
+- `src/lib/auth.ts` – odczyt zalogowanego użytkownika i sprawdzanie roli (`requireUser`, `requireAdmin`)
 - `src/components/enroll/` – formularz „Zapisz się na kurs” (3 kroki, panel z boku / od dołu na telefonie)
 - `src/app/actions/enroll.ts` – zapis zgłoszenia do Supabase (tabela `enrollments`, RLS)
-- `src/content/site.ts` – dane firmy w jednym miejscu (pola `VERIFY` do potwierdzenia u właściciela)
+- `src/content/site.ts` – dane firmy w jednym miejscu
 - `supabase/migrations/` – schemat bazy z RLS
 - `public/brand/` – logo i paleta z oryginalnego logo OSK
 
@@ -25,4 +29,9 @@ npm run dev                  # http://localhost:3000
 
 ## Publikacja
 - Hosting: Vercel (projekt `osk-janiczek`), automatyczny podgląd dla każdej gałęzi i PR, produkcja z `main`.
-- Zmienne środowiskowe w Vercelu: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` (klucz publishable).
+- Zmienne środowiskowe w Vercelu: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` (klucz publishable), `SUPABASE_SECRET_KEY` (klucz secret, tylko serwer: zakładanie kont i reset haseł). Po zmianie zmiennych potrzebne jest nowe wdrożenie.
+
+## Konta i role
+- Publiczna rejestracja w Supabase jest wyłączona. Konta kursantów zakłada admin w panelu (`/admin/kursanci/nowy`), system generuje hasło tymczasowe, kursant zmienia je przy pierwszym logowaniu.
+- Nowy administrator: konto w Supabase (Authentication, Users, Create new user), potem w SQL Editor: `insert into public.profiles (id, role, email, first_name) select id, 'admin', email, 'Imię' from auth.users where email = '...' on conflict (id) do update set role = 'admin', is_active = true;`
+- Wyłączenie dostępu (`is_active = false`) odbiera wszystkie uprawnienia w RLS i blokuje logowanie.

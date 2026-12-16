@@ -16,7 +16,7 @@ export const site = {
     city: "Żegocina",
     region: "pow. bocheński, woj. małopolskie",
   },
-  geo: { lat: 49.80125, lng: 20.41697 },
+  geo: { lat: 49.80823, lng: 20.41781 },
   nip: "868-10-81-675",
   regon: "850475305",
   facebook: "https://www.facebook.com/783207881831432",
