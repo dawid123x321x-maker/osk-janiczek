@@ -10246,5 +10246,425 @@
   "source": "rozporządzenie w sprawie warunków technicznych pojazdów oraz zakresu ich niezbędnego wyposażenia",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 6432,
+  "explanation": "Odpowiedź B. Bez zapiętych pasów kierowca przy wypadku uderza w kierownicę, szybę lub wypada z auta, więc jego obrażenia są znacznie poważniejsze.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6434,
+  "explanation": "Odpowiedź A. Gdy po uruchomieniu silnika wciśnięty pedał hamulca lekko opada, oznacza to, że działa wspomaganie układu hamulcowego.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6436,
+  "explanation": "Odpowiedź A. Nadmierny luz na kierownicy najczęściej wynika ze zużycia przegubów, czyli końcówek drążków kierowniczych.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6437,
+  "explanation": "Odpowiedź B. Ściąganie auta w jedną stronę przy jeździe na wprost najczęściej powoduje nieprawidłowa zbieżność kół. Za niskie ciśnienie w prawej oponie ściągałoby w prawo, nie w lewo.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6440,
+  "explanation": "Odpowiedź C. Niewyważone koła drgają podczas jazdy, przez co bieżnik opon zużywa się nierównomiernie.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6447,
+  "explanation": "Odpowiedź C. Zużyte pióra wycieraczek źle zbierają wodę z szyby, więc w deszczu gorzej widzisz drogę.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6449,
+  "explanation": "Odpowiedź B. Nieszczelny układ wydechowy powoduje głośniejszą pracę auta, czyli większy hałas.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 6452,
+  "explanation": "Odpowiedź B. Apteczka nie należy do obowiązkowego wyposażenia samochodu osobowego. Obowiązkowe są gaśnica i trójkąt ostrzegawczy. Apteczkę warto jednak mieć.",
+  "source": "rozporządzenie w sprawie warunków technicznych pojazdów oraz zakresu ich niezbędnego wyposażenia",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7131,
+  "explanation": "Tak. Zabezpieczając miejsce wypadku, sprawdzasz, czy w aucie sprawcy zaciągnięto hamulec i wyłączono silnik. Chroni to poszkodowanych i ratujących przed stoczeniem się auta lub pożarem.",
+  "source": "zasady pierwszej pomocy",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7166,
+  "explanation": "Tak. Znak D-7 oznacza drogę ekspresową. Postój pojazdu po awarii na takiej drodze sygnalizujesz trójkątem 100 m za pojazdem i światłami awaryjnymi.",
+  "source": "art. 50 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7167,
+  "explanation": "Tak. Na drodze ekspresowej postój pojazdu po awarii sygnalizujesz w każdym przypadku i przez cały czas postoju.",
+  "source": "art. 50 ust. 1 pkt 1 i ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7433,
+  "explanation": "Nie. Na autostradzie trójkąt ostrzegawczy umieszcza się 100 m za pojazdem, a nie 50–70 m.",
+  "source": "art. 50 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7441,
+  "explanation": "Odpowiedź C. Z obowiązku zapinania pasów zwolniona jest kobieta w widocznej ciąży. Pasażerowie z tyłu i osoby jedzące muszą mieć zapięte pasy.",
+  "source": "art. 39 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7444,
+  "explanation": "Tak. Ruchem kieruje policjant, a jego polecenia mają pierwszeństwo przed znakami drogowymi, także przed linią z trójkątów. Gdy daje Ci sygnał do jazdy, wjeżdżasz bez zatrzymania.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sygnał policjanta."
+ },
+ {
+  "id": 7517,
+  "explanation": "Odpowiedź C. Niebieska lampka z symbolem reflektora i poziomymi promieniami oznacza włączone światła drogowe.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7709,
+  "explanation": "Odpowiedź C. W dobrze ustawionym lusterku zewnętrznym widzisz fragment boku swojego auta i drogę za nim po tej stronie. Bok auta pomaga ocenić odległości.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 7823,
+  "explanation": "Odpowiedź C. Przed jazdą usuwasz śnieg ze wszystkich szyb, lusterek, maski i dachu. Śnieg z dachu może zsunąć się na szybę albo spaść na auto za Tobą, a pojazd musi zapewniać kierowcy dostateczne pole widzenia.",
+  "source": "art. 66 ust. 1 pkt 1 i 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8448,
+  "explanation": "Nie. Linia z trójkątów to linia warunkowego zatrzymania. Zatrzymujesz się tylko wtedy, gdy musisz ustąpić pierwszeństwa pojazdom na drodze z pierwszeństwem.",
+  "source": "§ 89 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8935,
+  "explanation": "Odpowiedź B. Przetarta, przewężona lub naderwana taśma może pęknąć przy zderzeniu. Takie pasy trzeba wymienić na nowe.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8939,
+  "explanation": "Odpowiedź A. Zagłówek chroni kręgosłup szyjny przed urazem, gdy głowa odchyla się do tyłu przy uderzeniu.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8972,
+  "explanation": "Odpowiedź B. Na czas postrzegania i reakcji wpływają m.in. widoczność i złożoność sytuacji na drodze. Stan opon i masa auta wpływają na drogę hamowania, a nie na czas reakcji.",
+  "source": "psychofizyka kierowcy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8993,
+  "explanation": "Odpowiedź C. Układ ABS zapobiega blokowaniu kół podczas hamowania, dzięki czemu zachowujesz sterowność.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9087,
+  "explanation": "Odpowiedź B. Gdy kontrolka pokazuje złe ciśnienie oleju, zatrzymaj się, sprawdź poziom oleju i w razie potrzeby uzupełnij go olejem zalecanym przez producenta.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9105,
+  "explanation": "Odpowiedź B. Czerwona kontrolka ciśnienia oleju oznacza zagrożenie dla silnika. Trzeba natychmiast się zatrzymać i usunąć usterkę.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10032,
+  "explanation": "Tak. Po zatrzymaniu do kontroli zostań w aucie i trzymaj ręce na kierownicy, aby policjant je widział. To ułatwia bezpieczną kontrolę.",
+  "source": "zasady zachowania podczas kontroli drogowej, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10035,
+  "explanation": "Odpowiedź C. Kierującemu zabrania się oddalania od pojazdu, gdy silnik jest w ruchu.",
+  "source": "art. 60 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10040,
+  "explanation": "Odpowiedź B. Przepisy nie przewidują żadnej odległości, na jaką wolno odejść od pojazdu z pracującym silnikiem. Jest to zabronione.",
+  "source": "art. 60 ust. 2 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10048,
+  "explanation": "Odpowiedź B. Trójkąt ostrzegawczy służy do ostrzegania innych o pojeździe unieruchomionym na drodze, np. z powodu awarii.",
+  "source": "art. 50 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10050,
+  "explanation": "Odpowiedź B. ABS jest częścią układu hamulcowego. Zapobiega blokowaniu kół podczas hamowania.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10054,
+  "explanation": "Odpowiedź A. Gdy ABS nie działa, na śliskiej nawierzchni hamujesz pulsacyjnie, aby koła się nie zablokowały.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10062,
+  "explanation": "Odpowiedź B. Zużyte pióra wycieraczek źle zbierają wodę, więc w deszczu widzisz drogę gorzej.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10064,
+  "explanation": "Odpowiedź A. Na początku deszczu woda miesza się z kurzem i olejem na asfalcie, tworząc śliską warstwę. Później deszcz ją spłukuje.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10067,
+  "explanation": "Odpowiedź C. Holowany pojazd zasłania widok do tyłu, więc ogranicza pole widzenia kierowcy.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10072,
+  "explanation": "Odpowiedź C. Lusterko zewnętrzne ustawiasz tak, aby widzieć fragment boku auta i drogę za nim.",
+  "source": "obsługa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10075,
+  "explanation": "Odpowiedź C. Zakręt w lewo zaczynasz bliżej prawej krawędzi jezdni. Masz wtedy lepszy widok w głąb zakrętu i większy odstęp od aut z przeciwka. Linii podwójnej ciągłej nie wolno przekraczać ani najeżdżać.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10076,
+  "explanation": "Odpowiedź B. Hamowanie silnikiem, czyli jazda na biegu bez gazu, zmniejsza zużycie paliwa i hamulców.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10077,
+  "explanation": "Odpowiedź B. Ekonomiczna jazda to płynna jazda bez gwałtownych przyspieszeń i hamowań.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10079,
+  "explanation": "Odpowiedź A. Z grząskiego śniegu najłatwiej wyjechać, kilka razy cofając i ruszając do przodu, tak aby auto się rozkołysało. Duże obroty i gwałtowne puszczanie sprzęgła powodują buksowanie kół.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10084,
+  "explanation": "Odpowiedź B. Długość zespołu dwóch pojazdów nie może przekraczać 18,75 m.",
+  "source": "art. 62 ust. 4a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10085,
+  "explanation": "Odpowiedź A. Ładunek musi być zabezpieczony przed zmianą położenia, bez względu na prędkość jazdy.",
+  "source": "art. 61 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10086,
+  "explanation": "Odpowiedź C. Ładunek umieszcza się tak, aby nie naruszał stateczności pojazdu i nie zasłaniał świateł. Musi być też zabezpieczony przed zmianą położenia.",
+  "source": "art. 61 ust. 2 i 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10098,
+  "explanation": "Odpowiedź C. Szybko migający kierunkowskaz najczęściej oznacza przepaloną żarówkę kierunkowskazu.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10099,
+  "explanation": "Odpowiedź B. Gdy przewód hamulcowy pęknie, płyn wycieka, a pedał hamulca wchodzi prawie bez oporu.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10100,
+  "explanation": "Odpowiedź A. Za obroty rozruchowe odpowiada rozrusznik. Gdy jest niesprawny, silnik nie osiągnie obrotów potrzebnych do uruchomienia.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10101,
+  "explanation": "Odpowiedź A. Ściąganie auta w lewo może wynikać z nieprawidłowej zbieżności kół przednich.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10104,
+  "explanation": "Odpowiedź C. Odkształcenia na boku opony oznaczają uszkodzenie jej konstrukcji. Takiej opony nie da się naprawić i trzeba ją wymienić.",
+  "source": "budowa pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10699,
+  "explanation": "Tak. Kierujący zespołem nr 1 jedzie prawym pasem i zjechał maksymalnie w prawo. Tak powstaje korytarz życia dla pojazdu uprzywilejowanego.",
+  "source": "art. 9 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10707,
+  "explanation": "Nie. W korku pojazdy z lewego pasa zjeżdżają w lewo, a pozostałe w prawo, tworząc korytarz życia. Zespół zatrzymany na środku jezdni blokuje przejazd straży pożarnej.",
+  "source": "art. 9 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11309,
+  "explanation": "Odpowiedź B. Śnieg i lód zmniejszają przyczepność opon do jezdni, a droga hamowania się wydłuża.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11310,
+  "explanation": "Odpowiedź A. Na zaśnieżonej lub oblodzonej jezdni przyczepność jest mała, więc ryzyko poślizgu rośnie.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11314,
+  "explanation": "Odpowiedź A. Na lodzie nagłe, mocne hamowanie łatwo blokuje koła i wywołuje poślizg.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11315,
+  "explanation": "Odpowiedź B. Na lodzie nagłe przyspieszenie powoduje buksowanie kół napędowych i może wywołać poślizg.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11316,
+  "explanation": "Odpowiedź C. Gwałtowny ruch kierownicą na lodzie może zerwać przyczepność kół i wywołać poślizg.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11317,
+  "explanation": "Odpowiedź A. Zbyt duża prędkość, zwłaszcza na zakręcie, przy małej przyczepności łatwo prowadzi do poślizgu.",
+  "source": "technika jazdy, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11508,
+  "explanation": "Tak. Ozdoby zawieszone przy lusterku zasłaniają część drogi i ruszają się, odciągając uwagę od jazdy. Pojazd musi zapewniać kierowcy dostateczne pole widzenia.",
+  "source": "art. 66 ust. 1 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11509,
+  "explanation": "Tak. Przez zaśnieżone szyby i lusterka gorzej widzisz drogę, więc trudniej ocenić sytuację. Przed jazdą trzeba je oczyścić.",
+  "source": "art. 66 ust. 1 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13666,
+  "explanation": "Tak. Przed wyprzedzaniem musisz upewnić się, że możesz to zrobić bezpiecznie, m.in. czy nikt nie zaczął Cię wyprzedzać. Do tego służy spojrzenie w lewe lusterko.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 14108,
+  "explanation": "Tak. Na krzyżu św. Andrzeja przy przejeździe kolejowym jest naklejka z indywidualnym numerem przejazdu. Po podaniu go pod numer 112 operator wie dokładnie, gdzie jest przejazd, i może wstrzymać ruch pociągów.",
+  "source": "oznakowanie przejazdów kolejowych, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 599,
+  "explanation": "Nie. Przy znaku „stop” miejsce zatrzymania wyznacza linia ciągła, czyli linia bezwzględnego zatrzymania P-12. Linia przerywana nie pełni tej funkcji.",
+  "source": "§ 89 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, jaką rolę pełni linia przerywana."
+ },
+ {
+  "id": 1431,
+  "explanation": "Nie. To droga ekspresowa, a na niej zatrzymanie i postój są dozwolone tylko w miejscach wyznaczonych w tym celu. Przy awarii trzeba usunąć pojazd z jezdni i ostrzec innych.",
+  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, że na zdjęciu jest droga ekspresowa."
  }
 ]
