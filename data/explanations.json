@@ -9406,5 +9406,425 @@
   "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 10352,
+  "explanation": "Nie. Znak B-16 przed bramą zakazuje wjazdu pojazdów wyższych niż podana wartość, a wysokość liczy się razem z ładunkiem. Samochód z rowerami na dachu (2,6 m) jest wyższy od dopuszczalnej wysokości, więc nie zmieści się bezpiecznie w przejeździe.",
+  "source": "§ 20 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę odczytać wartość na znaku B-16 nad bramą."
+ },
+ {
+  "id": 10369,
+  "explanation": "Tak. Wjeżdżając do bramy, przejeżdżasz przez chodnik. Musisz wtedy jechać powoli i ustąpić pierwszeństwa pieszemu.",
+  "source": "art. 26 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10428,
+  "explanation": "Nie. Sygnał dźwiękowy wolno użyć tylko w razie konieczności ostrzeżenia o niebezpieczeństwie, a w obszarze zabudowanym tylko przy bezpośrednim niebezpieczeństwie. Przed przejściem zmniejsz prędkość i bądź gotów ustąpić pierwszeństwa.",
+  "source": "art. 29 ust. 1 i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10455,
+  "explanation": "Nie. Skręcając w drogę poprzeczną, musisz ustąpić pierwszeństwa pieszemu przechodzącemu przez jezdnię tej drogi. Nie wolno wymuszać przejazdu przed pieszym, który jest już na przejściu.",
+  "source": "art. 26 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10474,
+  "explanation": "Tak. Zbliżając się do przejścia dla pieszych, zawsze zachowujesz szczególną ostrożność, nawet gdy nikogo nie widać. Pieszy może pojawić się nagle, np. zza drzew lub innego pojazdu.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10475,
+  "explanation": "Nie. Przed przejściem dla pieszych musisz zachować szczególną ostrożność i zmniejszyć prędkość, ale zatrzymujesz się tylko wtedy, gdy trzeba ustąpić pierwszeństwa pieszemu.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 11402,
+  "explanation": "Tak. Znak ostrzegający o spadających odłamkach skalnych nie zakazuje wyprzedzania. Rowerzystę możesz wyprzedzić, jeśli masz dobrą widoczność i zachowasz odstęp co najmniej 1 m.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 12832,
+  "explanation": "Tak. Zbliżając się do przejścia dla pieszych, masz obowiązek zachować szczególną ostrożność, czyli obserwować przejście i jego otoczenie, żeby w porę zauważyć pieszego.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13005,
+  "explanation": "Tak. Zbliżając się do przejścia dla pieszych, masz obowiązek zachować szczególną ostrożność, czyli obserwować przejście i jego otoczenie, żeby w porę zauważyć pieszego.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13006,
+  "explanation": "Nie. Pieszy wchodzi na przejście, więc musisz ustąpić mu pierwszeństwa i zatrzymać się przed przejściem.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13067,
+  "explanation": "Tak. Pieszy wchodzi na przejście, a kierujący ma obowiązek ustąpić pierwszeństwa pieszemu znajdującemu się na przejściu lub na nie wchodzącemu.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13072,
+  "explanation": "Nie. Masz zielone światło, a przy przejściu nie ma pieszych, więc nie musisz zwalniać. Prędkość zmniejszasz wtedy, gdy mógłbyś narazić pieszego na przejściu lub wchodzącego na nie. Szczególna ostrożność obowiązuje zawsze.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, że przy przejściu nie ma pieszych."
+ },
+ {
+  "id": 13112,
+  "explanation": "Tak. Kierujący ma prawo liczyć, że inni przestrzegają przepisów, chyba że okoliczności wskazują inaczej. Pieszy przy przejściu może nagle wejść na jezdnię, więc ograniczasz zaufanie.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13113,
+  "explanation": "Tak. Osoba poruszająca się na wózku inwalidzkim jest pieszym. Wjeżdża na przejście, więc musisz powstrzymać się od ruchu i ustąpić jej pierwszeństwa.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13114,
+  "explanation": "Tak. Osoba na wózku inwalidzkim jest pieszym i wjeżdża na przejście. Musisz zatrzymać pojazd i ustąpić jej pierwszeństwa.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13127,
+  "explanation": "Tak. W strefie zamieszkania pieszy korzysta z całej szerokości drogi i ma pierwszeństwo przed pojazdem. Prędkość jest tam ograniczona do 20 km/h.",
+  "source": "art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13132,
+  "explanation": "Nie. Pieszy stoi na chodniku i nie wchodzi na przejście. Pierwszeństwa ustępujesz pieszemu, który jest na przejściu albo na nie wchodzi.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13137,
+  "explanation": "Tak. Skręcasz w drogę poprzeczną, a pieszy przechodzi przez jezdnię drogi, na którą wjeżdżasz. Musisz ustąpić mu pierwszeństwa.",
+  "source": "art. 26 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, że samochód skręca w drogę, przez którą idzie pieszy."
+ },
+ {
+  "id": 13146,
+  "explanation": "Tak. Wyprzedzając hulajnogę elektryczną, rower lub inny pojazd jednośladowy, musisz zachować odstęp nie mniejszy niż 1 m.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13149,
+  "explanation": "Nie. Wyprzedzać wolno tylko przy widoczności wystarczającej do bezpiecznego manewru. Tu droga jest wąska i przed Tobą jest łuk, więc nie widzisz, czy nic nie nadjeżdża z przeciwka.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić powód zakazu (widoczność, szerokość drogi)."
+ },
+ {
+  "id": 13156,
+  "explanation": "Nie. Zabrania się wyprzedzania pojazdu na przejściu dla pieszych i bezpośrednio przed nim, chyba że ruch na przejściu jest kierowany.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13161,
+  "explanation": "Tak. Dzieci przechodzą przez przejście pod opieką osoby kierującej ruchem. Musisz zaczekać, aż wszyscy, łącznie z tą osobą, opuszczą przejście.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13165,
+  "explanation": "Tak. Wyprzedzając rower, musisz zachować odstęp nie mniejszy niż 1 m.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13170,
+  "explanation": "Tak. Wyprzedzając hulajnogę elektryczną, musisz zachować odstęp nie mniejszy niż 1 m.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13171,
+  "explanation": "Tak. Pieszemu wchodzącemu na przejście musisz ustąpić pierwszeństwa.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13219,
+  "explanation": "Tak. Przy przejściu nie ma pieszych ani nikogo, kto do niego podchodzi. Zachowujesz szczególną ostrożność i możesz jechać dalej bez zatrzymania.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13222,
+  "explanation": "Nie. Znak D-6 oznacza przejście dla pieszych. Przejazd dla rowerzystów oznacza znak D-6a, a wspólne miejsce znak D-6b.",
+  "source": "§ 47 ust. 1–3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13392,
+  "explanation": "Tak. Omijając pojazd przewożący osoby niepełnosprawne z niebieskimi tablicami i włączonymi światłami awaryjnymi, musisz w czasie wsiadania lub wysiadania zachować szczególną ostrożność.",
+  "source": "art. 58 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13393,
+  "explanation": "Nie. Przepis wymaga szczególnej ostrożności, a zatrzymania tylko w razie potrzeby, nie zawsze.",
+  "source": "art. 58 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13401,
+  "explanation": "Tak. Przy omijaniu takiego pojazdu w czasie wysiadania osoby niepełnosprawnej zachowujesz szczególną ostrożność i w razie potrzeby się zatrzymujesz.",
+  "source": "art. 58 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13406,
+  "explanation": "Odpowiedź C. Karta parkingowa daje uprawnienia przy parkowaniu, ale nie zmienia zasad jazdy. Kierowca zawsze obserwuje drogę i jej otoczenie, także w lusterkach.",
+  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić uzasadnienie (karta parkingowa nie nakłada dodatkowych obowiązków w czasie jazdy)."
+ },
+ {
+  "id": 13411,
+  "explanation": "Nie. Przy przejściu stoją piesi, którzy mogą na nie wejść. Musisz zachować szczególną ostrożność, obserwować ich i w razie potrzeby ustąpić pierwszeństwa.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13432,
+  "explanation": "Tak. Hulajnogista zbliża się do skrzyżowania i może wjechać na jezdnię przed Tobą. Obserwuj go i bądź gotów zwolnić.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13433,
+  "explanation": "Tak. Pieszy biegnący chodnikiem może nagle wbiec na jezdnię. Ograniczasz zaufanie i bacznie go obserwujesz.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13435,
+  "explanation": "Tak. Hulajnogista wyjeżdżający nagle z drogi wewnętrznej może wjechać przed Twój samochód. To zagrożenie, na które trzeba być gotowym.",
+  "source": "art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13443,
+  "explanation": "Nie. Pieszy przechodzi prawidłowo po przejściu. Ty ustępujesz mu pierwszeństwa, ale on sam nie stwarza zagrożenia.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13446,
+  "explanation": "Nie. Także przy przejściu z sygnalizacją świetlną musisz zachować szczególną ostrożność. Pieszy może wejść spóźniony albo na czerwonym świetle.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13485,
+  "explanation": "Tak. Znak D-6b oznacza przejście dla pieszych i przejazd dla rowerzystów. Na przejeździe dla rowerów ustępujesz pierwszeństwa także osobie poruszającej się przy użyciu urządzenia wspomagającego ruch.",
+  "source": "art. 27 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13490,
+  "explanation": "Nie. Na przejściu dla pieszych i bezpośrednio przed nim nie wolno wyprzedzać pojazdów, także roweru, chyba że ruch na przejściu jest kierowany.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13491,
+  "explanation": "Tak. Rowerzysta zbliża się do przejścia dla pieszych. Bezpośrednio przed przejściem i na nim nie wolno wyprzedzać.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13503,
+  "explanation": "Tak. Wyprzedzać wolno tylko przy widoczności wystarczającej do bezpiecznego manewru. Przed skrzyżowaniem z ograniczoną widocznością wyprzedzanie mogłoby stworzyć zagrożenie.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13523,
+  "explanation": "Tak. Gdy przez jezdnię przechodzi osoba niepełnosprawna używająca specjalnego znaku, np. białej laski, musisz zatrzymać pojazd, aby umożliwić jej przejście.",
+  "source": "art. 26 ust. 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13528,
+  "explanation": "Tak. Osoba na wózku inwalidzkim jest pieszym. Skręcając w drogę poprzeczną, ustępujesz pierwszeństwa pieszemu przechodzącemu przez jezdnię drogi, na którą wjeżdżasz.",
+  "source": "art. 26 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13529,
+  "explanation": "Nie. Osoba na wózku inwalidzkim jest pieszym. Wjeżdża na przejście, więc musisz ustąpić jej pierwszeństwa, a nie przejeżdżać przed nią.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13530,
+  "explanation": "Nie. Prędkość dopuszczalna hulajnogi elektrycznej wynosi 20 km/h.",
+  "source": "art. 20 ust. 6 pkt 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13531,
+  "explanation": "Nie. Kierującemu hulajnogą elektryczną zabrania się przewożenia innej osoby. Dotyczy to także strefy zamieszkania.",
+  "source": "art. 33a ust. 3 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13547,
+  "explanation": "Tak. Na placu, gdzie piesi i pojazdy poruszają się po tej samej powierzchni, jedziesz powoli i ustępujesz pierwszeństwa pieszym.",
+  "source": "art. 26 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13548,
+  "explanation": "Tak. To znak D-40 „strefa zamieszkania”. W strefie pieszy korzysta z całej szerokości drogi i ma pierwszeństwo przed pojazdem.",
+  "source": "art. 11 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13654,
+  "explanation": "Nie. Wyprzedzając hulajnogę elektryczną, musisz zachować odstęp co najmniej 1 m, a nie 0,5 m.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13655,
+  "explanation": "Tak. Odstęp co najmniej 1 m przy wyprzedzaniu roweru obowiązuje także wtedy, gdy rower jedzie pasem ruchu dla rowerów.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13658,
+  "explanation": "Nie. Hulajnoga jest tuż przed przejściem dla pieszych. Na przejściu i bezpośrednio przed nim nie wolno wyprzedzać.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13661,
+  "explanation": "Tak. Znak B-25 zakazuje wyprzedzania pojazdów silnikowych wielośladowych. Rower nie jest pojazdem silnikowym, więc możesz go wyprzedzić, zachowując odstęp co najmniej 1 m.",
+  "source": "§ 23 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić, że znak na filmie to B-25."
+ },
+ {
+  "id": 13662,
+  "explanation": "Tak. Znak B-25 zakazuje wyprzedzania pojazdów silnikowych wielośladowych. Hulajnoga elektryczna nie jest pojazdem silnikowym, więc możesz ją wyprzedzić, zachowując odstęp co najmniej 1 m.",
+  "source": "§ 23 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13753,
+  "explanation": "Nie. Wyprzedzając rowerzystę, zawsze zachowujesz odstęp co najmniej 1 m. Nie zwalnia z tego ani wąska droga, ani ruch z przeciwka.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13754,
+  "explanation": "Nie. Bezpośrednio przed przejściem dla pieszych i na nim nie wolno wyprzedzać pojazdu, także jadącego sąsiednim pasem.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13757,
+  "explanation": "Tak. Dziecko w wieku do 10 lat kierujące rowerem pod opieką osoby dorosłej jest pieszym. Może więc przejechać przez jezdnię po przejściu dla pieszych.",
+  "source": "art. 2 pkt 18 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13760,
+  "explanation": "Nie. Ustępujesz pierwszeństwa pieszemu tak, aby go nie narazić. Gdy pieszy minął już Twój pas ruchu i nic mu nie grozi, nie musisz czekać, aż opuści całe przejście.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, gdzie jest pieszy względem pasa ruchu."
+ },
+ {
+  "id": 13761,
+  "explanation": "Tak. Pieszy wchodzi na przejście, więc musisz ustąpić mu pierwszeństwa.",
+  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13762,
+  "explanation": "Tak. Przejeżdżając przez chodnik, jedziesz powoli i ustępujesz pierwszeństwa pieszemu. Ustąpienie pierwszeństwa oznacza, że nie zmuszasz go do zatrzymania się, zwolnienia ani przyspieszenia.",
+  "source": "art. 26 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13764,
+  "explanation": "Nie. W strefie zamieszkania piesi korzystają z całej szerokości drogi i mają pierwszeństwo. Sygnału dźwiękowego używa się tylko w razie niebezpieczeństwa, a nie do poganiania pieszych.",
+  "source": "art. 11 ust. 5 i art. 29 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  }
 ]
