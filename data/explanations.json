@@ -12766,5 +12766,425 @@
   "source": "art. 24 ust. 7 pkt 1 ustawy Prawo o ruchu drogowym",
   "status": "pewne",
   "note": ""
+ },
+ {
+  "id": 8108,
+  "explanation": "Tak. Po wyprzedzeniu wracasz na prawy pas, bo kierujący ma jechać możliwie blisko prawej krawędzi jezdni.",
+  "source": "art. 16 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8183,
+  "explanation": "Nie. Zbliżasz się do przejścia dla pieszych, na którym ruch nie jest kierowany. Na przejściu i bezpośrednio przed nim nie wolno wyprzedzać.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8184,
+  "explanation": "Nie. Droga jest wąska i śliska, a samochód ciężarowy zasłania widok. Nie masz widoczności ani miejsca do bezpiecznego wyprzedzania.",
+  "source": "art. 24 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 8186,
+  "explanation": "Tak. Ruch na tym skrzyżowaniu jest kierowany sygnalizacją świetlną, więc wyprzedzanie jest na nim dozwolone.",
+  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8204,
+  "explanation": "Tak. Ruch na skrzyżowaniu jest kierowany sygnalizacją świetlną, więc wolno na nim wyprzedzać.",
+  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8213,
+  "explanation": "Nie. Przejeżdżanie obok stojącego pojazdu to omijanie. Wymijanie dotyczy pojazdu jadącego z przeciwka.",
+  "source": "art. 2 pkt 26 i 27 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8228,
+  "explanation": "Tak. Przejeżdżanie obok stojącego pojazdu, także autobusu, to omijanie.",
+  "source": "art. 2 pkt 27 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8991,
+  "explanation": "Odpowiedź B. Przy omijaniu przepisy wymagają bezpiecznego odstępu od przeszkody, bez podawania liczby metrów.",
+  "source": "art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 8992,
+  "explanation": "Odpowiedź C. Przy wymijaniu zachowujesz bezpieczny odstęp od wymijanego pojazdu lub uczestnika ruchu.",
+  "source": "art. 23 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9223,
+  "explanation": "Tak. Jezdnia ma kilka pasów w Twoim kierunku, masz dobrą widoczność i dość miejsca, więc możesz wyprzedzić pojazdy jadące prawym pasem.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 9225,
+  "explanation": "Tak. Masz dobrą widoczność i dość miejsca, a nic nie zabrania wyprzedzania.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 9254,
+  "explanation": "Tak. Omijając stojący autobus, zachowujesz ostrożność i bezpieczny odstęp, bo zza niego może wybiec pieszy.",
+  "source": "art. 23 ust. 1 pkt 2 i art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9614,
+  "explanation": "Tak. Ruch na skrzyżowaniu i przejściu jest kierowany sygnalizacją świetlną, więc wyprzedzanie jest tu dozwolone.",
+  "source": "art. 24 ust. 7 pkt 3 i art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 9668,
+  "explanation": "Nie. Zakaz wyprzedzania obowiązuje do znaku, który go odwołuje, albo do najbliższego skrzyżowania, a nie do końca zakrętu.",
+  "source": "§ 32 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10053,
+  "explanation": "Odpowiedź C. Wyprzedzając motocykl, musisz zachować odstęp nie mniejszy niż 1 m.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10055,
+  "explanation": "Odpowiedź C. Na prawy pas wracasz dopiero wtedy, gdy masz pewność, że nie zajedziesz drogi wyprzedzanemu pojazdowi.",
+  "source": "art. 22 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10058,
+  "explanation": "Odpowiedź B. Przy wyprzedzaniu zachowujesz szczególną ostrożność, a zwłaszcza bezpieczny odstęp od wyprzedzanego pojazdu.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10208,
+  "explanation": "Tak. Przy wyprzedzaniu musisz zachować bezpieczny odstęp od wyprzedzanego pojazdu lub uczestnika ruchu.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10250,
+  "explanation": "Nie. Ograniczenia prędkości obowiązują także podczas wyprzedzania. Jeśli nie możesz wyprzedzić bez przekraczania prędkości, nie zaczynaj manewru.",
+  "source": "art. 20 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10270,
+  "explanation": "Tak. Przy wymijaniu pojazdu zaprzęgowego zachowujesz bezpieczny odstęp, a w razie potrzeby zwalniasz. Zwierzę może się spłoszyć.",
+  "source": "art. 23 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10495,
+  "explanation": "Tak. Wiadukt nad drogą nie jest miejscem, w którym wyprzedzanie jest zabronione. Masz dobrą widoczność i dość miejsca.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 10526,
+  "explanation": "Tak. Znak B-26 zakazuje wyprzedzania tylko samochodom ciężarowym powyżej 3,5 t i niektórym innym pojazdom. Kierując samochodem osobowym, możesz wyprzedzać.",
+  "source": "§ 23 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie, że to znak B-26."
+ },
+ {
+  "id": 10531,
+  "explanation": "Tak. Wyprzedzanie wiąże się ze zmianą pasa ruchu, a zmianę pasa sygnalizujesz kierunkowskazem.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 12605,
+  "explanation": "Tak. Przy wymijaniu, zwłaszcza dużego pojazdu na wąskiej drodze, zachowujesz ostrożność i bezpieczny odstęp.",
+  "source": "art. 23 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13142,
+  "explanation": "Tak. Jezdnia ma co najmniej dwa pasy w Twoim kierunku na obszarze zabudowanym, więc wolno wyprzedzić z prawej strony.",
+  "source": "art. 24 ust. 10 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13143,
+  "explanation": "Nie. Zbliżasz się do skrzyżowania lub przejścia, na którym ruch nie jest kierowany, więc wyprzedzanie jest zabronione.",
+  "source": "art. 24 ust. 7 pkt 3 i art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13144,
+  "explanation": "Tak. Ruch na skrzyżowaniu jest kierowany sygnalizacją, a jezdnia ma kilka pasów w Twoim kierunku. Wolno wyprzedzić z prawej strony.",
+  "source": "art. 24 ust. 7 pkt 3 i ust. 10 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13145,
+  "explanation": "Tak. Jezdnia ma kilka pasów w Twoim kierunku na obszarze zabudowanym, więc możesz wyprzedzić z lewej lub z prawej strony.",
+  "source": "art. 24 ust. 3 i 10 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13147,
+  "explanation": "Tak. Przed Tobą jest przejście, a przy nim osoba kierująca ruchem pieszych. Bezpośrednio przed przejściem nie wolno wyprzedzać.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13150,
+  "explanation": "Tak. Jezdnia ma kilka pasów w Twoim kierunku na obszarze zabudowanym, więc wolno wyprzedzić z prawej strony.",
+  "source": "art. 24 ust. 10 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13157,
+  "explanation": "Nie. W tej sytuacji wyprzedzanie jest zabronione lub niebezpieczne.",
+  "source": "art. 24 ust. 1 i 7 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13158,
+  "explanation": "Nie. Jezdnia ma co najmniej dwa pasy ruchu w Twoim kierunku na obszarze zabudowanym, więc wyprzedzanie z prawej strony nie jest zabronione.",
+  "source": "art. 24 ust. 10 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13159,
+  "explanation": "Nie. Wyprzedzanie z prawej strony jest dozwolone tylko na jezdni jednokierunkowej lub przy wystarczającej liczbie pasów w jednym kierunku. Tu te warunki nie są spełnione.",
+  "source": "art. 24 ust. 10 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13166,
+  "explanation": "Nie. W tej sytuacji nie masz widoczności lub miejsca do bezpiecznego wyprzedzania.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13168,
+  "explanation": "Tak. Przed Tobą jest rowerzysta, a warunki nie pozwalają wyprzedzić go z odstępem co najmniej 1 m i z dobrą widocznością.",
+  "source": "art. 24 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13324,
+  "explanation": "Tak. Z przeciwka jedzie pojazd nauki jazdy. Kursant może zareagować nieoczekiwanie, więc wymijając go, zachowujesz szczególną ostrożność.",
+  "source": "art. 23 ust. 1 pkt 1 i art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić uzasadnienie."
+ },
+ {
+  "id": 13429,
+  "explanation": "Nie. Poza obszarem zabudowanym na jezdni dwukierunkowej wyprzedzanie z prawej strony jest dozwolone dopiero przy co najmniej trzech pasach w jednym kierunku. Tu są dwa.",
+  "source": "art. 24 ust. 10 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13492,
+  "explanation": "Tak. Zbliżasz się do przejścia dla pieszych, na którym ruch nie jest kierowany. Bezpośrednio przed przejściem i na nim nie wolno wyprzedzać, nawet ostrożnie.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13493,
+  "explanation": "Nie. Bezpośrednio przed przejściem dla pieszych i na nim nie wolno wyprzedzać, nawet zachowując szczególną ostrożność.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13494,
+  "explanation": "Nie. Przed Tobą jest przejście dla pieszych. Bezpośrednio przed nim i na nim nie wolno wyprzedzać, także z prawej strony.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13495,
+  "explanation": "Tak. Przed Tobą jest przejście dla pieszych. Bezpośrednio przed nim i na nim obowiązuje zakaz wyprzedzania.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13497,
+  "explanation": "Nie. Zabrania się wyprzedzania pojazdu silnikowego, także motocykla, przy dojeżdżaniu do wierzchołka wzniesienia na jezdni dwukierunkowej.",
+  "source": "art. 24 ust. 7 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13499,
+  "explanation": "Nie. Na jezdni jednokierunkowej z wyznaczonymi pasami ruchu wyprzedzanie z prawej strony jest dozwolone, także poza obszarem zabudowanym.",
+  "source": "art. 24 ust. 10 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13501,
+  "explanation": "Nie. Poza obszarem zabudowanym wyprzedzanie z prawej strony jest dozwolone, gdy co najmniej trzy pasy ruchu są przeznaczone do jazdy w jednym kierunku.",
+  "source": "art. 24 ust. 10 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13502,
+  "explanation": "Nie. Kierującemu pojazdem wyprzedzanym zabrania się zwiększania prędkości w czasie wyprzedzania i bezpośrednio po nim, nawet nieznacznie.",
+  "source": "art. 24 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13504,
+  "explanation": "Tak. Znak A-5 ostrzega o skrzyżowaniu dróg równorzędnych. Zabrania się wyprzedzania pojazdu silnikowego na skrzyżowaniu, z wyjątkiem skrzyżowania o ruchu okrężnym lub skrzyżowania, na którym ruch jest kierowany.",
+  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13505,
+  "explanation": "Nie. Zbliżasz się do skrzyżowania dróg równorzędnych. Zabrania się wyprzedzania pojazdu silnikowego na skrzyżowaniu, z wyjątkiem skrzyżowania o ruchu okrężnym lub skrzyżowania, na którym ruch jest kierowany.",
+  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13506,
+  "explanation": "Nie. Przed wyprzedzaniem musisz się upewnić, że kierujący jadący za Tobą nie rozpoczął wyprzedzania.",
+  "source": "art. 24 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13507,
+  "explanation": "Tak. Nawet jadąc drogą z pierwszeństwem, nie wolno wyprzedzać pojazdu silnikowego na skrzyżowaniu, na którym ruch nie jest kierowany.",
+  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13508,
+  "explanation": "Nie. Ruch na skrzyżowaniu jest kierowany sygnalizacją świetlną, więc wyprzedzanie jest dozwolone.",
+  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13509,
+  "explanation": "Tak. Przed Tobą jest skrzyżowanie o ruchu okrężnym, na którym wyprzedzanie jest dozwolone.",
+  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13510,
+  "explanation": "Nie. Najbliższe skrzyżowanie to rondo, a na skrzyżowaniu o ruchu okrężnym wyprzedzanie jest dozwolone.",
+  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13511,
+  "explanation": "Nie. Na autostradzie wyprzedzanie z lewej strony jest dozwolone, jeśli masz widoczność i dość miejsca.",
+  "source": "art. 24 ust. 1 i 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13512,
+  "explanation": "Nie. Na obszarze zabudowanym, gdy co najmniej dwa pasy ruchu są przeznaczone do jazdy w Twoim kierunku, wyprzedzanie z prawej strony jest dozwolone.",
+  "source": "art. 24 ust. 10 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13513,
+  "explanation": "Tak. Zabrania się wyprzedzania pojazdu silnikowego, także motocykla, przy dojeżdżaniu do wierzchołka wzniesienia na jezdni dwukierunkowej.",
+  "source": "art. 24 ust. 7 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13514,
+  "explanation": "Tak. Kierującemu pojazdem wyprzedzanym zabrania się zwiększania prędkości w czasie wyprzedzania i bezpośrednio po nim.",
+  "source": "art. 24 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13627,
+  "explanation": "Nie. Im mniejsza różnica prędkości, tym dłużej trwa wyprzedzanie, bo wolniej mijasz wyprzedzany pojazd.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13629,
+  "explanation": "Nie. Przy małej różnicy prędkości wyprzedzanie trwa dłużej, więc droga potrzebna do wyprzedzania się wydłuża.",
+  "source": "fizyka ruchu pojazdu, brak przepisu wprost",
+  "status": "pewne",
+  "note": ""
+ },
+ {
+  "id": 13649,
+  "explanation": "Nie. Wyprzedzanie z prawej strony jest dozwolone tylko na jezdni jednokierunkowej lub przy wystarczającej liczbie pasów w jednym kierunku. Tu te warunki nie są spełnione.",
+  "source": "art. 24 ust. 3 i 10 ustawy Prawo o ruchu drogowym",
+  "status": "do sprawdzenia",
+  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+ },
+ {
+  "id": 13652,
+  "explanation": "Tak. Przed wyprzedzaniem musisz się upewnić, że kierujący jadący za Tobą nie rozpoczął wyprzedzania.",
+  "source": "art. 24 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  }
 ]
