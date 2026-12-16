@@ -44,7 +44,7 @@ export function SignAtlas({
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Szukaj po nazwie lub symbolu, np. „stop” albo B-20"
+          placeholder="Szukaj, np. „stop” albo B-20"
           className="h-12 w-full rounded-2xl bg-white px-4 text-[16px] text-navy-950 ring-1 ring-navy-900/15 outline-none placeholder:text-slate-500 focus:ring-2 focus:ring-navy-600"
         />
       </label>

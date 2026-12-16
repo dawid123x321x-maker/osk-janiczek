@@ -66,7 +66,7 @@ export function FinesTable({ fines, parts }: { fines: Fine[]; parts: Part[] }) {
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Szukaj, np. „prędkości”, „pieszemu”, „telefonu”"
+          placeholder="Szukaj, np. „prędkości” albo „telefon”"
           className="h-12 w-full rounded-2xl bg-white px-4 text-[16px] text-navy-950 ring-1 ring-navy-900/15 outline-none placeholder:text-slate-500 focus:ring-2 focus:ring-navy-600"
         />
       </label>
