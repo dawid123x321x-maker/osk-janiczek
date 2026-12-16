@@ -21,14 +21,24 @@ type Props = {
 const pad = (n: number) => String(n).padStart(2, "0");
 const clock = (s: number) => `${pad(Math.floor(s / 60))}:${pad(s % 60)}`;
 
-export function ExamRunner({ questions, startIndex, startedAt, submitAnswer, finish, label }: Props) {
+export function ExamRunner({
+  questions,
+  startIndex,
+  startedAt,
+  submitAnswer,
+  finish,
+  label,
+}: Props) {
   const [idx, setIdx] = useState(startIndex);
   const [now, setNow] = useState(() => Date.now());
   const [pending, startTransition] = useTransition();
   const lock = useRef(false);
 
   const q = questions[idx];
-  const left = Math.max(0, Math.round((startedAt + EXAM.totalSeconds * 1000 - now) / 1000));
+  const left = Math.max(
+    0,
+    Math.round((startedAt + EXAM.totalSeconds * 1000 - now) / 1000),
+  );
 
   useEffect(() => {
     const id = setInterval(() => setNow(Date.now()), 250);
@@ -73,22 +83,48 @@ export function ExamRunner({ questions, startIndex, startedAt, submitAnswer, fin
       <header className="sticky top-0 z-10 border-b border-navy-900/10 bg-white/95 backdrop-blur">
         <div className="flex items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="min-w-0">
-            <p className="truncate text-[13px] font-medium text-slate-600">{label}, kategoria B</p>
-            <p className="text-[14px] font-semibold text-navy-950">Wartość punktowa: {q.points}</p>
+            <p className="truncate text-[13px] font-medium text-slate-600">
+              {label}, kategoria B
+            </p>
+            <p className="text-[14px] font-semibold text-navy-950">
+              Wartość punktowa: {q.points}
+            </p>
           </div>
           <div className="text-right">
             <p className="text-[12px] text-slate-600">Czas do końca</p>
-            <p className={cn("font-display text-[24px] leading-none font-extrabold tabular", left < 120 ? "text-red-700" : "text-navy-950")}>
+            <p
+              className={cn(
+                "font-display text-[24px] leading-none font-extrabold tabular",
+                left < 120 ? "text-red-700" : "text-navy-950",
+              )}
+            >
               {clock(left)}
             </p>
           </div>
         </div>
         <div className="grid grid-cols-2 gap-px border-t border-navy-900/10 bg-navy-900/10 text-[13px]">
-          <Counter label="Podstawowe" done={isBasic ? basicDone + 1 : EXAM.basicCount} total={EXAM.basicCount} active={isBasic} />
-          <Counter label="Specjalistyczne" done={isBasic ? 0 : specialistDone + 1} total={EXAM.specialistCount} active={!isBasic} />
+          <Counter
+            label="Podstawowe"
+            done={isBasic ? basicDone + 1 : EXAM.basicCount}
+            total={EXAM.basicCount}
+            active={isBasic}
+          />
+          <Counter
+            label="Specjalistyczne"
+            done={isBasic ? 0 : specialistDone + 1}
+            total={EXAM.specialistCount}
+            active={!isBasic}
+          />
         </div>
       </header>
-      <QuestionStep key={q.id} q={q} now={now} pending={pending} isLast={idx + 1 === questions.length} onNext={next} />
+      <QuestionStep
+        key={q.id}
+        q={q}
+        now={now}
+        pending={pending}
+        isLast={idx + 1 === questions.length}
+        onNext={next}
+      />
     </div>
   );
 }
@@ -109,12 +145,21 @@ function QuestionStep({
   const isBasic = q.scope === "basic";
   const [choice, setChoice] = useState<Choice | null>(null);
   const [phase, setPhase] = useState<Phase>(isBasic ? "read" : "answer");
-  const [phaseEnds, setPhaseEnds] = useState(() => Date.now() + (isBasic ? EXAM.basicReadSeconds : EXAM.specialistSeconds) * 1000);
+  const [phaseEnds, setPhaseEnds] = useState(
+    () =>
+      Date.now() +
+      (isBasic ? EXAM.basicReadSeconds : EXAM.specialistSeconds) * 1000,
+  );
   const videoRef = useRef<HTMLVideoElement>(null);
   const fired = useRef(false);
 
   const phaseLeft = Math.max(0, Math.ceil((phaseEnds - now) / 1000));
-  const phaseTotal = phase === "read" ? EXAM.basicReadSeconds : isBasic ? EXAM.basicAnswerSeconds : EXAM.specialistSeconds;
+  const phaseTotal =
+    phase === "read"
+      ? EXAM.basicReadSeconds
+      : isBasic
+        ? EXAM.basicAnswerSeconds
+        : EXAM.specialistSeconds;
 
   const toAnswer = useCallback(() => {
     setPhase("answer");
@@ -149,7 +194,11 @@ function QuestionStep({
   }, [now, phase, phaseEnds, startPlayback, submit, choice]);
 
   const options: { value: Choice; label: string; text?: string }[] = q.answers
-    ? (["A", "B", "C"] as const).map((k) => ({ value: k, label: k, text: q.answers![k] }))
+    ? (["A", "B", "C"] as const).map((k) => ({
+        value: k,
+        label: k,
+        text: q.answers![k],
+      }))
     : [
         { value: "T", label: "Tak" },
         { value: "N", label: "Nie" },
@@ -158,15 +207,33 @@ function QuestionStep({
   return (
     <main className="flex flex-1 flex-col gap-5 px-4 pt-4 pb-32 sm:px-6 lg:grid lg:grid-cols-[1.35fr_1fr] lg:gap-8 lg:pt-8 lg:pb-12">
       <div>
-        <Media question={q} videoRef={videoRef} phase={phase} onEnded={toAnswer} />
+        <Media
+          question={q}
+          videoRef={videoRef}
+          phase={phase}
+          onEnded={toAnswer}
+        />
       </div>
 
       <div className="flex flex-col gap-5">
-        <PhaseBar phase={phase} isBasic={isBasic} left={phaseLeft} total={phaseTotal} hasVideo={q.media?.kind === "video"} />
+        <PhaseBar
+          phase={phase}
+          isBasic={isBasic}
+          left={phaseLeft}
+          total={phaseTotal}
+          hasVideo={q.media?.kind === "video"}
+        />
 
-        <h1 className="text-[19px] leading-snug font-semibold text-navy-950 sm:text-[21px]">{q.text}</h1>
+        <h1 className="text-[19px] leading-snug font-semibold text-navy-950 sm:text-[21px]">
+          {q.text}
+        </h1>
 
-        <div className={cn("grid gap-3", q.answers ? "grid-cols-1" : "grid-cols-2")}>
+        <div
+          className={cn(
+            "grid gap-3",
+            q.answers ? "grid-cols-1" : "grid-cols-2",
+          )}
+        >
           {options.map((o) => (
             <button
               key={o.value}
@@ -175,7 +242,9 @@ function QuestionStep({
               aria-pressed={choice === o.value}
               className={cn(
                 "flex min-h-14 items-center gap-3 rounded-2xl px-4 py-3 text-left text-[16px] font-medium ring-1 transition ring-inset",
-                choice === o.value ? "bg-navy-900 text-white ring-navy-900" : "bg-white text-navy-950 ring-navy-900/15 hover:ring-navy-900/40",
+                choice === o.value
+                  ? "bg-navy-900 text-white ring-navy-900"
+                  : "bg-white text-navy-950 ring-navy-900/15 hover:ring-navy-900/40",
                 !q.answers && "justify-center text-[18px] font-bold",
               )}
             >
@@ -183,7 +252,9 @@ function QuestionStep({
                 <span
                   className={cn(
                     "grid size-8 shrink-0 place-items-center rounded-full text-[14px] font-bold",
-                    choice === o.value ? "bg-gold-500 text-navy-950" : "bg-navy-100 text-navy-900",
+                    choice === o.value
+                      ? "bg-gold-500 text-navy-950"
+                      : "bg-navy-100 text-navy-900",
                   )}
                 >
                   {o.label}
@@ -220,9 +291,24 @@ function QuestionStep({
   );
 }
 
-function Counter({ label, done, total, active }: { label: string; done: number; total: number; active: boolean }) {
+function Counter({
+  label,
+  done,
+  total,
+  active,
+}: {
+  label: string;
+  done: number;
+  total: number;
+  active: boolean;
+}) {
   return (
-    <div className={cn("flex items-center justify-between px-4 py-2 sm:px-6", active ? "bg-gold-100" : "bg-white")}>
+    <div
+      className={cn(
+        "flex items-center justify-between px-4 py-2 sm:px-6",
+        active ? "bg-gold-100" : "bg-white",
+      )}
+    >
       <span className="text-slate-600">{label}</span>
       <span className="font-semibold text-navy-950 tabular">
         {done} z {total}
@@ -231,23 +317,52 @@ function Counter({ label, done, total, active }: { label: string; done: number; 
   );
 }
 
-function PhaseBar({ phase, isBasic, left, total, hasVideo }: { phase: Phase; isBasic: boolean; left: number; total: number; hasVideo: boolean }) {
+function PhaseBar({
+  phase,
+  isBasic,
+  left,
+  total,
+  hasVideo,
+}: {
+  phase: Phase;
+  isBasic: boolean;
+  left: number;
+  total: number;
+  hasVideo: boolean;
+}) {
   const label =
-    phase === "read" ? "Czas na zapoznanie się z pytaniem" : phase === "play" ? "Trwa film" : isBasic ? "Czas na odpowiedź" : "Czas na pytanie";
-  const pct = phase === "play" ? 100 : Math.max(0, Math.min(100, (left / total) * 100));
+    phase === "read"
+      ? "Czas na zapoznanie się z pytaniem"
+      : phase === "play"
+        ? "Trwa film"
+        : isBasic
+          ? "Czas na odpowiedź"
+          : "Czas na pytanie";
+  const pct =
+    phase === "play" ? 100 : Math.max(0, Math.min(100, (left / total) * 100));
   return (
     <div>
       <div className="flex items-baseline justify-between text-[14px]">
         <span className="text-slate-600">{label}</span>
-        {phase !== "play" && <span className="font-semibold text-navy-950 tabular">{left} s</span>}
+        {phase !== "play" && (
+          <span className="font-semibold text-navy-950 tabular">{left} s</span>
+        )}
       </div>
       <div className="mt-2 h-2 overflow-hidden rounded-full bg-navy-100">
         <div
-          className={cn("h-full rounded-full transition-[width] duration-300 ease-linear", phase === "read" ? "bg-navy-600" : "bg-gold-500")}
+          className={cn(
+            "h-full rounded-full transition-[width] duration-300 ease-linear",
+            phase === "read" ? "bg-navy-600" : "bg-gold-500",
+          )}
           style={{ width: `${pct}%` }}
         />
       </div>
-      {phase === "read" && hasVideo && <p className="mt-2 text-[13px] text-slate-600">Film uruchomi się sam po 20 sekundach.</p>}
+      {phase === "read" && hasVideo && (
+        <p className="mt-2 text-[13px] text-slate-600">
+          Film uruchomi się sam po 20 sekundach. Możesz go włączyć wcześniej
+          przyciskiem „Start filmu”.
+        </p>
+      )}
     </div>
   );
 }
@@ -268,7 +383,8 @@ function Media({
 
   // Specialist questions with video play straight away.
   useEffect(() => {
-    if (m?.kind === "video" && !isBasic && videoRef.current) void videoRef.current.play().catch(() => {});
+    if (m?.kind === "video" && !isBasic && videoRef.current)
+      void videoRef.current.play().catch(() => {});
   }, [m, isBasic, videoRef]);
 
   if (!m) {
@@ -280,20 +396,37 @@ function Media({
   }
   if (m.kind === "image") {
     // eslint-disable-next-line @next/next/no-img-element -- signed R2 link, not optimisable by next/image
-    return <img src={m.url} alt="" className="aspect-video w-full rounded-3xl bg-navy-950 object-contain" />;
+    return (
+      <img
+        src={m.url}
+        alt=""
+        className="aspect-video w-full rounded-3xl bg-navy-950 object-contain"
+      />
+    );
   }
   return (
-    <video
-      key={question.id}
-      ref={videoRef}
-      src={m.url}
-      poster={m.poster ?? undefined}
-      muted
-      playsInline
-      preload="auto"
-      controls={false}
-      onEnded={isBasic ? onEnded : undefined}
-      className={cn("aspect-video w-full rounded-3xl bg-navy-950 object-contain", phase === "read" && "opacity-90")}
-    />
+    <div className="relative">
+      <video
+        key={question.id}
+        ref={videoRef}
+        src={m.url}
+        poster={m.poster ?? undefined}
+        muted
+        playsInline
+        preload="auto"
+        controls={false}
+        onEnded={isBasic ? onEnded : undefined}
+        className={cn(
+          "aspect-video w-full rounded-3xl bg-navy-950 object-contain",
+          phase === "read" && "opacity-90",
+        )}
+      />
+      {phase === "read" && isBasic && (
+        <p className="absolute inset-x-3 bottom-3 rounded-xl bg-navy-950/80 px-3 py-2 text-[13px] leading-snug text-white sm:inset-x-auto sm:left-4 sm:max-w-[60%]">
+          To pierwsza klatka filmu. Sytuacja z pytania pojawi się po
+          uruchomieniu filmu.
+        </p>
+      )}
+    </div>
   );
 }
