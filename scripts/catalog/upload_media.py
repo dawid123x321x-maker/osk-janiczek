@@ -3,12 +3,13 @@
 Usage: python3 scripts/catalog/upload_media.py MEDIA_DIR [--dry-run] [--delete-obsolete]
 Env: R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, optional R2_ACCOUNT_ID, R2_BUCKET.
 
-- Uploads only files missing in the bucket or with a different size.
+- Uploads only files missing in the bucket or with different content (size, then MD5/ETag).
 - Refuses to run if the bucket would exceed 9 GB (free tier is 10 GB) or if the
   upload would need more than 500k write operations this run (free tier: 1M/month).
 - --delete-obsolete removes objects that are not in MEDIA_DIR (after a new catalog).
 """
 import mimetypes
+import hashlib
 import os
 import sys
 from pathlib import Path
@@ -30,13 +31,20 @@ def main(media_dir: str, dry_run: bool, delete_obsolete: bool) -> None:
         aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"],
         region_name="auto",
     )
-    remote = {}
+    remote, etags = {}, {}
     for page in s3.get_paginator("list_objects_v2").paginate(Bucket=BUCKET):
         for o in page.get("Contents", []):
             remote[o["Key"]] = o["Size"]
+            etags[o["Key"]] = o.get("ETag", "").strip('"')
 
     local = {p.name: p for p in Path(media_dir).iterdir() if p.suffix in TYPES}
-    todo = [p for k, p in sorted(local.items()) if remote.get(k) != p.stat().st_size]
+    def changed(k: str, p: Path) -> bool:
+        if remote.get(k) != p.stat().st_size:
+            return True
+        # Same size: compare content (single-part R2 uploads use the MD5 as ETag).
+        return hashlib.md5(p.read_bytes()).hexdigest() != etags.get(k)
+
+    todo = [p for k, p in sorted(local.items()) if changed(k, p)]
     obsolete = [k for k in remote if k not in local] if delete_obsolete else []
 
     final = sum(remote.values()) - sum(remote[k] for k in obsolete)

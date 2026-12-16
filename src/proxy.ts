@@ -23,7 +23,7 @@ export async function proxy(request: NextRequest) {
   const signedIn = Boolean(data?.claims?.sub);
   const path = request.nextUrl.pathname;
 
-  if (!signedIn && (path.startsWith("/panel") || path.startsWith("/admin"))) {
+  if (!signedIn && (path.startsWith("/panel") || path.startsWith("/admin") || path.startsWith("/egzamin"))) {
     const login = request.nextUrl.clone();
     login.pathname = "/logowanie";
     login.search = "";
@@ -34,5 +34,5 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/panel/:path*", "/admin/:path*", "/logowanie/:path*"],
+  matcher: ["/panel/:path*", "/admin/:path*", "/egzamin/:path*", "/logowanie/:path*"],
 };

@@ -22,6 +22,7 @@ export function SiteFooter() {
           <FooterLink href="/#jak-zdobyc">Jak zdobyć prawo jazdy</FooterLink>
           <FooterLink href="/#nauka-online">Nauka online</FooterLink>
           <FooterLink href="/#faq">Pytania i odpowiedzi</FooterLink>
+          <FooterLink href="/demo-egzaminu">Darmowy egzamin próbny</FooterLink>
           <FooterLink href="/zapisy">Zapisy</FooterLink>
         </FooterCol>
         <FooterCol title="Przydatne">

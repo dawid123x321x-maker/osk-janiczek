@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { buttonClass } from "@/components/ui/button";
 import { SectionHeading } from "./section-heading";
 
 const features = [
@@ -37,6 +39,12 @@ export function OnlineLearning() {
               </li>
             ))}
           </ul>
+          <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center">
+            <Link href="/demo-egzaminu" className={buttonClass({ variant: "gold", size: "lg" })}>
+              Sprawdź się w darmowym egzaminie
+            </Link>
+            <p className="text-[14px] text-white/60">32 oficjalne pytania, bez zakładania konta.</p>
+          </div>
         </div>
 
         <PhoneMock />

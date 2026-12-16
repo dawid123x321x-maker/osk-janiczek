@@ -17,11 +17,11 @@ def convert(src: str, key: str, out_dir: str) -> str:
         return "skip"
     tmp = dst + ".part"
     if key.endswith(".mp4"):
-        cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-c:v", "libx264", "-preset", "slow", "-crf", "27",
+        cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-c:v", "libx264", "-preset", "slow", "-crf", "20",
                "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-an", "-f", "mp4", tmp]
         subprocess.run(cmd, check=True)
         poster = dst[:-4] + ".jpg"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-frames:v", "1", "-q:v", "4", poster], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-frames:v", "1", "-q:v", "2", poster], check=True)
     else:
         cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-c:v", "libwebp", "-quality", "82", "-f", "webp", tmp]
         subprocess.run(cmd, check=True)
