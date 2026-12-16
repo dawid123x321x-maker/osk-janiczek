@@ -1,0 +1,13 @@
+/* OSK Piotr Janiczek – paleta wyprowadzona z oryginalnego logo (zdjęcie profilowe FB) */
+:root{
+  --navy-950:#0F1D38;  /* najciemniejsze tła, stopka */
+  --navy-900:#16294D;  /* ciemne sekcje, hover */
+  --navy-800:#1F3767;  /* KOLOR GŁÓWNY – tło logo */
+  --navy-600:#2E4F8F;  /* jaśniejszy granat: linki, aktywne elementy */
+  --gold-500:#E6D023;  /* KOLOR MARKI – żółty z logo: CTA „Zapisz się na kurs” */
+  --gold-400:#F0DE4A;  /* hover CTA */
+  --gold-100:#FBF6D3;  /* delikatne tła wyróżnień */
+  --white:#FFFFFF;     /* trzeci kolor logo */
+  --slate-600:#5B6B7C; --slate-200:#E3E8EE; --slate-50:#F6F8FA;
+  --success:#16A34A; --error:#DC2626;
+}
