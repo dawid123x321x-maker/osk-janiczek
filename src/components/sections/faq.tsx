@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: "Ile trwa kurs?",
-    a: "Przepisy wymagają co najmniej 30 godzin teorii i 30 godzin jazd. Tempo jazd ustalamy indywidualnie, tak żeby pasowało do szkoły lub pracy.",
+    a: "Przepisy wymagają co najmniej 30 godzin teorii i 30 godzin jazd.",
   },
   {
     q: "Czy mogę uczyć się teorii w telefonie?",
@@ -24,11 +24,11 @@ const faqs = [
   },
   {
     q: "Gdzie zdaję egzamin państwowy?",
-    a: "Naszych kursantów przygotowujemy do egzaminu w WORD w Nowym Sączu, dlatego część jazd odbywa się właśnie tam. Termin rezerwujesz w WORD lub przez info-car.pl, a my pomożemy go wybrać.",
+    a: "Naszych kursantów przygotowujemy do egzaminu w WORD w Nowym Sączu, dlatego część jazd odbywa się właśnie tam. Termin rezerwujesz w WORD lub przez info-car.pl.",
   },
   {
-    q: "Ile kosztuje kurs i czy są raty?",
-    a: "Aktualny cennik podajemy telefonicznie. Do każdego kursu dokładamy 2 godziny jazdy gratis. Zadzwoń lub wyślij zgłoszenie, oddzwonimy i opowiemy też o płatności w ratach.",
+    q: "Ile kosztuje kurs?",
+    a: "Aktualny cennik podajemy telefonicznie. Do każdego kursu dokładamy 2 godziny jazdy gratis. Zadzwoń lub wyślij zgłoszenie, a oddzwonimy.",
   },
 ];
 
@@ -36,7 +36,7 @@ export function Faq() {
   return (
     <section id="faq" className="bg-paper py-20 sm:py-28">
       <div className="mx-auto grid max-w-[1240px] gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_1.5fr] lg:gap-24">
-        <SectionHeading title="Pytania przed zapisem" lead="Nie ma tu Twojego pytania? Zadzwoń, chętnie odpowiemy." />
+        <SectionHeading title="Pytania przed zapisem" lead="Nie ma tu Twojego pytania? Zadzwoń." />
         <div className="divide-y divide-navy-900/10 border-y border-navy-900/10">
           {faqs.map((f) => (
             <details key={f.q} className="group py-1">

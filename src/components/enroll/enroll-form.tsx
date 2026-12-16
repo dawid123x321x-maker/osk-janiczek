@@ -154,7 +154,7 @@ export function EnrollForm({ onDone, layout = "sheet" }: { onDone?: () => void; 
           />
           <Field label="E-mail" name="email" type="email" autoComplete="email" required data-error="Podaj poprawny adres e-mail" error={errors.email} />
           <Field label="Data urodzenia" name="birthDate" type="date" autoComplete="bday" required data-error="Podaj datę urodzenia" error={errors.birthDate} />
-          <Group label="Czy masz już numer PKK?" hint="Profil Kandydata na Kierowcę zakładany w starostwie. Nie masz? Pomożemy.">
+          <Group label="Czy masz już numer PKK?" hint="Profil Kandydata na Kierowcę zakładany w starostwie. Nie masz? Możesz zapisać się mimo to.">
             <Segmented
               name="hasPkk"
               defaultValue="no"

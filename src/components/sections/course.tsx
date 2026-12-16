@@ -19,7 +19,7 @@ export function Course() {
         <div>
           <SectionHeading
             title="Kurs kategorii B"
-            lead="Pełne szkolenie na samochód osobowy, od pierwszej lekcji teorii po egzamin wewnętrzny. Do każdego kursu dokładamy 2 godziny jazdy gratis. Osobom po kursie lub z prawem jazdy proponujemy jazdy doszkalające."
+            lead="Pełne szkolenie na samochód osobowy, od pierwszej lekcji teorii po egzamin wewnętrzny. Do każdego kursu dokładamy 2 godziny jazdy gratis."
           />
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <EnrollButton variant="navy" withArrow={false} />
@@ -28,7 +28,7 @@ export function Course() {
               className="inline-flex h-11 items-center justify-center gap-2 rounded-full px-5 text-[15px] font-semibold text-navy-900 ring-1 ring-inset ring-navy-900/20 hover:bg-navy-900/5"
             >
               <PhoneIcon className="size-[18px]" />
-              Zapytaj o cenę i raty
+              Zapytaj o cenę
             </a>
           </div>
         </div>
@@ -43,11 +43,6 @@ export function Course() {
               </div>
             ))}
           </dl>
-          <p className="mt-8 max-w-xl text-[15px] leading-relaxed text-slate-600">
-            <strong className="font-semibold text-navy-950">Jazdy doszkalające.</strong> Masz już prawo jazdy albo
-            skończony kurs i chcesz poczuć się pewniej przed egzaminem lub na drodze? Umówimy dodatkowe godziny z
-            instruktorem.
-          </p>
         </div>
       </div>
     </section>
