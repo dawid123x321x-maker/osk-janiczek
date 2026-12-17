@@ -28,6 +28,7 @@ import { trafficLights } from "@/content/lessons/traffic-lights";
 import { vehicleCondition } from "@/content/lessons/vehicle-condition";
 import { vehicleLights } from "@/content/lessons/vehicle-lights";
 import { vulnerable } from "@/content/lessons/vulnerable";
+import { cyclingInfrastructure } from "@/content/lessons/cycling-infrastructure";
 import type { Lesson } from "@/lib/learn/lesson-types";
 
 export type * from "@/lib/learn/lesson-types";
@@ -61,7 +62,7 @@ export const LESSON_GROUPS: { title: string; lessons: Lesson[] }[] = [
   },
   {
     title: "Pasażerowie i inni uczestnicy ruchu",
-    lessons: [passengersCargo, vulnerable],
+    lessons: [passengersCargo, vulnerable, cyclingInfrastructure],
   },
   {
     title: "Szczególne miejsca i warunki",

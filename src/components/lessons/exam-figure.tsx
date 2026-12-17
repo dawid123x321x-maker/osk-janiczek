@@ -1,7 +1,7 @@
 import type { ExamFigure as Figure } from "@/lib/learn/lesson-types";
 
 /*
- * Simple top-down (and one side-view) drawings of practical exam tasks.
+ * Simple top-down (and one side-view) drawings of practical exam tasks and of bicycle infrastructure.
  * Distances on the manoeuvring area follow drawing no. 1 of the exam regulation for category B,
  * at 7 px per metre; parking drawings are schematic.
  */
@@ -600,6 +600,422 @@ function UTurn({ id }: { id: string }) {
   );
 }
 
+const BIKE_LANE = "#a8463b";
+const CYCLIST = "#0e7c66";
+
+/** Cyclist seen from above, riding up before rotation. */
+function Cyclist({
+  x,
+  y,
+  angle = 0,
+}: {
+  x: number;
+  y: number;
+  angle?: number;
+}) {
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${angle})`}>
+      <rect x={-1.6} y={-10} width={3.2} height={20} rx={1.6} fill={NAVY} />
+      <rect x={-6} y={-6} width={12} height={2.4} rx={1.2} fill={NAVY} />
+      <ellipse
+        cx={0}
+        cy={1}
+        rx={5}
+        ry={6.5}
+        fill={CYCLIST}
+        stroke="#ffffff"
+        strokeWidth={1}
+      />
+      <circle
+        cx={0}
+        cy={-2}
+        r={3}
+        fill="#f4f6fa"
+        stroke={NAVY}
+        strokeWidth={0.8}
+      />
+    </g>
+  );
+}
+
+function Badge({ x, y, n }: { x: number; y: number; n: number }) {
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <circle r={8} fill={NAVY} stroke="#ffffff" strokeWidth={1.2} />
+      <text
+        y={3.6}
+        textAnchor="middle"
+        fontSize={10}
+        fontWeight={800}
+        fill="#ffffff"
+      >
+        {n}
+      </text>
+    </g>
+  );
+}
+
+/** Small bicycle symbol (P-23) painted on the surface. */
+function BikeMark({
+  x,
+  y,
+  angle = 0,
+}: {
+  x: number;
+  y: number;
+  angle?: number;
+}) {
+  return (
+    <g
+      transform={`translate(${x} ${y}) rotate(${angle})`}
+      fill="none"
+      stroke="#ffffff"
+      strokeWidth={1.3}
+    >
+      <circle cx={-5} cy={0} r={3.4} />
+      <circle cx={5} cy={0} r={3.4} />
+      <path d="M-5 0 L-1 -4 L4 -4 L5 0 M-1 -4 L1 0 L-5 0" />
+    </g>
+  );
+}
+
+/** Blinking indicator dots on a car at (x, y) facing up, on its right side. */
+function Blink({
+  x,
+  y,
+  side = "right",
+}: {
+  x: number;
+  y: number;
+  side?: "left" | "right";
+}) {
+  const dx = side === "right" ? 6.5 : -6.5;
+  return (
+    <>
+      <circle cx={x + dx} cy={y - 13} r={2.4} fill="#ff8a00" />
+      <circle cx={x + dx} cy={y + 13} r={2.4} fill="#ff8a00" />
+    </>
+  );
+}
+
+/** Crossing squares (P-11) along both edges of a horizontal band. */
+function CrossingSquares({
+  x0,
+  x1,
+  y0,
+  y1,
+}: {
+  x0: number;
+  x1: number;
+  y0: number;
+  y1: number;
+}) {
+  const out = [];
+  for (let x = x0; x < x1 - 2; x += 8) {
+    out.push(
+      <rect key={`a${x}`} x={x} y={y0} width={4} height={4} fill="#ffffff" />,
+    );
+    out.push(
+      <rect
+        key={`b${x}`}
+        x={x}
+        y={y1 - 4}
+        width={4}
+        height={4}
+        fill="#ffffff"
+      />,
+    );
+  }
+  return <>{out}</>;
+}
+
+/** Right turn across a bike lane: the cyclist riding straight on goes first. */
+function BikeRightTurn({ id }: { id: string }) {
+  return (
+    <>
+      <rect x={110} y={0} width={100} height={320} fill={ASPHALT} />
+      <rect x={228} y={120} width={92} height={70} fill={ASPHALT} />
+      <rect x={210} y={0} width={18} height={320} fill={BIKE_LANE} />
+      <rect x={210} y={120} width={18} height={70} fill={BIKE_LANE} />
+      {[124, 132, 140, 148, 156, 164, 172, 180].map((y) => (
+        <g key={y}>
+          <rect x={210} y={y} width={3} height={4} fill="#ffffff" />
+          <rect x={225} y={y} width={3} height={4} fill="#ffffff" />
+        </g>
+      ))}
+      <line
+        x1={160}
+        y1={0}
+        x2={160}
+        y2={320}
+        stroke="#ffffff"
+        strokeWidth={1.4}
+        strokeDasharray="12 10"
+      />
+      <line
+        x1={210}
+        y1={0}
+        x2={210}
+        y2={120}
+        stroke="#ffffff"
+        strokeWidth={1.6}
+      />
+      <line
+        x1={210}
+        y1={190}
+        x2={210}
+        y2={320}
+        stroke="#ffffff"
+        strokeWidth={1.6}
+      />
+      <line
+        x1={228}
+        y1={155}
+        x2={320}
+        y2={155}
+        stroke="#ffffff"
+        strokeWidth={1.4}
+        strokeDasharray="12 10"
+      />
+      <BikeMark x={219} y={280} angle={-90} />
+      <BikeMark x={219} y={60} angle={-90} />
+      <path
+        d="M185 232 L185 214 C185 186 200 172 236 172 L300 172"
+        {...fwd(id)}
+      />
+      <Car x={185} y={250} you />
+      <Blink x={185} y={250} />
+      <Cyclist x={219} y={206} />
+      <path d="M219 192 L219 100" {...fwd(id)} />
+      <Badge x={240} y={214} n={1} />
+      <Badge x={164} y={262} n={2} />
+      <Label x={12} y={40} anchor="start">
+        rowerzysta jedzie
+      </Label>
+      <Label x={12} y={54} anchor="start">
+        prosto, więc
+      </Label>
+      <Label x={12} y={68} anchor="start">
+        przepuszczasz go
+      </Label>
+      <Label x={12} y={290} anchor="start">
+        prawe lusterko
+      </Label>
+      <Label x={12} y={304} anchor="start">
+        i martwe pole
+      </Label>
+    </>
+  );
+}
+
+/** Advanced stop box: cars stop at the line before it, cyclists wait inside. */
+function BikeBox() {
+  return (
+    <>
+      <rect x={110} y={0} width={100} height={320} fill={ASPHALT} />
+      <rect x={0} y={20} width={320} height={60} fill={ASPHALT} />
+      <rect x={210} y={80} width={18} height={240} fill={BIKE_LANE} />
+      <line
+        x1={160}
+        y1={80}
+        x2={160}
+        y2={320}
+        stroke="#ffffff"
+        strokeWidth={1.4}
+        strokeDasharray="12 10"
+      />
+      {[164, 174, 184, 194, 204].map((x) => (
+        <rect key={x} x={x} y={84} width={6} height={18} fill="#ffffff" />
+      ))}
+      <rect x={160} y={106} width={50} height={40} fill={BIKE_LANE} />
+      <BikeMark x={185} y={138} angle={-90} />
+      <rect x={160} y={147} width={50} height={5} fill="#ffffff" />
+      <Cyclist x={172} y={120} />
+      <Cyclist x={198} y={122} />
+      <Car x={185} y={178} you />
+      <rect x={232} y={98} width={10} height={26} rx={3} fill={NAVY} />
+      <circle cx={237} cy={104} r={3.4} fill="#e5322d" />
+      <circle cx={237} cy={111} r={3.4} fill="#4b5563" />
+      <circle cx={237} cy={118} r={3.4} fill="#4b5563" />
+      <Label x={102} y={130} anchor="end">
+        śluza dla rowerów
+      </Label>
+      <line x1={104} y1={127} x2={158} y2={127} stroke={NAVY} strokeWidth={1} />
+      <Label x={102} y={154} anchor="end">
+        tu stajesz (P-14)
+      </Label>
+      <line x1={104} y1={151} x2={158} y2={150} stroke={NAVY} strokeWidth={1} />
+      <Label x={102} y={96} anchor="end">
+        przejście
+      </Label>
+      <Label x={316} y={300} anchor="end">
+        pas dla rowerów
+      </Label>
+    </>
+  );
+}
+
+/** One-way street with a contraflow bike lane: cyclists come towards you. */
+function BikeContraflow({ id }: { id: string }) {
+  return (
+    <>
+      <rect x={100} y={0} width={120} height={320} fill={ASPHALT} />
+      <rect x={100} y={0} width={22} height={320} fill={BIKE_LANE} />
+      <line
+        x1={122}
+        y1={0}
+        x2={122}
+        y2={320}
+        stroke="#ffffff"
+        strokeWidth={1.6}
+      />
+      <BikeMark x={111} y={260} angle={90} />
+      <BikeMark x={111} y={60} angle={90} />
+      <Cyclist x={111} y={130} angle={180} />
+      <path d="M111 146 L111 196" {...fwd(id)} />
+      <Car x={175} y={250} you />
+      <path d="M175 232 L175 120" {...fwd(id)} />
+      <g transform="translate(244 236)">
+        <line x1={0} y1={0} x2={0} y2={60} stroke={NAVY} strokeWidth={2} />
+        <rect
+          x={-14}
+          y={-28}
+          width={28}
+          height={28}
+          rx={3}
+          fill="#1d5bbf"
+          stroke="#ffffff"
+          strokeWidth={1.5}
+        />
+        <path
+          d="M0 -24 L-7 -14 L-2.5 -14 L-2.5 -4 L2.5 -4 L2.5 -14 L7 -14 Z"
+          fill="#ffffff"
+        />
+        <rect
+          x={-14}
+          y={2}
+          width={28}
+          height={16}
+          rx={2}
+          fill="#ffffff"
+          stroke={NAVY}
+          strokeWidth={1}
+        />
+        <text
+          y={9}
+          textAnchor="middle"
+          fontSize={5.2}
+          fontWeight={700}
+          fill={NAVY}
+        >
+          Nie dotyczy
+        </text>
+        <BikeMark x={0} y={14} />
+      </g>
+      <Label x={94} y={136} anchor="end">
+        rowerzysta
+      </Label>
+      <Label x={94} y={150} anchor="end">
+        z przeciwka
+      </Label>
+      <Label x={316} y={190} anchor="end">
+        D-3 z tabliczką
+      </Label>
+      <Label x={316} y={30} anchor="end">
+        dla aut ruch
+      </Label>
+      <Label x={316} y={44} anchor="end">
+        jednokierunkowy
+      </Label>
+    </>
+  );
+}
+
+/** Bike crossing: give way to the cyclist on the crossing, no stopping 10 m before it. */
+function BikeCrossing({ id }: { id: string }) {
+  return (
+    <>
+      <rect x={110} y={0} width={100} height={320} fill={ASPHALT} />
+      <rect x={0} y={130} width={110} height={20} fill={BIKE_LANE} />
+      <rect x={210} y={130} width={110} height={20} fill={BIKE_LANE} />
+      <rect
+        x={110}
+        y={130}
+        width={100}
+        height={20}
+        fill={BIKE_LANE}
+        opacity={0.85}
+      />
+      <CrossingSquares x0={112} x1={210} y0={130} y1={150} />
+      <line
+        x1={160}
+        y1={0}
+        x2={160}
+        y2={128}
+        stroke="#ffffff"
+        strokeWidth={1.4}
+        strokeDasharray="12 10"
+      />
+      <line
+        x1={160}
+        y1={152}
+        x2={160}
+        y2={320}
+        stroke="#ffffff"
+        strokeWidth={1.4}
+        strokeDasharray="12 10"
+      />
+      <Cyclist x={150} y={140} angle={90} />
+      <Badge x={150} y={118} n={1} />
+      <Cyclist x={60} y={140} angle={90} />
+      <Car x={185} y={250} you />
+      <path d="M185 232 L185 168" {...fwd(id)} />
+      <line
+        x1={226}
+        y1={152}
+        x2={226}
+        y2={222}
+        stroke={NAVY}
+        strokeWidth={1.2}
+      />
+      <line
+        x1={220}
+        y1={152}
+        x2={232}
+        y2={152}
+        stroke={NAVY}
+        strokeWidth={1.2}
+      />
+      <line
+        x1={220}
+        y1={222}
+        x2={232}
+        y2={222}
+        stroke={NAVY}
+        strokeWidth={1.2}
+      />
+      <Label x={238} y={184} anchor="start">
+        10 m bez
+      </Label>
+      <Label x={238} y={198} anchor="start">
+        zatrzymania
+      </Label>
+      <Label x={150} y={90}>
+        na przejeździe:
+      </Label>
+      <Label x={150} y={104}>
+        przepuszczasz
+      </Label>
+      <Label x={56} y={172}>
+        dojeżdża:
+      </Label>
+      <Label x={56} y={186}>
+        uważaj na niego
+      </Label>
+    </>
+  );
+}
+
 export function ExamFigure({
   figure,
   id,
@@ -624,6 +1040,10 @@ export function ExamFigure({
       {figure === "park-angled" && <Angled id={id} />}
       {figure === "park-parallel" && <Parallel id={id} />}
       {figure === "u-turn" && <UTurn id={id} />}
+      {figure === "bike-right-turn" && <BikeRightTurn id={id} />}
+      {figure === "bike-box" && <BikeBox />}
+      {figure === "bike-contraflow" && <BikeContraflow id={id} />}
+      {figure === "bike-crossing" && <BikeCrossing id={id} />}
     </svg>
   );
 }
