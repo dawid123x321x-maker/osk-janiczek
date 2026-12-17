@@ -12,19 +12,21 @@ export const metadata: Metadata = {
   alternates: { canonical: "/demo-egzaminu" },
 };
 
-async function Demo() {
+async function Demo({ searchParams }: { searchParams: Promise<{ start?: string }> }) {
   await connection(); // new random questions on every visit
   const supabase = createAnonServerClient();
   const { data, error } = supabase ? await supabase.rpc("demo_exam") : { data: null, error: null };
   if (error) console.error("demo_exam failed", error.message);
   const questions = ((data ?? []) as Omit<Row, "correct">[]).map(toExam);
-  return <DemoExam questions={questions} />;
+  const { start } = await searchParams;
+  // A new draw remounts the demo (fresh film links after a long pause on the intro).
+  return <DemoExam key={questions.map((q) => q.id).join(",")} questions={questions} autoStart={start === "1"} />;
 }
 
-export default function DemoPage() {
+export default function DemoPage({ searchParams }: { searchParams: Promise<{ start?: string }> }) {
   return (
     <Suspense fallback={<p className="p-6 text-slate-600">Losuję pytania…</p>}>
-      <Demo />
+      <Demo searchParams={searchParams} />
     </Suspense>
   );
 }

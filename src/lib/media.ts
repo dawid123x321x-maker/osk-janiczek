@@ -11,9 +11,11 @@ const enc = (s: string) => encodeURIComponent(s).replace(/[!'()*]/g, (c) => `%${
 
 /**
  * Short-lived signed GET link to a private R2 object (SigV4 query signing).
+ * Valid for 60 to 70 minutes after the page is rendered: a whole exam (up to 25 min) or a long
+ * practice series must not outlive its links, because videos are only fetched when shown.
  * Returns null when R2 keys are not configured, so pages still render without media.
  */
-export function signedMediaUrl(key: string, expiresSeconds = 900, now = new Date()): string | null {
+export function signedMediaUrl(key: string, expiresSeconds = 3600, now = new Date()): string | null {
   const accessKey = process.env.R2_ACCESS_KEY_ID;
   const secret = process.env.R2_SECRET_ACCESS_KEY;
   if (!accessKey || !secret || !key) return null;

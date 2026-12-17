@@ -23,14 +23,20 @@ export async function startExam() {
 
 export async function answerExam(attempt: string, idx: number, choice: Choice | null): Promise<{ ok: boolean }> {
   await requireUser();
-  const { error } = await (await db()).rpc("answer_exam", { attempt, idx, choice });
-  if (error) console.error("answer_exam failed", error.message);
-  return { ok: !error };
+  const supabase = await db();
+  const { error } = await supabase.rpc("answer_exam", { attempt, idx, choice });
+  if (!error) return { ok: true };
+  // A retry after a lost response: the answer may already be saved, which is fine.
+  const { data } = await supabase.from("exam_attempts").select("answers").eq("id", attempt).maybeSingle();
+  if (data && (data.answers as unknown[]).length > idx) return { ok: true };
+  console.error("answer_exam failed", error.message);
+  return { ok: false };
 }
 
-export async function finishExam(attempt: string): Promise<void> {
+/** Grades the attempt. The browser then opens the result page (a retry is safe: grading runs once). */
+export async function finishExam(attempt: string): Promise<{ ok: boolean }> {
   await requireUser();
   const { error } = await (await db()).rpc("finish_exam", { attempt });
   if (error) console.error("finish_exam failed", error.message);
-  redirect(`/panel/egzamin/${attempt}/wynik`);
+  return { ok: !error };
 }
