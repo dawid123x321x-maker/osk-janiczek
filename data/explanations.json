@@ -3193,10 +3193,10 @@
  },
  {
   "id": 10421,
-  "explanation": "Nie. Na nagraniu nie ma znaku D-42 „obszar zabudowany”, który oznacza wjazd na taki obszar.",
+  "explanation": "Nie. Przy prawej krawędzi stoi znak D-43 „koniec obszaru zabudowanego”. Wyjeżdżasz więc z obszaru zabudowanego, a nie na niego wjeżdżasz.",
   "source": "§ 58 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Znak przy prawej krawędzi na ostatniej klatce jest nieczytelny."
+  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 3). Proszę sprawdzić na filmie."
  },
  {
   "id": 10432,
@@ -3228,10 +3228,10 @@
  },
  {
   "id": 10480,
-  "explanation": "Nie. Jedziesz drogą ekspresową lub autostradą. Zatrzymywać się wolno na niej tylko w miejscach do tego wyznaczonych, na przykład na parkingu.",
+  "explanation": "Nie. Tablica zapowiadająca MOP (miejsce obsługi podróżnych) i bariery po obu stronach wskazują, że jedziesz drogą ekspresową lub autostradą. Zatrzymywać się wolno na niej tylko w miejscach do tego wyznaczonych, na przykład na MOP.",
   "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
-  "note": "Nie widzę znaku początku drogi ekspresowej na klatkach; wnioskuję z wyglądu drogi."
+  "note": "Uzupełnione o tablicę MOP widoczną na pierwszej klatce. Znaku początku drogi ekspresowej nie widać, więc rodzaj drogi jest wnioskiem z oznakowania. Proszę sprawdzić na filmie."
  },
  {
   "id": 10497,
@@ -8156,10 +8156,10 @@
  },
  {
   "id": 9371,
-  "explanation": "Nie. Znak przy skrzyżowaniu zabrania wjazdu na wprost.",
-  "source": "§ 17 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Przed skrzyżowaniem, pod znakiem A-7 „ustąp pierwszeństwa”, stoi znak C-4 „nakaz jazdy w lewo za znakiem”. Na tym skrzyżowaniu musisz skręcić w lewo, więc jazda na wprost jest zabroniona.",
+  "source": "§ 35 ust. 1 pkt 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj znaku (B-2 lub znak nakazu)."
+  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 3). Proszę sprawdzić na filmie."
  },
  {
   "id": 9425,
@@ -13560,10 +13560,10 @@
  },
  {
   "id": 2212,
-  "explanation": "Tak. Sygnału dźwiękowego możesz użyć, gdy trzeba ostrzec o niebezpieczeństwie. Tu taka sytuacja zachodzi.",
-  "source": "art. 29 ust. 1 ustawy Prawo o ruchu drogowym",
+  "explanation": "Tak. Jedziesz przez miasto, a z prawej strony tuż przed Tobą wyjeżdża na jezdnię samochód. W obszarze zabudowanym sygnału dźwiękowego wolno użyć tylko w razie bezpośredniego niebezpieczeństwa, a taka sytuacja tu zachodzi.",
+  "source": "art. 29 ust. 1 i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 3). Proszę sprawdzić na filmie."
  },
  {
   "id": 2340,
@@ -14358,10 +14358,10 @@
  },
  {
   "id": 8360,
-  "explanation": "Nie. W tej sytuacji nie ma znaku D-3 „droga jednokierunkowa”, więc nie jesteś informowany o drodze jednokierunkowej.",
-  "source": "§ 44 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Widoczny znak to C-5 „nakaz jazdy prosto”, a nie D-3 „droga jednokierunkowa”. C-5 nakazuje kierunek jazdy, ale nie informuje, że droga jest jednokierunkowa.",
+  "source": "§ 35 ust. 1 pkt 5 i § 44 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 3). Proszę sprawdzić na filmie."
  },
  {
   "id": 8363,
@@ -14491,10 +14491,10 @@
  },
  {
   "id": 9372,
-  "explanation": "Nie. Za widocznym znakiem nie wolno zatrzymać pojazdu częściowo na chodniku.",
-  "source": "§ 28 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Przy prawej krawędzi stoi znak B-36 „zakaz zatrzymywania się”. Za nim nie wolno zatrzymać pojazdu po tej stronie drogi, także częściowo na chodniku.",
+  "source": "§ 28 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 3). Proszę sprawdzić na filmie."
  },
  {
   "id": 9376,
