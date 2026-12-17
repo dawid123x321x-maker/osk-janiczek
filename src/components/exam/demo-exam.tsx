@@ -112,7 +112,7 @@ function Intro({ count, onStart }: { count: number; onStart: () => void }) {
       )}
       <p className="text-[14px] leading-relaxed text-slate-600">
         Demo losuje pytania z wybranej puli. Kursanci OSK Piotr Janiczek mają w panelu całą oficjalną bazę, naukę po działach i wyjaśnienia
-        każdej odpowiedzi.
+        każdej odpowiedzi. Pytania, filmy i zdjęcia: katalog pytań egzaminacyjnych Ministerstwa Infrastruktury.
       </p>
     </div>
   );
