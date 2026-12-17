@@ -96,7 +96,10 @@ export type ExamFigure =
   | "bike-right-turn"
   | "bike-box"
   | "bike-contraflow"
-  | "bike-crossing";
+  | "bike-crossing"
+  | "bus-lane"
+  | "door-zone"
+  | "motorway-merge";
 
 /** Own check question for topics the official bank does not cover (practical exam). Not saved to progress. */
 export type SelfCheck = {
