@@ -1,7 +1,8 @@
 name: Testy strony (produkcja)
 
-# Read-only smoke tests of the public site: pages load without errors, login is required for
-# the panels, security headers are set, the form steps work (nothing is sent), the demo starts.
+# End-to-end tests of production after every deployment and daily: public pages, the enrollment
+# form steps (nothing is sent), the demo, and the student and admin panels on two test accounts
+# (whole mock exam, topic tests, every lesson, admin pages read only). Logins are in repo secrets.
 on:
   schedule:
     - cron: "30 5 * * *" # daily, 6:30 / 7:30 in Poland
@@ -13,7 +14,7 @@ jobs:
     # After a deployment only when Vercel finished the production one.
     if: github.event_name != 'deployment_status' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,3 +26,7 @@ jobs:
       - run: npm run test:e2e -- --reporter=line
         env:
           BASE_URL: https://osk-janiczek.vercel.app
+          E2E_STUDENT_EMAIL: ${{ secrets.E2E_STUDENT_EMAIL }}
+          E2E_STUDENT_PASSWORD: ${{ secrets.E2E_STUDENT_PASSWORD }}
+          E2E_ADMIN_EMAIL: ${{ secrets.E2E_ADMIN_EMAIL }}
+          E2E_ADMIN_PASSWORD: ${{ secrets.E2E_ADMIN_PASSWORD }}

@@ -46,3 +46,6 @@ __pycache__/
 # playwright
 /test-results/
 /playwright-report/
+
+# saved logins of the e2e test accounts
+/tests/.auth/

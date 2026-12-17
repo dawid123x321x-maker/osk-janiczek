@@ -180,7 +180,7 @@ export function LessonBlocks({ blocks, id }: { blocks: LessonBlock[]; id: string
                 key={i}
                 className="flex flex-col gap-4 rounded-3xl bg-navy-950 p-5 text-white sm:flex-row sm:items-center sm:p-6"
               >
-                <ul className="flex shrink-0 gap-3">
+                <ul className="flex flex-wrap gap-3 sm:max-w-[60%] sm:shrink-0">
                   {g.codes.map((code) => {
                     const s = getSign(code);
                     return (
