@@ -4,7 +4,11 @@ import { AuthCard } from "@/components/auth/auth-card";
 import { LoginForm } from "@/components/auth/login-form";
 import { site } from "@/content/site";
 
-export const metadata: Metadata = { title: "Logowanie", robots: { index: false } };
+export const metadata: Metadata = {
+  title: "Logowanie",
+  description: `Logowanie do panelu kursanta ${site.shortName}: kurs teorii, testy z działów i egzamin próbny na oficjalnej bazie pytań.`,
+  robots: { index: false },
+};
 
 const notices: Record<string, string> = {
   wylaczony: `Dostęp do panelu jest wyłączony. Jeśli to pomyłka, zadzwoń do ośrodka: ${site.phone}.`,

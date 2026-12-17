@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { BrandMark } from "@/components/brand-mark";
-import { site } from "@/content/site";
+import { nav, site } from "@/content/site";
 
 export function SiteFooter() {
   const year = 2026;
@@ -18,10 +18,14 @@ export function SiteFooter() {
           </p>
         </div>
         <FooterCol title="Ośrodek">
-          <FooterLink href="/#kurs">Kurs kat. B</FooterLink>
-          <FooterLink href="/#jak-zdobyc">Jak zdobyć prawo jazdy</FooterLink>
-          <FooterLink href="/#nauka-online">Nauka online</FooterLink>
-          <FooterLink href="/#faq">Pytania i odpowiedzi</FooterLink>
+          {/* Same names as the main menu (contact has its own column). */}
+          {nav
+            .filter((item) => item.href !== "/#kontakt")
+            .map((item) => (
+              <FooterLink key={item.href} href={item.href}>
+                {item.label}
+              </FooterLink>
+            ))}
           <FooterLink href="/demo-egzaminu">Darmowy egzamin próbny</FooterLink>
           <FooterLink href="/zapisy">Zapisy</FooterLink>
         </FooterCol>

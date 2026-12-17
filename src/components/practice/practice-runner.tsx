@@ -103,8 +103,8 @@ export function PracticeRunner({
             {wrong === 0
               ? "Bez błędu. Te pytania masz opanowane."
               : finish
-                ? `Błędne odpowiedzi: ${wrong}. Wrócą w teście z działu, w trybie „Powtórz błędne”.`
-                : `Błędne odpowiedzi: ${wrong}. Wrócą w trybie „Powtórz błędne”.`}
+                ? `Błędne odpowiedzi: ${wrong}. Wrócą w kolejnych seriach testu z działu, aż odpowiesz dobrze.`
+                : `Błędne odpowiedzi: ${wrong}. Wrócą w kolejnych seriach, aż odpowiesz dobrze. Możesz też od razu je powtórzyć.`}
           </p>
         </div>
         {finish ?? (
@@ -167,7 +167,7 @@ export function PracticeRunner({
               muted
               playsInline
               controls
-              preload="metadata"
+              preload={q.media.poster ? "none" : "metadata"}
               className="aspect-video w-full bg-navy-950 object-contain"
             />
           ) : (
