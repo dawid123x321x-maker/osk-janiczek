@@ -9,6 +9,7 @@ import { SaveForm } from "@/components/app/save-form";
 import { Input, Label, Textarea } from "@/components/ui/field";
 import { formatDate } from "@/lib/admin/labels";
 import { requireAdmin } from "@/lib/auth";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { createSessionClient } from "@/lib/supabase/session";
 
 export default async function StudentPage({
@@ -23,11 +24,17 @@ export default async function StudentPage({
   const { data: s } = await supabase
     .from("profiles")
     .select(
-      "id, role, first_name, last_name, email, phone, is_active, exam_date, admin_notes, created_at, must_change_password",
+      "id, role, first_name, last_name, email, phone, is_active, exam_date, created_at, must_change_password",
     )
     .eq("id", id)
     .maybeSingle();
   if (!s || s.role !== "student") notFound();
+  // Internal notes are not readable with a session (students would see their own); server key only.
+  const { data: notes } = (await createAdminClient()
+    ?.from("profiles")
+    .select("admin_notes")
+    .eq("id", id)
+    .maybeSingle()) ?? { data: null };
   const name = `${s.first_name ?? ""} ${s.last_name ?? ""}`.trim();
 
   return (
@@ -106,7 +113,7 @@ export default async function StudentPage({
               <Textarea
                 id="adminNotes"
                 name="adminNotes"
-                defaultValue={s.admin_notes ?? ""}
+                defaultValue={notes?.admin_notes ?? ""}
                 maxLength={2000}
               />
             </div>

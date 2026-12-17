@@ -7,6 +7,7 @@ import { SaveForm } from "@/components/app/save-form";
 import { requireAdmin } from "@/lib/auth";
 import { toExam, type Row } from "@/lib/exam/questions";
 import { SECTIONS } from "@/lib/learn/sections";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { createSessionClient } from "@/lib/supabase/session";
 
 const PAGE = 10;
@@ -31,7 +32,8 @@ export default async function ExplanationsPage({
   const section = SECTIONS.some((x) => x.id === sp.dzial)
     ? sp.dzial
     : undefined;
-  const supabase = (await createSessionClient())!;
+  // The "to check" notes are internal: read with the server key after the admin check above.
+  const supabase = createAdminClient() ?? (await createSessionClient())!;
 
   const base = () =>
     supabase
