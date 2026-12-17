@@ -98,7 +98,7 @@ export const examOverview: Lesson = {
             "Egzaminator zwraca szczególną uwagę na to, jak wykonujesz manewry i jak zachowujesz się wobec innych uczestników ruchu.",
             "Ocenia, czy dostrzegasz zagrożenia, zanim się pojawią, i czy skutecznie reagujesz, gdy już są.",
             "Patrzy, jak używasz kierownicy, pedałów, biegów i przełączników.",
-            "Najwięcej waży to, czy dbasz o bezpieczeństwo najsłabszych: pieszych, rowerzystów, dzieci, osób starszych.",
+            "Szczególnie patrzy, czy dbasz o bezpieczeństwo najsłabszych: pieszych, rowerzystów, dzieci, osób starszych.",
           ],
         },
       ],
@@ -119,20 +119,20 @@ export const examOverview: Lesson = {
   examples: [],
   traps: [
     "Polecenie egzaminatora nie jest ważniejsze od znaku. Egzaminator nie może polecić czegoś niezgodnego z przepisami, a jeśli się przejęzyczy, Ty i tak jedziesz zgodnie ze znakami.",
-    "Najechanie kołem na zewnętrzną linię łuku albo dotknięcie pachołka kończy egzamin bez drugiej próby. Przy kategorii B nie liczą się linie wewnętrzne wyznaczające pole zatrzymania.",
+    "Przejechanie kołem przez zewnętrzną linię łuku albo najechanie lub potrącenie pachołka kończy egzamin bez drugiej próby. Na linię zewnętrzną nie wolno nawet najechać, więc traktuj ją jak ścianę. Przy kategorii B nie liczą się linie wewnętrzne wyznaczające pole zatrzymania.",
     "Dwa błędy w różnych zadaniach to nie to samo co dwa błędy w jednym zadaniu. Oblewają dopiero dwa błędy w tym samym zadaniu albo jeden z 18 błędów z tabeli nr 9.",
   ],
   quiz: [],
   checks: [
     {
-      q: "Na łuku cofasz i tylnym kołem najeżdżasz na zewnętrzną linię pasa. Co dalej?",
+      q: "Na łuku cofasz i tylnym kołem przejeżdżasz przez zewnętrzną linię pasa. Co dalej?",
       options: [
         "Powtarzasz zadanie, bo to pierwszy błąd.",
         "Egzamin kończy się wynikiem negatywnym, nie wyjeżdżasz na miasto.",
         "Egzaminator odnotowuje błąd i przechodzicie do wzniesienia.",
       ],
       correct: 1,
-      why: "Od 30 czerwca 2025 r. przejechanie kołem przez linię wyznaczającą zewnętrzną krawędź stanowiska kończy egzamin na placu (§ 12 ust. 2 pkt 1).",
+      why: "Przejechanie kołem przez linię wyznaczającą zewnętrzną krawędź stanowiska kończy egzamin na placu i nie wyjeżdżasz na miasto (§ 12 ust. 2 pkt 1).",
     },
     {
       q: "Na wzniesieniu gaśnie Ci silnik. Co się dzieje?",
@@ -173,7 +173,7 @@ export const examOverview: Lesson = {
   ],
   summary: [
     "Egzamin praktyczny: najpierw plac (przygotowanie i czynności kontrolne, łuk, wzniesienie), potem co najmniej 40 minut w ruchu drogowym.",
-    "Linia zewnętrzna łuku albo pachołek: koniec egzaminu bez drugiej próby.",
+    "Koło za zewnętrzną linią łuku albo pachołek: koniec egzaminu bez drugiej próby.",
     "Każde inne zadanie możesz raz wykonać źle. Drugi błąd w tym samym zadaniu oznacza wynik negatywny.",
     "18 zachowań z tabeli nr 9 oblewa od razu.",
     "Po egzaminie egzaminator omawia wynik i przyczyny.",

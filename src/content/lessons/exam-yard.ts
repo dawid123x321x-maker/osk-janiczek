@@ -58,7 +58,7 @@ export const examYard: Lesson = {
         {
           kind: "list",
           items: [
-            "Pozycyjne, mijania, drogowe, przeciwmgłowe: włączasz przełącznikiem, sprawdzasz kontrolkę na desce i wysiadasz zobaczyć, czy świecą właściwe lampy (drogowe są tylko z przodu).",
+            "Pozycyjne, mijania, drogowe, przeciwmgłowe (jeśli auto je ma): włączasz przełącznikiem, sprawdzasz kontrolkę na desce i wysiadasz zobaczyć, czy świecą właściwe lampy (drogowe są tylko z przodu).",
             "Kierunkowskazy i awaryjne: włączasz i obchodzisz auto, wszystkie lampy mają migać.",
             "Stop: naciskasz hamulec. Cofania: zapłon, sprzęgło, wsteczny. Tych świateł sam nie zobaczysz z fotela, więc wolno poprosić egzaminatora, żeby powiedział, czy się świecą.",
           ],
@@ -92,7 +92,7 @@ export const examYard: Lesson = {
         {
           kind: "rule",
           title: "Czego nie wolno",
-          text: "Nie możesz najechać kołem na linie wyznaczające zewnętrzne krawędzie pasa ani dotknąć pachołka. To kończy egzamin. Linie wewnętrzne, które wyznaczają pole zatrzymania, przy kategorii B nie są błędem. Zatrzymanie się przed polem albo za nim jest błędem zadania i oznacza drugą próbę.",
+          text: "Nie najeżdżasz kołem na linie wyznaczające zewnętrzne krawędzie pasa i nie dotykasz pachołków. Przejechanie kołem przez linię zewnętrzną albo najechanie lub potrącenie pachołka kończy egzamin od razu. Samo najechanie na linię jest błędem zadania, ale granicę między najechaniem a przejechaniem ocenia egzaminator, więc nie ryzykuj. Linie wewnętrzne, które wyznaczają pole zatrzymania, przy kategorii B nie są błędem. Zatrzymanie się przed polem albo za nim jest błędem zadania i oznacza drugą próbę.",
           law: [
             examReg("tabela nr 3 załącznika nr 1, poz. 6"),
             examReg("§ 12 ust. 2"),
@@ -132,7 +132,7 @@ export const examYard: Lesson = {
   traps: [
     "Przy płynach nie musisz niczego dolewać. Wystarczy pokazać zbiornik i powiedzieć, jak odczytujesz poziom.",
     "Światła stop i cofania wolno sprawdzić, prosząc egzaminatora o potwierdzenie. Nie musisz kombinować z odbiciem w szybie.",
-    "Przy kategorii B linia wewnętrzna pola zatrzymania nie jest błędem, ale linia zewnętrzna pasa kończy egzamin.",
+    "Przy kategorii B linia wewnętrzna pola zatrzymania nie jest błędem. Koło za linią zewnętrzną pasa kończy egzamin, a samo najechanie na nią jest już błędem.",
     "Na wzniesieniu hamulec postojowy jest obowiązkowy, nawet jeśli umiesz ruszyć bez niego.",
   ],
   quiz: [6368, 6371, 6372, 6378, 6441, 3722, 4484, 6336, 6373, 3861],
@@ -187,7 +187,7 @@ export const examYard: Lesson = {
   summary: [
     "Przygotowanie: fotel, lusterka, zagłówek na wysokości głowy, pas, zamknięte drzwi.",
     "Czynności kontrolne: jedna z pięciu (płyny albo klakson) i jedno z ośmiu świateł, razem 5 minut. Płynów nie dolewasz.",
-    "Łuk: zatrzymanie w polu zatrzymania na końcu i na starcie. Linia zewnętrzna albo pachołek kończą egzamin.",
+    "Łuk: zatrzymanie w polu zatrzymania na końcu i na starcie. Koło za linią zewnętrzną albo pachołek kończą egzamin.",
     "Wzniesienie: hamulec postojowy obowiązkowy, najwyżej 0,2 m do tyłu, silnik nie gaśnie.",
   ],
   practice: "pojazd",

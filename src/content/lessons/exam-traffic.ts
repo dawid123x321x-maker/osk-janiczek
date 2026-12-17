@@ -32,7 +32,7 @@ export const examTraffic: Lesson = {
             "Jedno parkowanie i zawracanie z użyciem wstecznego.",
             "Hamowanie do zatrzymania we wskazanym miejscu.",
             "Jazda ekonomiczna: zmiana biegów i hamowanie silnikiem.",
-            "Węzeł drogowy (wjazd i zjazd), przejazd kolejowy i tunel, jeśli są w pobliżu. Torowisko tramwajowe tylko w miastach z tramwajami, więc w Nowym Sączu go nie ma.",
+            "Węzeł drogowy (wjazd i zjazd), przejazd kolejowy i tunel, jeśli są dostępne. Gdy są dalej niż 2,5 km od placu, o przejeździe przez nie decyduje egzaminator. Torowisko tramwajowe tylko w miastach z tramwajami, więc w Nowym Sączu go nie ma.",
           ],
         },
         {
@@ -81,13 +81,13 @@ export const examTraffic: Lesson = {
           kind: "figure",
           figure: "u-turn",
           title: "Zawracanie z użyciem wstecznego",
-          text: "Na drodze dwukierunkowej egzaminator wskazuje miejsce z bramą, wjazdem albo zatoką. Mijasz wjazd, cofasz do niego i wyjeżdżasz w przeciwnym kierunku. Cofając, ustępujesz pierwszeństwa wszystkim.",
+          text: "Na drodze dwukierunkowej egzaminator wskazuje miejsce. Możesz wykorzystać bramę, wjazd albo zatokę, ale zawracanie musi odbyć się z użyciem wstecznego. Najprostszy sposób: mijasz wjazd po prawej stronie, cofasz do niego, skręcając w prawo, i wyjeżdżasz przodem w lewo. Cofając, ustępujesz pierwszeństwa wszystkim.",
         },
         {
           kind: "rule",
           title: "Zawracanie zgodnie z przepisami",
           text: "Sygnalizujesz zamiar, ustępujesz pierwszeństwa i nie zawracasz tam, gdzie jest to zabronione: na moście, w tunelu, na drodze jednokierunkowej, za znakiem B-23. Wyjeżdżając z bramy na drogę, włączasz się do ruchu i ustępujesz wszystkim, także pieszym.",
-          law: [art("22", "6"), art("23", "1", " pkt 3"), art("17", "1")],
+          law: [art("22", "6"), art("23", "1", " pkt 3"), art("17", "2")],
         },
         {
           kind: "text",
@@ -125,7 +125,7 @@ export const examTraffic: Lesson = {
     "Przy parkowaniu prostopadłym i skośnym egzaminator sprawdza, czy można wysiąść z obu stron. Auto dosunięte do jednej linii może zostać uznane za błąd, nawet jeśli mieści się w miejscu.",
     "Zawracanie z użyciem wstecznego nie zwalnia z przepisów. Nie cofasz do bramy, jeśli zakazuje tego znak, jesteś na moście albo w tunelu, a pieszy na chodniku ma pierwszeństwo.",
     "Toczenie się na luzie albo z wciśniętym sprzęgłem przed skrzyżowaniem egzaminator może uznać za błąd w zadaniu „hamowanie silnikiem”.",
-    "Czwórka przed 50 km/h. Jazda po mieście na trójce przy 50 km/h to za wysokie obroty.",
+    "Czwórka przed 50 km/h. Jazda po mieście na trójce przy 50 km/h to błąd w zadaniu „zmiana biegów”, nawet jeśli obroty wydają się w porządku.",
   ],
   quiz: [10076, 10077, 1696, 4596, 6054, 2501, 6199, 6201, 1466, 1497],
   checks: [
@@ -162,7 +162,7 @@ export const examTraffic: Lesson = {
       why: "Zadanie zawracania na drodze jednojezdniowej dwukierunkowej musi odbyć się z użyciem biegu wstecznego (tabela nr 6, poz. 12).",
     },
     {
-      q: "Parkujesz równolegle i tylnym kołem dotykasz krawężnika. Co to oznacza?",
+      q: "Parkujesz równolegle i tylnym kołem najeżdżasz na krawężnik. Co to oznacza?",
       options: [
         "Nic, krawężnik nie ma znaczenia.",
         "Błąd zadania: przy parkowaniu równoległym nie wolno najechać na krawężnik.",

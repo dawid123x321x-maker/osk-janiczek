@@ -396,10 +396,10 @@ function Perpendicular({ id }: { id: string }) {
         ),
       )}
       <path
-        d={`M14 ${top + 130} L${ex - 52} ${top + 130} C${ex - 6} ${top + 130} ${ex} ${top + 96} ${ex} ${top + 30}`}
+        d={`M306 ${top + 130} L${ex + 52} ${top + 130} C${ex + 6} ${top + 130} ${ex} ${top + 96} ${ex} ${top + 30}`}
         {...fwd(id)}
       />
-      <Car x={36} y={top + 130} angle={90} you />
+      <Car x={284} y={top + 130} angle={-90} you />
       <line
         x1={0}
         y1={top + 158}
@@ -410,7 +410,10 @@ function Perpendicular({ id }: { id: string }) {
         strokeDasharray="10 8"
       />
       <Label x={ex - 10} y={top + depth + 22} anchor="end" light>
-        miejsce wskazane przez egzaminatora
+        miejsce wskazane
+      </Label>
+      <Label x={ex - 10} y={top + depth + 36} anchor="end" light>
+        przez egzaminatora
       </Label>
       <Label x={10} y={top + 196} anchor="start" light>
         wjazd przodem, wyjazd tyłem, jedna korekta
@@ -436,7 +439,7 @@ function Angled({ id }: { id: string }) {
       {starts.map((x) => (
         <line
           key={x}
-          x1={x + dx}
+          x1={x - dx}
           y1={top}
           x2={x}
           y2={top + depth}
@@ -450,17 +453,17 @@ function Angled({ id }: { id: string }) {
           i === empty || i === 3 ? null : (
             <Car
               key={x}
-              x={x + step / 2 + dx / 2}
+              x={x + step / 2 - dx / 2}
               y={top + depth / 2}
-              angle={30}
+              angle={-30}
             />
           ),
         )}
       <path
-        d={`M14 ${top + 120} L${starts[empty] - 40} ${top + 120} C${starts[empty] - 10} ${top + 120} ${starts[empty] + 4} ${top + 80} ${starts[empty] + step / 2 + dx / 2 + 4} ${top + 26}`}
+        d={`M306 ${top + 120} L${starts[empty] + step + 40} ${top + 120} C${starts[empty] + step + 10} ${top + 120} ${starts[empty] + step - 4} ${top + 80} ${starts[empty] + step / 2 - dx / 2 - 4} ${top + 26}`}
         {...fwd(id)}
       />
-      <Car x={36} y={top + 120} angle={90} you />
+      <Car x={284} y={top + 120} angle={-90} you />
       <line
         x1={0}
         y1={top + 158}
@@ -474,7 +477,7 @@ function Angled({ id }: { id: string }) {
         wjazd przodem, wyjazd tyłem, jedna korekta
       </Label>
       <Label x={160} y={top - 12}>
-        wjeżdżasz od strony, w którą pochylone są miejsca
+        miejsca pochylone w kierunku Twojej jazdy
       </Label>
     </>
   );
@@ -552,50 +555,53 @@ function Parallel({ id }: { id: string }) {
         cofasz, potem prostujesz
       </Label>
       <Label x={86} y={266} anchor="start" light>
-        bez dotykania krawężnika
+        bez najeżdżania na krawężnik
       </Label>
     </>
   );
 }
 
-/** U-turn using a driveway on the right: past it, reverse in, leave to the left. */
+/** U-turn using a driveway on the right of the car: past it, reverse in turning right, leave forwards to the left. */
 function UTurn({ id }: { id: string }) {
   return (
     <>
-      <rect x={0} y={150} width={320} height={80} fill={ASPHALT} />
-      <rect x={196} y={70} width={44} height={82} fill="#59637a" />
+      <rect x={0} y={90} width={320} height={80} fill={ASPHALT} />
+      <rect x={146} y={168} width={44} height={82} fill="#59637a" />
       <line
         x1={0}
-        y1={190}
+        y1={130}
         x2={320}
-        y2={190}
+        y2={130}
         stroke="#ffffff"
         strokeWidth={1.4}
         strokeDasharray="14 10"
       />
-      <rect x={190} y={62} width={56} height={8} fill={NAVY} />
-      <Label x={218} y={54}>
+      <rect x={140} y={250} width={56} height={8} fill={NAVY} />
+      <Label x={168} y={274}>
         brama, wjazd
       </Label>
-      <path d="M20 212 L250 212" {...fwd(id)} />
-      <Label x={60} y={244}>
-        1. mijasz wjazd i stajesz
+      <path d="M20 152 L214 152" {...fwd(id)} />
+      <Label x={20} y={190} anchor="start">
+        1. mijasz wjazd
       </Label>
-      <path d="M262 206 C240 200 218 196 218 150 L218 112" {...back(id)} />
-      <Label x={316} y={112} anchor="end">
-        2. cofasz
+      <Label x={20} y={204} anchor="start">
+        i stajesz
       </Label>
-      <Label x={316} y={126} anchor="end">
-        do wjazdu
+      <path d="M226 158 C196 160 168 166 168 196 L168 222" {...back(id)} />
+      <Label x={316} y={200} anchor="end">
+        2. cofasz do wjazdu,
+      </Label>
+      <Label x={316} y={214} anchor="end">
+        skręcając w prawo
       </Label>
       <path
-        d="M212 118 L212 150 C212 170 196 172 150 172 L40 172"
+        d="M162 218 L162 140 C162 112 140 110 110 110 L30 110"
         {...fwd(id)}
       />
-      <Label x={100} y={140}>
-        3. wyjeżdżasz w lewo
+      <Label x={160} y={70}>
+        3. wyjeżdżasz przodem w lewo
       </Label>
-      <Car x={276} y={212} angle={90} you />
+      <Car x={240} y={152} angle={90} you />
     </>
   );
 }
