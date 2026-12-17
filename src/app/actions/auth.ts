@@ -3,7 +3,13 @@
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { site } from "@/content/site";
+import { ipBucket, rateLimited, recordEvent, valueBucket } from "@/lib/rate-limit";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { createSessionClient } from "@/lib/supabase/session";
+
+/** Failed sign-ins allowed per device and per account in 15 minutes. */
+const MAX_FAILED_LOGINS = 10;
+const LOGIN_WINDOW_SECONDS = 15 * 60;
 
 export type FormState = { status: "idle" | "error" | "success"; message?: string };
 
@@ -19,11 +25,23 @@ export async function signIn(_prev: FormState, formData: FormData): Promise<Form
   const supabase = await createSessionClient();
   if (!supabase) return { status: "error", message: `Logowanie jest chwilowo niedostępne. Zadzwoń: ${site.phone}.` };
 
-  const { data, error } = await supabase.auth.signInWithPassword({
-    email: parsed.data.email.trim().toLowerCase(),
-    password: parsed.data.password,
-  });
-  if (error || !data.user) return { status: "error", message: "Nieprawidłowy e-mail lub hasło." };
+  const email = parsed.data.email.trim().toLowerCase();
+  const buckets = [await ipBucket("login"), valueBucket("login-email", email)];
+  const blocked = await Promise.all(
+    buckets.map((b) => rateLimited(b, MAX_FAILED_LOGINS, LOGIN_WINDOW_SECONDS, false)),
+  );
+  if (blocked.some(Boolean)) {
+    return {
+      status: "error",
+      message: `Za dużo nieudanych prób logowania. Spróbuj ponownie za 15 minut albo zadzwoń: ${site.phone}.`,
+    };
+  }
+
+  const { data, error } = await supabase.auth.signInWithPassword({ email, password: parsed.data.password });
+  if (error || !data.user) {
+    await Promise.all(buckets.map(recordEvent));
+    return { status: "error", message: "Nieprawidłowy e-mail lub hasło." };
+  }
 
   const { data: profile } = await supabase
     .from("profiles")
@@ -68,7 +86,10 @@ export async function changePassword(_prev: FormState, formData: FormData): Prom
       message: same ? "Nowe hasło musi być inne niż tymczasowe." : "Nie udało się zmienić hasła. Spróbuj ponownie.",
     };
   }
-  await supabase.rpc("mark_password_changed");
+  // The flag is cleared with the server key only after a real change.
+  const admin = createAdminClient();
+  if (admin) await admin.from("profiles").update({ must_change_password: false }).eq("id", claims.claims.sub);
+  else await supabase.rpc("mark_password_changed");
 
   const { data: profile } = await supabase.from("profiles").select("role").eq("id", claims.claims.sub).maybeSingle();
   redirect(profile?.role === "admin" ? "/admin" : "/panel");

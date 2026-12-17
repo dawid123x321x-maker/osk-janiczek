@@ -123,19 +123,27 @@ export async function createStudent(_prev: ActionState, formData: FormData): Pro
   };
 }
 
-export async function setStudentActive(formData: FormData) {
+export async function setStudentActive(formData: FormData): Promise<{ warning?: string }> {
   const me = await requireAdmin();
   const id = z.uuid().parse(formData.get("id"));
   const active = formData.get("active") === "true";
-  if (id === me.id) return; // an admin can't switch themselves off
+  if (id === me.id) return {}; // an admin can't switch themselves off
 
   const { error } = await (await db()).from("profiles").update({ is_active: active }).eq("id", id);
   if (error) throw new Error("Could not update access");
+  revalidatePath("/admin", "layout");
 
   // Also block signing in at the auth level, so an old session can't be refreshed.
   const admin = createAdminClient();
-  await admin?.auth.admin.updateUserById(id, { ban_duration: active ? "none" : "876000h" });
-  revalidatePath("/admin", "layout");
+  const ban = await admin?.auth.admin.updateUserById(id, { ban_duration: active ? "none" : "876000h" });
+  if (!admin || ban?.error) {
+    return {
+      warning: active
+        ? "Dostęp włączony w panelu, ale logowanie może być nadal zablokowane. Sprawdź klucz SUPABASE_SECRET_KEY w Vercelu."
+        : "Dane kursanta są już zablokowane, ale logowanie nie zostało wyłączone. Sprawdź klucz SUPABASE_SECRET_KEY w Vercelu.",
+    };
+  }
+  return {};
 }
 
 export async function resetStudentPassword(_prev: ActionState, formData: FormData): Promise<ActionState> {

@@ -1,6 +1,8 @@
 "use server";
 
 import { enrollmentSchema, type EnrollState } from "@/lib/enrollment-schema";
+import { ipBucket, rateLimited } from "@/lib/rate-limit";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { createAnonServerClient } from "@/lib/supabase/server";
 import { site } from "@/content/site";
 
@@ -25,7 +27,8 @@ export async function submitEnrollment(_prev: EnrollState, formData: FormData): 
   }
 
   const d = parsed.data;
-  const supabase = createAnonServerClient();
+  // Enrollments are written with the server key (direct public inserts are closed in the database).
+  const supabase = createAdminClient() ?? createAnonServerClient();
 
   if (!supabase) {
     if (process.env.NODE_ENV === "production") {
@@ -37,6 +40,13 @@ export async function submitEnrollment(_prev: EnrollState, formData: FormData): 
     // Local preview without Supabase: log instead of saving.
     console.info("[enrollment:preview]", { ...d, phone: "***", email: "***" });
     return { status: "success", firstName: d.firstName, preview: true };
+  }
+
+  if (await rateLimited(await ipBucket("enroll"), 3, 3600)) {
+    return {
+      status: "error",
+      message: `Z tego urządzenia wysłano już kilka zgłoszeń. Zadzwoń do nas: ${site.phone}, chętnie pomożemy.`,
+    };
   }
 
   const { error } = await supabase.from("enrollments").insert({
