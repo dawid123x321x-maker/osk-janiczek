@@ -78,7 +78,7 @@ export default function PrivacyPage() {
 
       <section className="space-y-3">
         <h2>3. Komu przekazujemy dane</h2>
-        <p>Dane przetwarzają na nasze polecenie dostawcy usług technicznych, z którymi mamy umowy powierzenia:</p>
+        <p>Dane przetwarzają na nasze polecenie dostawcy usług technicznych, na warunkach swoich umów o świadczenie usług:</p>
         <ul>
           <li>Supabase Inc.: baza danych i logowanie, serwery we Frankfurcie (UE),</li>
           <li>Vercel Inc.: hosting strony, serwery we Frankfurcie (UE),</li>
