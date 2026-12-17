@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SignImage } from "@/components/learn/sign-image";
+import { ExamFigure } from "@/components/lessons/exam-figure";
 import { SituationDiagram } from "@/components/lessons/situation-diagram";
 import type { LawRef, LessonBlock } from "@/lib/learn/lesson-types";
 import { getSign } from "@/lib/learn/signs";
@@ -102,8 +103,23 @@ function Legend({
 }
 
 type Diagram = Extract<LessonBlock, { kind: "diagram" }>;
+type Figure = Extract<LessonBlock, { kind: "figure" }>;
+type Drawing = Diagram | Figure;
 
-function DiagramFigure({ b, id }: { b: Diagram; id: string }) {
+function DiagramFigure({ b, id }: { b: Drawing; id: string }) {
+  if (b.kind === "figure") {
+    return (
+      <figure className="flex flex-col overflow-hidden rounded-3xl bg-white ring-1 ring-navy-900/10">
+        <div className="p-3 pb-0">
+          <ExamFigure figure={b.figure} id={id} label={`${b.title}. ${b.text}`} />
+        </div>
+        <figcaption className="flex flex-1 flex-col gap-3 p-5">
+          <p className="font-display text-[17px] font-extrabold text-navy-950">{b.title}</p>
+          <p className="flex-1 text-[15px] leading-relaxed text-navy-950">{b.text}</p>
+        </figcaption>
+      </figure>
+    );
+  }
   return (
     <figure className="flex flex-col overflow-hidden rounded-3xl bg-white ring-1 ring-navy-900/10">
       <div className="p-3 pb-0">
@@ -133,10 +149,10 @@ function DiagramFigure({ b, id }: { b: Diagram; id: string }) {
 
 /** Renders a part of a lesson; consecutive diagrams are laid out side by side. */
 export function LessonBlocks({ blocks, id }: { blocks: LessonBlock[]; id: string }) {
-  const groups: (LessonBlock | Diagram[])[] = [];
+  const groups: (LessonBlock | Drawing[])[] = [];
   for (const b of blocks) {
     const last = groups[groups.length - 1];
-    if (b.kind === "diagram") {
+    if (b.kind === "diagram" || b.kind === "figure") {
       if (Array.isArray(last)) last.push(b);
       else groups.push([b]);
     } else groups.push(b);

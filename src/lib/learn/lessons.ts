@@ -3,6 +3,10 @@ import { documentsLesson } from "@/content/lessons/documents";
 import { driverCondition } from "@/content/lessons/driver-condition";
 import { drivingTechnique } from "@/content/lessons/driving-technique";
 import { emergency } from "@/content/lessons/emergency";
+import { examFailList } from "@/content/lessons/exam-fail-list";
+import { examOverview } from "@/content/lessons/exam-overview";
+import { examTraffic } from "@/content/lessons/exam-traffic";
+import { examYard } from "@/content/lessons/exam-yard";
 import { equalIntersection } from "@/content/lessons/equal-intersection";
 import { firstAidLesson } from "@/content/lessons/first-aid";
 import { maneuvers } from "@/content/lessons/maneuvers";
@@ -28,7 +32,7 @@ import type { Lesson } from "@/lib/learn/lesson-types";
 
 export type * from "@/lib/learn/lesson-types";
 
-/** The theory course in the order of the category B training programme, split into parts. */
+/** The theory course in the order of the category B training programme, split into parts, then the practical exam. */
 export const LESSON_GROUPS: { title: string; lessons: Lesson[] }[] = [
   {
     title: "Znaki i sygnały",
@@ -72,6 +76,10 @@ export const LESSON_GROUPS: { title: string; lessons: Lesson[] }[] = [
       documentsLesson,
       vehicleCondition,
     ],
+  },
+  {
+    title: "Egzamin praktyczny",
+    lessons: [examOverview, examYard, examTraffic, examFailList],
   },
 ];
 

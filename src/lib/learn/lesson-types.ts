@@ -3,7 +3,11 @@ export type Approach = "S" | "W" | "N" | "E";
 export type Move = "straight" | "left" | "right";
 
 /** Straight road layout: lane index from the left and distance from the top (0–320). */
-export type RoadSpot = { lane: number; y: number; /** Sideways shift from the lane centre, in px. */ dx?: number };
+export type RoadSpot = {
+  lane: number;
+  y: number;
+  /** Sideways shift from the lane centre, in px. */ dx?: number;
+};
 
 export type DiagramVehicle = {
   /**
@@ -13,7 +17,14 @@ export type DiagramVehicle = {
   at: Approach | { ring: number } | RoadSpot;
   you?: boolean;
   kind?: "car" | "tram" | "truck" | "emergency";
-  move?: Move | "exit" | "overtake" | "overtake-right" | "merge-left" | "merge-right" | "reverse";
+  move?:
+    | Move
+    | "exit"
+    | "overtake"
+    | "overtake-right"
+    | "merge-left"
+    | "merge-right"
+    | "reverse";
   /** Hazard lights on (both indicators). */
   hazard?: boolean;
   /** Direction indicator that is on. */
@@ -71,7 +82,26 @@ export type LessonBlock =
   | { kind: "rule"; title: string; text: string; law: LawRef[] }
   | { kind: "signs"; codes: string[]; text: string }
   | { kind: "diagram"; title: string; diagram: Diagram; text: string }
-  | { kind: "list"; items: string[] };
+  | { kind: "list"; items: string[] }
+  | { kind: "figure"; figure: ExamFigure; title: string; text: string };
+
+/** Drawings of practical exam tasks (manoeuvring area and parking), see ExamFigure component. */
+export type ExamFigure =
+  | "arc"
+  | "hill"
+  | "park-perpendicular"
+  | "park-angled"
+  | "park-parallel"
+  | "u-turn";
+
+/** Own check question for topics the official bank does not cover (practical exam). Not saved to progress. */
+export type SelfCheck = {
+  q: string;
+  options: string[];
+  /** Index of the correct option. */
+  correct: number;
+  why: string;
+};
 
 export type LessonExample = {
   /** Question number in the official bank (data/questions-b.json). */
@@ -95,6 +125,8 @@ export type Lesson = {
   summary: string[];
   /** Section of practice tests with more questions on the topic. */
   practice: string;
+  /** Own check questions shown in the test part, before the bank questions (if any). */
+  checks?: SelfCheck[];
 };
 
 export const art = (n: string, ust?: string, extra = ""): LawRef => ({
@@ -110,4 +142,12 @@ export const sign = (code: string, name: string): LawRef => ({
 /** Paragraph of the regulation on road signs and signals (Dz.U. 2019 poz. 2310). */
 export const reg = (par: string): LawRef => ({
   label: `${par} rozporządzenia o znakach i sygnałach`,
+});
+
+/**
+ * Regulation on driving tests (Dz.U. 2023 poz. 2659 as amended by Dz.U. 2024 poz. 56 and 2025 poz. 696).
+ * `where` is e.g. "§ 28 ust. 1" or "tabela nr 9 załącznika nr 1".
+ */
+export const examReg = (where: string): LawRef => ({
+  label: `${where.charAt(0).toUpperCase()}${where.slice(1)} rozporządzenia o egzaminowaniu`,
 });
