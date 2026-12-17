@@ -69,7 +69,7 @@ export const firstAidLesson: Lesson = {
           items: [
             "Silne krwawienie tamujesz opatrunkiem uciskowym z gazy lub bandaża. Bez jałowego opatrunku używasz czystej odzieży.",
             "Złamanie unieruchamiasz razem z dwoma sąsiednimi stawami. Przy złamaniu otwartym najpierw zakrywasz ranę, kości nie nastawiasz.",
-            "Oparzenie schładzasz czystą, chłodną wodą przez kilkanaście minut.",
+            "Oparzenie schładzasz czystą, chłodną wodą przez około 20 minut.",
             "Płonącą osobę przewracasz na ziemię i dusisz ogień kocem lub odzieżą.",
             "Koc termoizolacyjny kładziesz srebrną stroną do ciała, gdy chcesz chronić przed wychłodzeniem.",
           ],

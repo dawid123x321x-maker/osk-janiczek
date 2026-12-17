@@ -34,6 +34,10 @@ export const speed: Lesson = {
           text: "Jedziesz z prędkością, przy której panujesz nad autem, biorąc pod uwagę widoczność, stan drogi, pogodę, ładunek i ruch. Jednocześnie nie utrudniasz jazdy innym zbyt wolną jazdą.",
           law: [art("19", "1"), art("19", "2", " pkt 1")],
         },
+        {
+          kind: "text",
+          text: "Przekroczenie prędkości o ponad 50 km/h w obszarze zabudowanym albo na jednojezdniowej drodze dwukierunkowej poza nim kończy się zatrzymaniem prawa jazdy na 3 miesiące. Więcej w lekcji o uprawnieniach i dokumentach.",
+        },
       ],
     },
     {

@@ -34,6 +34,12 @@ export const driverCondition: Lesson = {
         },
         {
           kind: "rule",
+          title: "Okres próbny: 0,0 promila",
+          text: "W okresie próbnym, czyli przez pierwsze 2 lata od zdobycia prawa jazdy (3 lata, jeśli zdobyłeś je przed 18. urodzinami), nie wolno prowadzić nawet po najmniejszej ilości alkoholu ani środka działającego podobnie. Policjant zatrzymuje wtedy prawo jazdy, a starosta cofa uprawnienia.",
+          law: [{ label: "Art. 91 i 103 ustawy o kierujących pojazdami" }, { label: "Art. 135 Prawa o ruchu drogowym" }],
+        },
+        {
+          kind: "rule",
           title: "Wykroczenie albo przestępstwo",
           text: "Jazda po użyciu alkoholu to wykroczenie: grzywna lub areszt i zakaz prowadzenia pojazdów. Jazda w stanie nietrzeźwości to przestępstwo: kara więzienia, wysoka grzywna i zakaz prowadzenia na co najmniej 3 lata. Nie wolno też holować auta, którym kieruje osoba po alkoholu.",
           law: [offences, art("45", "1", " pkt 2")],
@@ -133,7 +139,7 @@ export const driverCondition: Lesson = {
   ],
   quiz: [8416, 8417, 8419, 11506, 3187, 6390, 6322, 6316, 916, 8972],
   summary: [
-    "Od 0,2‰ nie wolno prowadzić. Powyżej 0,5‰ to przestępstwo.",
+    "Od 0,2‰ nie wolno prowadzić. Powyżej 0,5‰ to przestępstwo. W okresie próbnym obowiązuje 0,0‰.",
     "Przed jazdą po leku sprawdzasz ulotkę.",
     "Zmęczony robisz przerwę, zdenerwowany nie jedziesz.",
     "Telefon tylko przez zestaw głośnomówiący.",

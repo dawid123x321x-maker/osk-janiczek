@@ -316,10 +316,10 @@
  },
  {
   "id": 4612,
-  "explanation": "Tak. Sygnalizator nadaje sygnał zielony, który zezwala na wjazd za sygnalizator. Trzeba tylko upewnić się, że za skrzyżowaniem jest miejsce do dalszej jazdy.",
-  "source": "§ 95 ust. 1 pkt 1 i ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Na ostatniej klatce przy skrzyżowaniu może stać policjant. Jeśli kieruje ruchem, jego sygnały są ważniejsze od świateł (art. 5 ust. 2). Proszę sprawdzić na filmie."
+  "explanation": "Tak. Na skrzyżowaniu stoi policjant, który kieruje ruchem, a jego sygnały są ważniejsze od świateł. Policjant jest zwrócony do Ciebie bokiem, a to oznacza zezwolenie na wjazd na skrzyżowanie. Gdyby stał przodem albo tyłem do Ciebie, musiałbyś się zatrzymać, nawet przy zielonym świetle.",
+  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym; § 108 ust. 2 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6130,
@@ -750,14 +750,14 @@
  },
  {
   "id": 10816,
-  "explanation": "Odpowiedź B. Policjant zatrzymuje prawo jazdy za pokwitowaniem, gdy przekroczenie prędkości wynosi więcej niż 50 km/h na obszarze zabudowanym. Przekroczenie o równe 50 km/h nie spełnia tego warunku.",
+  "explanation": "Odpowiedź B. Policjant zatrzymuje prawo jazdy za pokwitowaniem, gdy przekroczenie prędkości wynosi więcej niż 50 km/h na obszarze zabudowanym. Przekroczenie o równe 50 km/h nie spełnia tego warunku. Od 3 marca 2026 r. ta sama zasada działa też na jednojezdniowej drodze dwukierunkowej poza obszarem zabudowanym, ale zawsze chodzi o przekroczenie o więcej niż 50 km/h, więc odpowiedź C nadal jest błędna.",
   "source": "art. 135 ust. 1 pkt 2 lit. a ustawy Prawo o ruchu drogowym",
   "status": "pewne",
   "note": ""
  },
  {
   "id": 10819,
-  "explanation": "Odpowiedź A. Starosta zatrzymuje prawo jazdy decyzją, gdy kierujący przekroczył dopuszczalną prędkość o więcej niż 50 km/h na obszarze zabudowanym. Przekroczenie o równe 50 km/h tego nie powoduje.",
+  "explanation": "Odpowiedź A. Starosta zatrzymuje prawo jazdy decyzją, gdy kierujący przekroczył dopuszczalną prędkość o więcej niż 50 km/h na obszarze zabudowanym. Przekroczenie o równe 50 km/h tego nie powoduje. Od 3 marca 2026 r. to samo dotyczy przekroczenia o więcej niż 50 km/h na jednojezdniowej drodze dwukierunkowej poza obszarem zabudowanym.",
   "source": "art. 102 ust. 1 pkt 4 ustawy o kierujących pojazdami",
   "status": "pewne",
   "note": ""
@@ -841,17 +841,17 @@
  },
  {
   "id": 10898,
-  "explanation": "Odpowiedź B. Policjant zatrzymuje prawo jazdy za przewożenie samochodem osobowym zbyt wielu osób, gdy nadwyżka przekracza 2 osoby ponad liczbę miejsc z dowodu rejestracyjnego. Wyprzedzanie na linii ciągłej i wymijanie na przejeździe kolejowym kończą się mandatem i punktami, ale nie zatrzymaniem prawa jazdy.",
+  "explanation": "Odpowiedź B. Na egzaminie zaznacz B, bo tylko to naruszenie wiąże się z zatrzymaniem prawa jazdy, a pozostałe kończą się mandatem i punktami. Pamiętaj jednak, że według przepisu policjant zatrzymuje prawo jazdy, gdy liczba przewożonych osób przekracza liczbę miejsc w dowodzie rejestracyjnym o więcej niż 2, czyli od 3 osób za dużo (tak brzmi poprawna odpowiedź w pytaniu o 1, 2 albo 3 osoby).",
   "source": "art. 135 ust. 1 pkt 2 lit. b i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Przepis mówi o nadwyżce większej niż 2 osoby, a odpowiedź z bazy brzmi „przekraczającej o dwa”. Proszę sprawdzić, czy wyjaśnienie nie wprowadza w błąd."
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10899,
-  "explanation": "Odpowiedź B. Za przewożenie samochodem osobowym zbyt wielu osób w stosunku do liczby miejsc z pozwolenia czasowego policjant zatrzymuje prawo jazdy, gdy nadwyżka przekracza 2 osoby. Pozostałe naruszenia kończą się mandatem i punktami.",
+  "explanation": "Odpowiedź B. Na egzaminie zaznacz B, bo tylko to naruszenie wiąże się z zatrzymaniem prawa jazdy, a pozostałe kończą się mandatem i punktami. Pamiętaj jednak, że według przepisu policjant zatrzymuje prawo jazdy, gdy liczba przewożonych osób przekracza liczbę miejsc w pozwoleniu czasowym o więcej niż 2, czyli od 3 osób za dużo (tak brzmi poprawna odpowiedź w pytaniu o 1, 2 albo 3 osoby).",
   "source": "art. 135 ust. 1 pkt 2 lit. b i ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Jak w pytaniu 10898: przepis mówi o nadwyżce większej niż 2 osoby. Proszę sprawdzić."
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10930,
@@ -2192,8 +2192,8 @@
  },
  {
   "id": 6401,
-  "explanation": "Odpowiedź A. Z kategorią B możesz kierować samochodem do 3,5 t z przyczepą lekką (do 750 kg). Zespół samochodu osobowego z przyczepą o łącznej DMC 4,5 t wymaga kategorii B z kodem 96 albo BE, a ciągnik z dwiema przyczepami jest niedozwolony.",
-  "source": "art. 6 ust. 1 pkt 6 ustawy o kierujących pojazdami",
+  "explanation": "Odpowiedź A. Z kategorią B możesz kierować samochodem do 3,5 t z przyczepą lekką (do 750 kg). Zespół samochodu osobowego z przyczepą o łącznej DMC 4,5 t wymaga kategorii B+E, bo kod 96 pozwala tylko na zespół do 4250 kg. Ciągnikiem rolniczym z dwiema przyczepami z kategorią B nie pojedziesz.",
+  "source": "art. 6 ust. 1 pkt 6 i ust. 2 ustawy o kierujących pojazdami",
   "status": "pewne",
   "note": ""
  },
