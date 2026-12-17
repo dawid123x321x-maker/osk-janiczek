@@ -2,7 +2,8 @@
 
 import { requireUser } from "@/lib/auth";
 import { learnLinks, type LearnLink } from "@/lib/learn/links";
-import type { Choice } from "@/lib/exam/types";
+import { toExam, type Row } from "@/lib/exam/questions";
+import type { Choice, ExamQuestion } from "@/lib/exam/types";
 import { createSessionClient } from "@/lib/supabase/session";
 
 export type PracticeResult =
@@ -44,4 +45,17 @@ export async function answerPractice(
     source,
     links: explanation ? learnLinks(explanation, source) : [],
   };
+}
+
+/** A fresh signed link for a question's photo or film, when the old one expired during a long session. */
+export async function freshMedia(question: number): Promise<ExamQuestion["media"]> {
+  await requireUser();
+  const supabase = await createSessionClient();
+  if (!supabase || !Number.isInteger(question)) return null;
+  const { data } = await supabase
+    .from("questions")
+    .select("id, text, answer_a, answer_b, answer_c, type, scope, points, media, media_kind")
+    .eq("id", question)
+    .maybeSingle();
+  return data ? toExam(data as Omit<Row, "correct">).media : null;
 }

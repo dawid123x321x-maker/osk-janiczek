@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { answerExam, finishExam } from "@/app/actions/exam";
 import type { ExamQuestion } from "@/lib/exam/types";
 import { ExamRunner } from "./exam-runner";
@@ -15,6 +16,7 @@ export function ExamSession({
   startIndex: number;
   startedAt: number;
 }) {
+  const router = useRouter();
   return (
     <ExamRunner
       label="Egzamin próbny"
@@ -22,7 +24,11 @@ export function ExamSession({
       startIndex={startIndex}
       startedAt={startedAt}
       submitAnswer={(idx, choice) => answerExam(attemptId, idx, choice)}
-      finish={() => finishExam(attemptId)}
+      finish={async () => {
+        const r = await finishExam(attemptId);
+        if (r.ok) router.push(`/panel/egzamin/${attemptId}/wynik`);
+        return r;
+      }}
     />
   );
 }

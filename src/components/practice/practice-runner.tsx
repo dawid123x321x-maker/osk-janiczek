@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, useTransition, type ReactNode } from "react";
-import { answerPractice } from "@/app/actions/practice";
+import { answerPractice, freshMedia } from "@/app/actions/practice";
 import type { Choice, ExamQuestion } from "@/lib/exam/types";
 import type { LearnLink } from "@/lib/learn/links";
 import { cn } from "@/lib/utils";
@@ -38,6 +38,8 @@ export function PracticeRunner({
     questions.map(() => null),
   );
   const [failed, setFailed] = useState(false);
+  // Signed media links last about an hour; a long series asks for a fresh one once per question.
+  const [renewed, setRenewed] = useState<Record<number, ExamQuestion["media"]>>({});
   const [pending, start] = useTransition();
   const router = useRouter();
   const go = (mode: string) => {
@@ -47,6 +49,15 @@ export function PracticeRunner({
   const finished = idx >= questions.length;
   const q = questions[idx];
   const done = results[idx];
+  const media = q && q.id in renewed ? renewed[q.id] : q?.media;
+  const renewMedia = () => {
+    if (!q || q.id in renewed) return;
+    const id = q.id;
+    setRenewed((m) => ({ ...m, [id]: q.media }));
+    void freshMedia(id).then((m) => {
+      if (m) setRenewed((x) => ({ ...x, [id]: m }));
+    });
+  };
 
   function answer(c: Choice) {
     if (done || pending) return;
@@ -158,24 +169,26 @@ export function PracticeRunner({
       </div>
 
       <article className="overflow-hidden rounded-3xl bg-white ring-1 ring-navy-900/10">
-        {q.media &&
-          (q.media.kind === "video" ? (
+        {media &&
+          (media.kind === "video" ? (
             <video
-              key={q.id}
-              src={q.media.url}
-              poster={q.media.poster ?? undefined}
+              key={`${q.id}-${media.url}`}
+              src={media.url}
+              poster={media.poster ?? undefined}
               muted
               playsInline
               controls
-              preload={q.media.poster ? "none" : "metadata"}
+              preload={media.poster ? "none" : "metadata"}
+              onError={renewMedia}
               className="aspect-video w-full bg-navy-950 object-contain"
             />
           ) : (
             // eslint-disable-next-line @next/next/no-img-element -- signed R2 link
             <img
-              key={q.id}
-              src={q.media.url}
+              key={`${q.id}-${media.url}`}
+              src={media.url}
               alt=""
+              onError={renewMedia}
               className="aspect-video w-full bg-navy-950 object-contain"
             />
           ))}
