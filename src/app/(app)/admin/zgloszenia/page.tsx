@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { updateEnrollment } from "@/app/actions/admin";
+import { deleteEnrollment, updateEnrollment } from "@/app/actions/admin";
+import { DeleteButton } from "@/components/app/delete-button";
 import { FilterTabs } from "@/components/app/filter-tabs";
 import { PageTitle } from "@/components/app/page-title";
 import { SaveForm } from "@/components/app/save-form";
@@ -48,7 +49,10 @@ export default async function EnrollmentsPage({ searchParams }: { searchParams: 
 
   return (
     <div className="space-y-8">
-      <PageTitle title="Zgłoszenia" lead="Osoby, które wypełniły formularz „Zapisz się na kurs”. Zadzwoń, zmień status i dopisz notatkę." />
+      <PageTitle
+        title="Zgłoszenia"
+        lead="Osoby, które wypełniły formularz „Zapisz się na kurs”. Zadzwoń, zmień status i dopisz notatkę. Zgłoszenia starsze niż 12 miesięcy, z których nie powstało konto kursanta, usuwają się same."
+      />
       <FilterTabs
         current={status}
         items={[{ value: "all", label: "Wszystkie" }, ...enrollmentStatuses].map((s) => ({
@@ -137,6 +141,13 @@ export default async function EnrollmentsPage({ searchParams }: { searchParams: 
                       Załóż konto kursanta
                     </Link>
                   )}
+                  <DeleteButton
+                    action={deleteEnrollment}
+                    id={e.id}
+                    label="Usuń zgłoszenie"
+                    question="Usunąć to zgłoszenie na zawsze?"
+                    confirmLabel="Tak, usuń"
+                  />
                 </div>
               </div>
             </li>

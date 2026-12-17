@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { updateStudent } from "@/app/actions/admin";
+import { deleteStudent, updateStudent } from "@/app/actions/admin";
 import { AccessSwitch } from "@/components/app/access-switch";
+import { DeleteButton } from "@/components/app/delete-button";
 import { PageTitle } from "@/components/app/page-title";
 import { ProgressOverview } from "@/components/progress/progress-overview";
 import { ResetPassword } from "@/components/app/reset-password";
@@ -127,13 +128,29 @@ export default async function StudentPage({
             </h2>
             <p className="mt-2 mb-5 text-[15px] leading-relaxed text-slate-600">
               Po wyłączeniu kursant nie zaloguje się, ale jego wyniki zostają.
-              Możesz włączyć dostęp ponownie.
+              Możesz włączyć dostęp ponownie. Konto wyłączone dłużej niż 12
+              miesięcy jest usuwane automatycznie.
             </p>
             <AccessSwitch id={s.id} active={s.is_active} name={name} />
           </section>
           <section className="rounded-3xl bg-white p-6 ring-1 ring-navy-900/10 sm:p-8">
             <h2 className="mb-3 text-[18px] font-bold text-navy-950">Hasło</h2>
             <ResetPassword id={s.id} email={s.email ?? ""} />
+          </section>
+          <section className="rounded-3xl bg-white p-6 ring-1 ring-navy-900/10 sm:p-8">
+            <h2 className="text-[18px] font-bold text-navy-950">Usunięcie konta</h2>
+            <p className="mt-2 mb-5 text-[15px] leading-relaxed text-slate-600">
+              Na prośbę kursanta (RODO) albo po zakończeniu szkolenia. Usuwa konto, wyniki egzaminów i postępy.
+              Tego nie da się cofnąć.
+            </p>
+            <DeleteButton
+              action={deleteStudent}
+              id={s.id}
+              label="Usuń konto kursanta"
+              question={`Na pewno usunąć konto: ${name}?`}
+              confirmLabel="Tak, usuń na zawsze"
+              redirectTo="/admin/kursanci"
+            />
           </section>
         </div>
       </div>

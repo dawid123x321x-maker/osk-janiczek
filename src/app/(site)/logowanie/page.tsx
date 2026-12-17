@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { AuthCard } from "@/components/auth/auth-card";
@@ -31,6 +32,13 @@ export default function LoginPage({ searchParams }: { searchParams: Promise<{ bl
             {site.phone}
           </a>
           , nadamy nowe.
+          <span className="mt-3 block text-white/60">
+            Korzystając z panelu, akceptujesz{" "}
+            <Link href="/regulamin" className="underline underline-offset-4 hover:text-white">
+              regulamin
+            </Link>
+            .
+          </span>
         </>
       }
     >

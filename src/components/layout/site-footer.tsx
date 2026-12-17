@@ -46,6 +46,7 @@ export function SiteFooter() {
             Facebook
           </FooterLink>
           <FooterLink href="/polityka-prywatnosci">Polityka prywatności</FooterLink>
+          <FooterLink href="/regulamin">Regulamin</FooterLink>
         </FooterCol>
       </div>
       <div className="border-t border-white/10">

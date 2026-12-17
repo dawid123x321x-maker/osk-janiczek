@@ -10,6 +10,8 @@ export const site = {
   owner: "Piotr Janiczek",
   phone: "606 231 180",
   phoneHref: "tel:+48606231180",
+  /** Contact e-mail for the privacy policy and terms. Empty until the owner provides one. */
+  email: "" as string,
   address: {
     street: "Żegocina 245",
     postalCode: "32-731",

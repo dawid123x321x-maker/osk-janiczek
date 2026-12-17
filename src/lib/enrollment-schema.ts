@@ -23,7 +23,7 @@ export const enrollmentSchema = z.object({
   birthDate: z.iso.date("Podaj datę urodzenia"),
   hasPkk: z.enum(["yes", "no", "unknown"]),
   notes: z.string().trim().max(1000).optional().or(z.literal("")),
-  consentData: z.literal("on", { error: "Ta zgoda jest wymagana, abyśmy mogli się z Tobą skontaktować" }),
+  consentData: z.literal("on", { error: "Zaznacz, abyśmy mogli się z Tobą skontaktować" }),
   consentMarketing: z.literal("on").optional(),
 });
 

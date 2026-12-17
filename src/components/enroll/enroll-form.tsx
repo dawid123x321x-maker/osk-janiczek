@@ -185,11 +185,11 @@ export function EnrollForm({ onDone, layout = "sheet" }: { onDone?: () => void; 
           <Consent
             name="consentData"
             required
-            data-error="Ta zgoda jest wymagana, abyśmy mogli się z Tobą skontaktować"
+            data-error="Zaznacz, abyśmy mogli się z Tobą skontaktować"
             error={errors.consentData}
           >
-            Wyrażam zgodę na przetwarzanie moich danych osobowych przez {site.legalName} w celu kontaktu i obsługi
-            zapisu na kurs. Szczegóły w{" "}
+            Proszę o kontakt w sprawie zapisu na kurs. Wiem, że {site.legalName} użyje moich danych tylko w tym celu, a
+            szczegóły są w{" "}
             <Link href="/polityka-prywatnosci" target="_blank" className="font-medium text-navy-800 underline underline-offset-2">
               polityce prywatności
             </Link>
@@ -222,11 +222,11 @@ export function EnrollForm({ onDone, layout = "sheet" }: { onDone?: () => void; 
             Krok {step + 1} z {steps.length}
           </span>
           {step < steps.length - 1 ? (
-            <Button type="button" variant="navy" onClick={goNext} className="group">
+            <Button key="next" type="button" variant="navy" onClick={goNext} className="group">
               Dalej <ArrowIcon className="size-4" />
             </Button>
           ) : (
-            <Button type="submit" variant="gold" disabled={pending}>
+            <Button key="submit" type="submit" variant="gold" disabled={pending}>
               {pending ? "Wysyłanie…" : "Wyślij zgłoszenie"}
             </Button>
           )}
