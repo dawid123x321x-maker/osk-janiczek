@@ -30,6 +30,7 @@ import { vehicleLights } from "@/content/lessons/vehicle-lights";
 import { vulnerable } from "@/content/lessons/vulnerable";
 import { cyclingInfrastructure } from "@/content/lessons/cycling-infrastructure";
 import { roadExtras } from "@/content/lessons/road-extras";
+import { licencePath } from "@/content/lessons/licence-path";
 import type { Lesson } from "@/lib/learn/lesson-types";
 
 export type * from "@/lib/learn/lesson-types";
@@ -87,7 +88,7 @@ export const LESSON_GROUPS: { title: string; lessons: Lesson[] }[] = [
   },
   {
     title: "Egzamin praktyczny",
-    lessons: [examOverview, examYard, examTraffic, examFailList],
+    lessons: [licencePath, examOverview, examYard, examTraffic, examFailList],
   },
 ];
 
