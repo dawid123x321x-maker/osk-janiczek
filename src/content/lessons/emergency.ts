@@ -28,7 +28,7 @@ export const emergency: Lesson = {
         {
           kind: "rule",
           title: "Korytarz życia",
-          text: "Gdy ruch jest gęsty i utrudnia przejazd: przy dwóch pasach w jednym kierunku auta z lewego pasa zjeżdżają do lewej krawędzi, a z prawego do prawej. Przy trzech i więcej pasach skrajny lewy pas zjeżdża w lewo, a wszystkie pozostałe w prawo.",
+          text: "Gdy ruch jest gęsty i utrudnia przejazd, korytarz tworzysz już wtedy, gdy słyszysz lub widzisz pojazd uprzywilejowany. Przy dwóch pasach w jednym kierunku auta z lewego pasa zjeżdżają jak najbliżej lewej krawędzi swojego pasa, a z prawego jak najbliżej prawej. Przy trzech i więcej pasach skrajny lewy pas zjeżdża w lewo, a wszystkie pozostałe w prawo.",
           law: [art("9", "2")],
         },
         {

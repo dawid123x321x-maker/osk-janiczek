@@ -54,7 +54,7 @@ export const documentsLesson: Lesson = {
         {
           kind: "rule",
           title: "Prawo jazdy przed 18. urodzinami",
-          text: "Kategorię B możesz zdobyć od 17 lat. Do 18. urodzin prawo jazdy jest ważne tylko w Polsce. Przez pierwsze 6 miesięcy, najdłużej do 18. urodzin, jeździsz z pasażerem obok, który ma co najmniej 25 lat, prawo jazdy kategorii B od co najmniej 5 lat, nie miał zakazu prowadzenia w ostatnich 5 latach i jest trzeźwy. Nie może nim być instruktor ani egzaminator.",
+          text: "Kategorię B możesz zdobyć od 17 lat. Do 18. urodzin prawo jazdy jest ważne tylko w Polsce. Przez pierwsze 6 miesięcy, najdłużej do 18. urodzin, jeździsz z pasażerem obok, który ma co najmniej 25 lat, prawo jazdy kategorii B od co najmniej 5 lat, nie miał zakazu prowadzenia w ostatnich 5 latach i jest trzeźwy. Instruktor i egzaminator mogą być takim pasażerem, nawet jeśli nie spełniają warunku wieku i stażu. Jazda bez takiego pasażera to jazda bez uprawnień, bo prawo jazdy w tym czasie uprawnia tylko do jazdy z nim.",
           law: [ukp8a],
         },
         {
@@ -68,7 +68,7 @@ export const documentsLesson: Lesson = {
           items: [
             "Ponad 12 punktów karnych w okresie próbnym: w ciągu 12 miesięcy musisz przejść praktyczne szkolenie w ośrodku doskonalenia techniki jazdy (płyta poślizgowa). Bez niego starosta zatrzymuje prawo jazdy.",
             "2 wykroczenia przeciwko bezpieczeństwu ruchu (np. prędkość, pierwszeństwo, czerwone światło) przedłużają okres próbny o 2 lata.",
-            "3 takie wykroczenia, przestępstwo albo jazda po alkoholu lub bez wymaganego opiekuna obok kończą się cofnięciem uprawnień.",
+            "3 takie wykroczenia, przestępstwo przeciwko bezpieczeństwu w komunikacji, jazda z alkoholem powyżej 0,0 promila albo złamanie zakazów dla kierowcy poniżej 18 lat (przewóz osób poniżej 18 lat bez opiekuna, praca kuriera lub taksówkarza) kończą się cofnięciem uprawnień.",
             "Nie ma obowiązkowego zielonego listka ani niższych limitów prędkości dla nowych kierowców.",
           ],
         },

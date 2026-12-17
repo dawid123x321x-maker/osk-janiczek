@@ -40,7 +40,7 @@ export const passengersCargo: Lesson = {
         {
           kind: "rule",
           title: "Fotelik do 150 cm",
-          text: "Dziecko niższe niż 150 cm jedzie w foteliku lub innym urządzeniu przytrzymującym, dobranym do jego masy i wzrostu i zamontowanym zgodnie z zaleceniami producenta. Nigdy na kolanach dorosłego. Z tyłu dziecko mające co najmniej 135 cm może jechać w samych pasach, gdy fotelika nie da się dopasować.",
+          text: "Dziecko mające mniej niż 150 cm wzrostu jedzie w foteliku lub innym urządzeniu przytrzymującym, dobranym do jego masy i wzrostu i zamontowanym zgodnie z zaleceniami producenta. Nigdy na kolanach dorosłego. Z tyłu dziecko mające co najmniej 135 cm może jechać w samych pasach, gdy fotelika nie da się dopasować.",
           law: [art("39", "3"), art("39", "3a"), art("39", "3b")],
         },
         {
@@ -76,7 +76,7 @@ export const passengersCargo: Lesson = {
         {
           kind: "rule",
           title: "Ładunek wystający",
-          text: "Z tyłu może wystawać najwyżej 2 m, z przodu 0,5 m. Wystający z tyłu dalej niż 0,5 m oznaczasz. Przy samochodzie osobowym i jego przyczepie wystarczy czerwona chorągiewka co najmniej 50 × 50 cm na końcu ładunku. Rowery wozisz np. na dachu albo w uchwycie, który nie zasłania świateł i tablicy.",
+          text: "Z tyłu może wystawać najwyżej 2 m, z przodu najwyżej 0,5 m od przodu auta i nie dalej niż 1,5 m od siedzenia kierowcy. Ładunek wystający z przodu lub z boku oznaczasz zawsze, a wystający z tyłu, gdy wystaje dalej niż 0,5 m. Przy samochodzie osobowym i jego przyczepie wystarczy czerwona chorągiewka co najmniej 50 × 50 cm na końcu ładunku. Rowery wozisz np. na dachu albo w uchwycie, który nie zasłania świateł i tablicy.",
           law: [art("61", "6"), art("61", "8"), art("61", "9")],
         },
       ],
@@ -88,7 +88,7 @@ export const passengersCargo: Lesson = {
         {
           kind: "rule",
           title: "Przyczepa z kategorią B",
-          text: "Z kategorią B pociągniesz przyczepę lekką (do 750 kg dopuszczalnej masy całkowitej) albo cięższą, jeśli cały zespół ma najwyżej 3,5 t. Rzeczywista masa przyczepy nie może przekraczać rzeczywistej masy auta. Zespół jedzie najwyżej 80 km/h na autostradzie, drodze ekspresowej i dwujezdniowej, 70 km/h na innych drogach poza miastem.",
+          text: "Z kategorią B pociągniesz przyczepę lekką (do 750 kg dopuszczalnej masy całkowitej) albo cięższą, jeśli cały zespół ma najwyżej 3,5 t. Rzeczywista masa przyczepy nie może przekraczać rzeczywistej masy auta. Zespół jedzie najwyżej 80 km/h na autostradzie, drodze ekspresowej i drodze dwujezdniowej z co najmniej dwoma pasami w każdym kierunku, 70 km/h na innych drogach poza obszarem zabudowanym i 50 km/h w obszarze zabudowanym.",
           law: [ukp, art("20", "3")],
         },
         {

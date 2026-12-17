@@ -55,7 +55,7 @@ export const parking: Lesson = {
         {
           kind: "rule",
           title: "Inne miejsca",
-          text: "W tunelu, na moście i wiadukcie. Na jezdni i poboczu obok linii ciągłej wyznaczającej krawędź jezdni. Na pasie między jezdniami. Na powierzchni wyłączonej z ruchu. Przy lewej krawędzi jezdni, chyba że jesteś w obszarze zabudowanym na drodze jednokierunkowej lub na jezdni dwukierunkowej o małym ruchu.",
+          text: "W tunelu, na moście i wiadukcie. Na jezdni wzdłuż linii ciągłej, jeśli inne auta musiałyby na nią najeżdżać, żeby Cię minąć. Obok linii ciągłej wyznaczającej krawędź jezdni ani na jezdni, ani na poboczu. Obok przerywanej linii krawędziowej nie na jezdni, ale na poboczu wolno. Na pasie między jezdniami. Bliżej niż 15 m od końca wysepki, gdy z jej prawej strony jest tylko jeden pas. Na drodze dla rowerów, drodze dla pieszych i rowerów oraz pasie dla rowerów. Na powierzchni wyłączonej z ruchu. Przy lewej krawędzi jezdni, chyba że jesteś w obszarze zabudowanym na drodze jednokierunkowej lub na jezdni dwukierunkowej o małym ruchu.",
           law: [
             art("49", "1", " pkt 3, 5, 7 i 8"),
             sign("P-21", "powierzchnia wyłączona"),

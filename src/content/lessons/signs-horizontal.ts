@@ -20,7 +20,7 @@ export const signsHorizontal: Lesson = {
         {
           kind: "rule",
           title: "Przerywana i ciągła",
-          text: "Linię przerywaną możesz przekroczyć, sygnalizując zmianę pasa. Przez linię ciągłą nie wolno przejeżdżać ani na nią najeżdżać. Pojedyncza ciągła oddziela pasy w tym samym kierunku, podwójna ciągła pasy w przeciwnych kierunkach. Linia ostrzegawcza ma długie kreski i krótkie przerwy: zapowiada linię ciągłą albo niebezpieczne miejsce.",
+          text: "Linię przerywaną możesz przekroczyć, sygnalizując zmianę pasa. Przez linię ciągłą nie wolno przejeżdżać ani na nią najeżdżać. Pojedyncza ciągła oddziela pasy w tym samym kierunku, podwójna ciągła pasy w przeciwnych kierunkach. Linia ostrzegawcza ma długie kreski i krótkie przerwy: zapowiada linię ciągłą albo niebezpieczne miejsce. Przerywana linia o podwójnej szerokości oddziela pas ruchu powolnego, pas zanikający albo pas tylko dla zjeżdżających na inną drogę.",
           law: [reg("§ 86 ust. 1, 3, 5 i 7"), art("22", "5")],
         },
         {
@@ -49,7 +49,7 @@ export const signsHorizontal: Lesson = {
         {
           kind: "rule",
           title: "Strzałki kierunkowe",
-          text: "Z pasa ze strzałką kierunkową jedziesz tylko tam, gdzie pokazuje strzałka. Strzałka w lewo na skrajnym lewym pasie pozwala też zawrócić, chyba że zabrania tego znak B-23 albo ruch kieruje sygnalizator z sygnałami dla poszczególnych kierunków.",
+          text: "Z pasa ze strzałką kierunkową jedziesz tylko tam, gdzie pokazuje strzałka. Strzałka w lewo na skrajnym lewym pasie pozwala też zawrócić, chyba że zabrania tego znak B-23 albo ruch na tym pasie kieruje sygnalizator kierunkowy S-3 (światła w kształcie strzałek).",
           law: [reg("§ 87 ust. 1 i 2")],
         },
         {

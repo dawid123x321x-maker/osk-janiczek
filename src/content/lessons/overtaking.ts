@@ -32,7 +32,7 @@ export const overtaking: Lesson = {
         {
           kind: "rule",
           title: "Z lewej strony",
-          text: "Wyprzedzasz z lewej strony. Wyjątki: tramwaj wyprzedzasz z prawej, a pojazd sygnalizujący skręt w lewo też z prawej.",
+          text: "Wyprzedzasz z lewej strony. Wyjątki: tramwaj wyprzedzasz z prawej (z lewej tylko na jezdni jednokierunkowej albo gdy położenie torów nie pozwala z prawej), a pojazd sygnalizujący skręt w lewo też z prawej.",
           law: [art("24", "3"), art("24", "4"), art("24", "5")],
         },
       ],
@@ -44,8 +44,8 @@ export const overtaking: Lesson = {
         {
           kind: "rule",
           title: "Pojazdu silnikowego nie wyprzedzasz",
-          text: "Przy dojeżdżaniu do wierzchołka wzniesienia, na zakręcie oznaczonym znakami ostrzegawczymi i na skrzyżowaniu. Wyjątek od skrzyżowania: rondo i skrzyżowanie, na którym ruch jest kierowany, np. światłami.",
-          law: [art("24", "7")],
+          text: "Przy dojeżdżaniu do wierzchołka wzniesienia, na zakręcie oznaczonym znakami ostrzegawczymi i na skrzyżowaniu. Wyjątek od skrzyżowania: rondo i skrzyżowanie, na którym ruch jest kierowany, np. światłami. Na każdym skrzyżowaniu wolno też wyprzedzić pojazd sygnalizujący skręt, jeśli nie wjeżdżasz przy tym na część jezdni dla przeciwnego kierunku.",
+          law: [art("24", "7"), art("24", "9")],
         },
         {
           kind: "rule",
@@ -56,8 +56,8 @@ export const overtaking: Lesson = {
         {
           kind: "rule",
           title: "Przejścia i przejazdy",
-          text: "Nie wyprzedzasz żadnego pojazdu na przejściu dla pieszych i przejeździe dla rowerów ani bezpośrednio przed nimi, chyba że ruch jest tam kierowany.",
-          law: [art("26", "3"), art("27", "4")],
+          text: "Nie wyprzedzasz żadnego pojazdu na przejściu dla pieszych i przejeździe dla rowerów ani bezpośrednio przed nimi, chyba że ruch jest tam kierowany. Na przejeździe kolejowym i bezpośrednio przed nim nie wyprzedzasz żadnego pojazdu, bez wyjątków.",
+          law: [art("26", "3"), art("27", "4"), art("28", "3")],
         },
         {
           kind: "rule",

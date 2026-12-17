@@ -61,7 +61,7 @@ export const railway: Lesson = {
         {
           kind: "rule",
           title: "Zatrzymanie i postój",
-          text: "Na przejeździe i 10 m przed nim nie wolno się zatrzymać. Postój jest zabroniony po obu stronach drogi od przejazdu do słupka z jedną kreską.",
+          text: "Na przejeździe i bliżej niż 10 m od niego, zarówno przed nim, jak i za nim, nie wolno się zatrzymać, chyba że czekasz na otwarcie przejazdu albo stoisz w korku. Postój jest zabroniony po obu stronach drogi od przejazdu do słupka z jedną kreską.",
           law: [art("49", "1", " pkt 1"), art("49", "2", " pkt 3")],
         },
       ],

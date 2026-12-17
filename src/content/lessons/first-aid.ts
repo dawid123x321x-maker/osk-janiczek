@@ -47,7 +47,7 @@ export const firstAidLesson: Lesson = {
             "Sprawdzasz przytomność: głośno mówisz i delikatnie potrząsasz za ramiona.",
             "Udrażniasz drogi oddechowe: dłoń na czole, odchylasz głowę, unosisz żuchwę.",
             "Przez nie dłużej niż 10 sekund patrzysz, słuchasz i czujesz, czy poszkodowany oddycha.",
-            "Gdy nie oddycha: dzwonisz po pomoc, a potem zaczynasz resuscytację: 30 uciśnięć na środek klatki piersiowej i 2 oddechy ratownicze, w tempie 100–120 uciśnięć na minutę.",
+            "Gdy nie oddycha: dzwonisz po pomoc, a potem zaczynasz resuscytację: 30 uciśnięć na środek klatki piersiowej na głębokość 5–6 cm i 2 oddechy ratownicze, w tempie 100–120 uciśnięć na minutę.",
             "Resuscytację prowadzisz bez przerw do przyjazdu ratowników, do powrotu oddechu albo do wyczerpania sił. Jeśli jest AED, włączasz go i wykonujesz polecenia.",
             "Nieprzytomnego, który oddycha, układasz w pozycji bocznej ustalonej, żeby język i wymiociny nie zatkały dróg oddechowych, i co chwilę sprawdzasz oddech.",
           ],
