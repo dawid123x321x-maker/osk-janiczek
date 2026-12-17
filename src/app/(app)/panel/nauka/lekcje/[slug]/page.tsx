@@ -5,6 +5,7 @@ import { connection } from "next/server";
 import { ExampleCard } from "@/components/lessons/example-card";
 import { LawChips, LessonBlocks } from "@/components/lessons/lesson-blocks";
 import { NewQuizButton } from "@/components/lessons/new-quiz-button";
+import { SelfChecks } from "@/components/lessons/self-checks";
 import { PracticeRunner } from "@/components/practice/practice-runner";
 import { requireUser } from "@/lib/auth";
 import {
@@ -65,11 +66,16 @@ export default async function LessonPage({
   const section = getSection(lesson.practice);
   const quiz = lessonQuiz(lesson.slug);
   const pool = lessonPoolSize(lesson.slug);
+  const checks = lesson.checks ?? [];
+  const hasExamples = lesson.examples.length > 0;
+  const hasTraps = lesson.traps.length > 0;
 
   const toc = [
     ...lesson.parts.map((p) => ({ id: p.id, title: p.title })),
-    { id: "przyklady", title: "Przykłady z egzaminu" },
-    { id: "pulapki", title: "Najczęstsze pułapki" },
+    ...(hasExamples
+      ? [{ id: "przyklady", title: "Przykłady z egzaminu" }]
+      : []),
+    ...(hasTraps ? [{ id: "pulapki", title: "Najczęstsze pułapki" }] : []),
     { id: "test", title: "Sprawdź się" },
     { id: "w-skrocie", title: "W skrócie" },
   ];
@@ -138,100 +144,127 @@ export default async function LessonPage({
         </section>
       ))}
 
-      <section className="space-y-5">
-        <SectionHeading
-          n={num("przyklady")}
-          title="Przykłady z egzaminu"
-          id="przyklady"
-        />
-        <p className="max-w-[68ch] text-[17px] leading-relaxed text-navy-950">
-          Prawdziwe pytania z oficjalnej bazy. Obejrzyj film albo zdjęcie,
-          odpowiedz, a potem przeczytaj omówienie. Te odpowiedzi nie liczą się
-          do postępów.
-        </p>
-        <div className="space-y-6">
-          {lesson.examples.map((e, k) => {
-            const q = lessonExample(e.question);
-            if (!q) return null;
-            const { correct, ...question } = q;
-            return (
-              <ExampleCard
-                key={e.question}
-                n={k + 1}
-                question={question}
-                correct={correct}
-                watch={e.watch}
-                commentary={e.commentary}
-                law={e.law}
-              />
-            );
-          })}
-        </div>
-      </section>
+      {hasExamples && (
+        <section className="space-y-5">
+          <SectionHeading
+            n={num("przyklady")}
+            title="Przykłady z egzaminu"
+            id="przyklady"
+          />
+          <p className="max-w-[68ch] text-[17px] leading-relaxed text-navy-950">
+            Prawdziwe pytania z oficjalnej bazy. Obejrzyj film albo zdjęcie,
+            odpowiedz, a potem przeczytaj omówienie. Te odpowiedzi nie liczą się
+            do postępów.
+          </p>
+          <div className="space-y-6">
+            {lesson.examples.map((e, k) => {
+              const q = lessonExample(e.question);
+              if (!q) return null;
+              const { correct, ...question } = q;
+              return (
+                <ExampleCard
+                  key={e.question}
+                  n={k + 1}
+                  question={question}
+                  correct={correct}
+                  watch={e.watch}
+                  commentary={e.commentary}
+                  law={e.law}
+                />
+              );
+            })}
+          </div>
+        </section>
+      )}
 
-      <section className="space-y-5">
-        <SectionHeading
-          n={num("pulapki")}
-          title="Najczęstsze pułapki"
-          id="pulapki"
-        />
-        <ol className="divide-y divide-navy-900/10 rounded-3xl bg-white ring-1 ring-navy-900/10">
-          {lesson.traps.map((t, k) => (
-            <li
-              key={t}
-              className="flex gap-4 p-5 text-[16px] leading-relaxed text-navy-950"
-            >
-              <span className="font-display text-[15px] font-extrabold text-navy-700 tabular">
-                {k + 1}.
-              </span>
-              {t}
-            </li>
-          ))}
-        </ol>
-      </section>
+      {hasTraps && (
+        <section className="space-y-5">
+          <SectionHeading
+            n={num("pulapki")}
+            title="Najczęstsze pułapki"
+            id="pulapki"
+          />
+          <ol className="divide-y divide-navy-900/10 rounded-3xl bg-white ring-1 ring-navy-900/10">
+            {lesson.traps.map((t, k) => (
+              <li
+                key={t}
+                className="flex gap-4 p-5 text-[16px] leading-relaxed text-navy-950"
+              >
+                <span className="font-display text-[15px] font-extrabold text-navy-700 tabular">
+                  {k + 1}.
+                </span>
+                {t}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
 
       <section className="space-y-5">
         <SectionHeading n={num("test")} title="Sprawdź się" id="test" />
-        <p className="max-w-[68ch] text-[17px] leading-relaxed text-navy-950">
-          {quiz.length} pytań wylosowanych z {pool} pytań z bazy egzaminacyjnej
-          na ten temat. Przy każdym podejściu dostaniesz inny zestaw. Po każdej
-          odpowiedzi zobaczysz, czy była dobra, a wynik zapisuje się w Twoich
-          postępach.
-        </p>
-        <PracticeRunner
-          key={quiz.map((q) => q.id).join("-")}
-          questions={quiz}
-          sectionId={lesson.practice}
-          sectionName="Test"
-          finish={
-            <div className="flex flex-col gap-3 sm:flex-row">
-              <NewQuizButton />
-              {next ? (
-                <Link
-                  href={`/panel/nauka/lekcje/${next.slug}`}
-                  className="flex h-13 items-center justify-center rounded-full bg-gold-500 px-7 text-[16px] font-bold text-navy-950 hover:bg-gold-400"
-                >
-                  Następna lekcja
-                </Link>
-              ) : (
-                <Link
-                  href="/panel/nauka/lekcje"
-                  className="flex h-13 items-center justify-center rounded-full bg-gold-500 px-7 text-[16px] font-bold text-navy-950 hover:bg-gold-400"
-                >
-                  Wszystkie lekcje
-                </Link>
-              )}
-              {section && (
-                <Link
-                  href={`/panel/nauka/dzialy/${section.id}`}
-                  className="flex h-13 items-center justify-center rounded-full bg-white px-7 text-[16px] font-bold text-navy-950 ring-1 ring-navy-900/15 hover:ring-navy-900/35"
-                >
-                  Więcej pytań z działu
-                </Link>
-              )}
-            </div>
-          }
-        />
+        {checks.length > 0 && (
+          <>
+            <p className="max-w-[68ch] text-[17px] leading-relaxed text-navy-950">
+              Tego nie ma w bazie pytań egzaminu teoretycznego, więc pytania
+              przygotowaliśmy sami na podstawie rozporządzenia o egzaminowaniu.
+              Odpowiedzi nie zapisują się w postępach.
+            </p>
+            <SelfChecks checks={checks} />
+          </>
+        )}
+        {quiz.length > 0 && (
+          <>
+            <p className="max-w-[68ch] text-[17px] leading-relaxed text-navy-950">
+              {checks.length > 0 ? "Do tego " : ""}
+              {quiz.length} pytań wylosowanych z {pool} pytań z bazy
+              egzaminacyjnej na ten temat. Przy każdym podejściu dostaniesz inny
+              zestaw. Po każdej odpowiedzi zobaczysz, czy była dobra, a wynik
+              zapisuje się w Twoich postępach.
+            </p>
+            <PracticeRunner
+              key={quiz.map((q) => q.id).join("-")}
+              questions={quiz}
+              sectionId={lesson.practice}
+              sectionName="Test"
+              finish={
+                <div className="flex flex-col gap-3 sm:flex-row">
+                  <NewQuizButton />
+                  {next ? (
+                    <Link
+                      href={`/panel/nauka/lekcje/${next.slug}`}
+                      className="flex h-13 items-center justify-center rounded-full bg-gold-500 px-7 text-[16px] font-bold text-navy-950 hover:bg-gold-400"
+                    >
+                      Następna lekcja
+                    </Link>
+                  ) : (
+                    <Link
+                      href="/panel/nauka/lekcje"
+                      className="flex h-13 items-center justify-center rounded-full bg-gold-500 px-7 text-[16px] font-bold text-navy-950 hover:bg-gold-400"
+                    >
+                      Wszystkie lekcje
+                    </Link>
+                  )}
+                  {section && (
+                    <Link
+                      href={`/panel/nauka/dzialy/${section.id}`}
+                      className="flex h-13 items-center justify-center rounded-full bg-white px-7 text-[16px] font-bold text-navy-950 ring-1 ring-navy-900/15 hover:ring-navy-900/35"
+                    >
+                      Więcej pytań z działu
+                    </Link>
+                  )}
+                </div>
+              }
+            />
+          </>
+        )}
+        {quiz.length === 0 && next && (
+          <Link
+            href={`/panel/nauka/lekcje/${next.slug}`}
+            className="inline-flex h-13 items-center justify-center rounded-full bg-gold-500 px-7 text-[16px] font-bold text-navy-950 hover:bg-gold-400"
+          >
+            Następna lekcja
+          </Link>
+        )}
       </section>
 
       <section className="space-y-5">
@@ -280,8 +313,8 @@ export default async function LessonPage({
       <p className="text-[13px] leading-relaxed text-slate-500">
         Filmy i zdjęcia: oficjalna baza pytań egzaminacyjnych Ministerstwa
         Infrastruktury. Omówienia i schematy: OSK Piotr Janiczek, na podstawie
-        ustawy Prawo o ruchu drogowym i rozporządzenia w sprawie znaków i
-        sygnałów drogowych.
+        ustawy Prawo o ruchu drogowym, rozporządzenia w sprawie znaków i
+        sygnałów drogowych oraz rozporządzenia w sprawie egzaminowania.
       </p>
     </div>
   );
