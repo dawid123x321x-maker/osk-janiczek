@@ -53,6 +53,12 @@ export const vulnerable: Lesson = {
           text: "Rowerzyście na przejeździe dla rowerów ustępujesz pierwszeństwa. Skręcając w drogę poprzeczną, przepuszczasz rowerzystę jadącego na wprost obok Ciebie, także po drodze dla rowerów.",
           law: [art("27", "1"), art("27", "1a")],
         },
+        {
+          kind: "rule",
+          title: "Młodzi na rowerach i hulajnogach",
+          text: "Hulajnogą elektryczną może jechać już 13-latek, a do 18 lat musi mieć kartę rowerową albo prawo jazdy. Dziecko poniżej 16 lat na rowerze, hulajnodze elektrycznej albo urządzeniu transportu osobistego musi mieć kask. Spodziewaj się ich przy szkołach i na osiedlach.",
+          law: [art("33", "1b"), { label: "Art. 7 i 8 ustawy o kierujących pojazdami" }],
+        },
       ],
     },
     {

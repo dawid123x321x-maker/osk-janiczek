@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     q: "Od ilu lat mogę zacząć kurs?",
-    a: "Od marca 2026 r. prawo jazdy kat. B może uzyskać już osoba, która ukończyła 17 lat (za zgodą rodzica i z dodatkowymi zasadami do 18. urodzin). Szkolenie można zacząć kilka miesięcy wcześniej. Przy zapisie sprawdzimy, kiedy w Twoim przypadku można ruszyć.",
+    a: "Od marca 2026 r. prawo jazdy kat. B może uzyskać już osoba, która ukończyła 17 lat (za zgodą rodzica i z dodatkowymi zasadami do 18. urodzin). Kurs można zacząć 3 miesiące wcześniej, czyli od 16 lat i 9 miesięcy, za pisemną zgodą rodzica lub opiekuna, a egzamin państwowy zdać najwcześniej miesiąc przed 17. urodzinami. Do 18. urodzin prawo jazdy jest ważne tylko w Polsce, przez pierwsze pół roku jeździsz z doświadczonym kierowcą obok, a okres próbny trwa 3 lata. Przy zapisie sprawdzimy, kiedy w Twoim przypadku można ruszyć.",
   },
   {
     q: "Czym jest PKK i skąd go wziąć?",
