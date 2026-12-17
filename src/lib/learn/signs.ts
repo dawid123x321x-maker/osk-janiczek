@@ -23,7 +23,14 @@ export const SIGN_GROUPS: { id: string; name: string; short: string }[] = [
   { id: "G", name: "Znaki przed przejazdami kolejowymi", short: "Przejazdy" },
   { id: "AT", name: "Znaki ostrzegawcze dla tramwajów", short: "Tramwajowe" },
   { id: "P", name: "Znaki poziome", short: "Poziome" },
+  { id: "T", name: "Tabliczki do znaków", short: "Tabliczki" },
+  { id: "S", name: "Sygnały świetlne", short: "Sygnalizatory" },
 ];
+
+/** Plates and traffic lights have descriptions, not quoted names, in the regulation. */
+export function hasQuotedName(s: Pick<Sign, "group">): boolean {
+  return s.group !== "T" && s.group !== "S";
+}
 
 export function getSign(code: string): Sign | undefined {
   return SIGNS.find((s) => s.code.toLowerCase() === code.toLowerCase());
@@ -36,5 +43,5 @@ export function signNeighbours(code: string): { prev?: Sign; next?: Sign } {
 
 /** Text with the sign's own name in quotes, as written in the regulation. */
 export function signTitle(s: Sign): string {
-  return `${s.code} „${s.name}”`;
+  return hasQuotedName(s) ? `${s.code} „${s.name}”` : `${s.code} ${s.name}`;
 }
