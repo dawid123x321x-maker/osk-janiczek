@@ -85,14 +85,18 @@ export type LessonBlock =
   | { kind: "list"; items: string[] }
   | { kind: "figure"; figure: ExamFigure; title: string; text: string };
 
-/** Drawings of practical exam tasks (manoeuvring area and parking), see ExamFigure component. */
+/** Drawings of practical exam tasks and of bicycle infrastructure, see ExamFigure component. */
 export type ExamFigure =
   | "arc"
   | "hill"
   | "park-perpendicular"
   | "park-angled"
   | "park-parallel"
-  | "u-turn";
+  | "u-turn"
+  | "bike-right-turn"
+  | "bike-box"
+  | "bike-contraflow"
+  | "bike-crossing";
 
 /** Own check question for topics the official bank does not cover (practical exam). Not saved to progress. */
 export type SelfCheck = {
@@ -127,6 +131,8 @@ export type Lesson = {
   practice: string;
   /** Own check questions shown in the test part, before the bank questions (if any). */
   checks?: SelfCheck[];
+  /** Text shown above the own check questions; defaults to the practical exam note. */
+  checksIntro?: string;
 };
 
 export const art = (n: string, ust?: string, extra = ""): LawRef => ({

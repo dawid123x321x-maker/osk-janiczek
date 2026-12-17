@@ -205,9 +205,8 @@ export default async function LessonPage({
         {checks.length > 0 && (
           <>
             <p className="max-w-[68ch] text-[17px] leading-relaxed text-navy-950">
-              Tego nie ma w bazie pytań egzaminu teoretycznego, więc pytania
-              przygotowaliśmy sami na podstawie rozporządzenia o egzaminowaniu.
-              Odpowiedzi nie zapisują się w postępach.
+              {lesson.checksIntro ??
+                "Tego nie ma w bazie pytań egzaminu teoretycznego, więc pytania przygotowaliśmy sami na podstawie rozporządzenia o egzaminowaniu. Odpowiedzi nie zapisują się w postępach."}
             </p>
             <SelfChecks checks={checks} />
           </>
