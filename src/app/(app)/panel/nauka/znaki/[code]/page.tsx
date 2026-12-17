@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { SignImage } from "@/components/learn/sign-image";
 import {
   getSign,
+  hasQuotedName,
   SIGNS,
   SIGNS_SOURCE,
   signNeighbours,
@@ -49,7 +50,10 @@ export default async function SignPage({
             {sign.groupName}
           </p>
           <h1 className="mt-1 font-display text-[28px] leading-tight font-extrabold tracking-[-0.01em] text-navy-950 sm:text-[34px]">
-            {sign.code} <span className="font-bold">„{sign.name}”</span>
+            {sign.code}{" "}
+            <span className="font-bold">
+              {hasQuotedName(sign) ? `„${sign.name}”` : sign.name}
+            </span>
           </h1>
         </div>
       </div>
