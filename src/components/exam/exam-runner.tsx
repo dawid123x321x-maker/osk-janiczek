@@ -12,11 +12,35 @@ type Props = {
   startIndex: number;
   /** Exam start, ms since epoch. The 25 minutes count from here. */
   startedAt: number;
+  /** Saves one answer. May resolve to `{ ok: false }` or throw: the runner then retries. */
   submitAnswer: (idx: number, choice: Choice | null) => Promise<unknown>;
-  finish: () => void | Promise<void>;
+  /** Closes the exam. Same retry rules as `submitAnswer`. */
+  finish: () => Promise<unknown>;
   /** Shown in the header, e.g. "Egzamin próbny" or "Demo egzaminu". */
   label: string;
 };
+
+/**
+ * Repeats a server call until it succeeds, waiting 1, 2, 4, 8, 8… s between tries.
+ * A phone losing signal for a moment must not lose an answer: the server accepts answers
+ * strictly in order, so one lost answer would reject every answer after it.
+ */
+async function untilSaved(call: () => Promise<unknown>, setOffline: (v: boolean) => void) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const r = await call();
+      const failed = typeof r === "object" && r !== null && "ok" in r && r.ok === false;
+      if (!failed) {
+        setOffline(false);
+        return;
+      }
+    } catch {
+      // Network error: try again below.
+    }
+    setOffline(true);
+    await new Promise((done) => setTimeout(done, Math.min(1000 * 2 ** attempt, 8000)));
+  }
+}
 
 const pad = (n: number) => String(n).padStart(2, "0");
 const clock = (s: number) => `${pad(Math.floor(s / 60))}:${pad(s % 60)}`;
@@ -33,6 +57,8 @@ export function ExamRunner({
   const [now, setNow] = useState(() => Date.now());
   const [pending, startTransition] = useTransition();
   const lock = useRef(false);
+  const timeUp = useRef(false);
+  const [offline, setOffline] = useState(false);
 
   const q = questions[idx];
   const left = Math.max(
@@ -51,9 +77,9 @@ export function ExamRunner({
       lock.current = true;
       const current = idx;
       startTransition(async () => {
-        await submitAnswer(current, picked);
-        if (current + 1 >= questions.length) {
-          await finish();
+        await untilSaved(() => submitAnswer(current, picked), setOffline);
+        if (current + 1 >= questions.length || timeUp.current) {
+          await untilSaved(finish, setOffline);
         } else {
           lock.current = false;
           setIdx(current + 1);
@@ -63,12 +89,14 @@ export function ExamRunner({
     [idx, questions.length, submitAnswer, finish],
   );
 
-  // Whole exam time is up.
+  // Whole exam time is up. An answer still being saved closes the exam when it is done.
   useEffect(() => {
-    if (left > 0 || lock.current) return;
+    if (left > 0) return;
+    timeUp.current = true;
+    if (lock.current) return;
     lock.current = true;
     startTransition(async () => {
-      await finish();
+      await untilSaved(finish, setOffline);
     });
   }, [left, finish]);
 
@@ -116,6 +144,14 @@ export function ExamRunner({
             active={!isBasic}
           />
         </div>
+        {offline && (
+          <p
+            role="status"
+            className="border-t border-red-200 bg-red-50 px-4 py-2 text-[14px] font-medium text-red-800 sm:px-6"
+          >
+            Brak połączenia z internetem. Twoja odpowiedź jest zapamiętana, ponawiam zapis…
+          </p>
+        )}
       </header>
       <QuestionStep
         key={q.id}

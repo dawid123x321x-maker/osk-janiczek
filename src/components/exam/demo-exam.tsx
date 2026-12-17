@@ -1,17 +1,23 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { demoAnswers } from "@/app/actions/demo";
 import { BrandMark } from "@/components/brand-mark";
 import { EXAM, type Choice, type ExamQuestion, type ReviewQuestion } from "@/lib/exam/types";
 import { ExamReview } from "./exam-review";
 import { ExamRunner } from "./exam-runner";
 
+const STALE_AFTER_MS = 35 * 60 * 1000;
+
 type Stage = { name: "intro" } | { name: "exam"; startedAt: number } | { name: "result"; review: ReviewQuestion[] };
 
-export function DemoExam({ questions }: { questions: ExamQuestion[] }) {
-  const [stage, setStage] = useState<Stage>({ name: "intro" });
+export function DemoExam({ questions, autoStart = false }: { questions: ExamQuestion[]; autoStart?: boolean }) {
+  const router = useRouter();
+  const [stage, setStage] = useState<Stage>(() =>
+    autoStart && questions.length === 32 ? { name: "exam", startedAt: Date.now() } : { name: "intro" },
+  );
   const given = useRef(new Map<number, Choice | null>());
 
   const submitAnswer = useCallback(
@@ -21,13 +27,28 @@ export function DemoExam({ questions }: { questions: ExamQuestion[] }) {
     [questions],
   );
 
+  // Signed film links last about an hour from page load. After a long pause on the intro,
+  // start on a freshly loaded page instead (new questions, fresh links).
+  const loadedAt = useRef(0);
+  useEffect(() => {
+    loadedAt.current = Date.now();
+    if (autoStart) window.history.replaceState(null, "", "/demo-egzaminu");
+  }, [autoStart]);
+  const start = () => {
+    if (Date.now() - loadedAt.current > STALE_AFTER_MS) router.push("/demo-egzaminu?start=1");
+    else setStage({ name: "exam", startedAt: Date.now() });
+  };
+
+  /** Grades on the client with answers from the server. Missing answers mean a failed call: the runner retries. */
   const finish = useCallback(async () => {
     const correct = await demoAnswers(questions.map((q) => q.id));
+    if (questions.some((q) => !correct[q.id])) return { ok: false };
     setStage({
       name: "result",
-      review: questions.map((q) => ({ ...q, correct: correct[q.id] ?? "T", given: given.current.get(q.id) ?? null })),
+      review: questions.map((q) => ({ ...q, correct: correct[q.id], given: given.current.get(q.id) ?? null })),
     });
     window.scrollTo({ top: 0 });
+    return { ok: true };
   }, [questions]);
 
   if (stage.name === "exam") {
@@ -48,7 +69,7 @@ export function DemoExam({ questions }: { questions: ExamQuestion[] }) {
       </header>
 
       <main className="mx-auto max-w-[960px] px-5 py-8 sm:px-8 sm:py-12">
-        {stage.name === "intro" ? <Intro count={questions.length} onStart={() => setStage({ name: "exam", startedAt: Date.now() })} /> : <Result review={stage.review} />}
+        {stage.name === "intro" ? <Intro count={questions.length} onStart={start} /> : <Result review={stage.review} />}
       </main>
     </div>
   );
