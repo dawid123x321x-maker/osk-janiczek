@@ -62,6 +62,7 @@ export const examFailList: Lesson = {
             art("26", "7"),
             art("23", "1", " pkt 3"),
             art("17", "2"),
+            art("11", "5"),
           ],
         },
       ],
@@ -109,7 +110,7 @@ export const examFailList: Lesson = {
           items: [
             "10.1. Na skrzyżowaniu: prawa ręka na równorzędnym, znaki A-7, B-20 i D-1, pojazd z przeciwka przy skręcie w lewo.",
             "10.2. Pojazdom szynowym: tramwaj na skrzyżowaniu równorzędnym ma pierwszeństwo, pociąg zawsze.",
-            "10.3. Rowerzystom: na przejeździe dla rowerzystów i przy skręcie, gdy rowerzysta jedzie prosto drogą dla rowerów, pasem rowerowym albo jezdnią obok Ciebie.",
+            "10.3. Rowerzystom: na przejeździe dla rowerów i przy skręcie, gdy rowerzysta jedzie prosto drogą dla rowerów, pasem rowerowym albo jezdnią obok Ciebie.",
             "10.4. Przy zmianie pasa ruchu: jadącemu pasem, na który wjeżdżasz, i wjeżdżającemu na ten pas z prawej.",
             "10.5. Gdy kierunki ruchu albo tory jazdy przecinają się poza skrzyżowaniem. Wtedy obowiązują te same zasady co na skrzyżowaniu równorzędnym.",
             "10.6. Przy włączaniu się do ruchu: z parkingu, z bramy, z pobocza, ze stacji paliw, z drogi wewnętrznej.",
@@ -138,7 +139,7 @@ export const examFailList: Lesson = {
         {
           kind: "list",
           items: [
-            "11. Zawracanie tam, gdzie jest to zabronione: za znakiem B-23, na moście, w tunelu, na drodze jednokierunkowej, przez linię podwójną ciągłą.",
+            "11. Zawracanie tam, gdzie jest to zabronione: za znakiem B-23, na moście, wiadukcie, w tunelu, na drodze jednokierunkowej. Zawracanie przez linię podwójną ciągłą to dodatkowo punkt 9.",
             "12. Przekroczenie dopuszczalnej prędkości o więcej niż 20 km/h. Pilnuj zmian limitu: koniec obszaru zabudowanego, znaki B-33 i strefy z ograniczeniem prędkości.",
           ],
         },
@@ -161,10 +162,10 @@ export const examFailList: Lesson = {
         {
           kind: "list",
           items: [
-            "13. Nieupewnienie się, czy możesz wyprzedzać: lusterko, martwe pole, widoczność z przodu, czy nikt nie wyprzedza Ciebie i czy auto przed Tobą nie sygnalizuje skrętu w lewo.",
-            "14. Wyprzedzanie na przejeździe dla rowerzystów i bezpośrednio przed nim, przy dojeżdżaniu do wierzchołka wzniesienia, na zakręcie oznaczonym znakami ostrzegawczymi, na skrzyżowaniu, na przejeździe kolejowym i tramwajowym oraz bezpośrednio przed nimi.",
+            "13. Nieupewnienie się, czy możesz wyprzedzać: lusterko, martwe pole, widoczność z przodu, czy nikt nie zaczął wyprzedzać Ciebie i czy auto przed Tobą nie sygnalizuje skrętu, zmiany pasa albo wyprzedzania.",
+            "14. Wyprzedzanie na przejeździe dla rowerów i bezpośrednio przed nim, przy dojeżdżaniu do wierzchołka wzniesienia, na zakręcie oznaczonym znakami ostrzegawczymi, na skrzyżowaniu, na przejeździe kolejowym i tramwajowym oraz bezpośrednio przed nimi.",
             "15. Wyprzedzanie mimo znaku B-25 „zakaz wyprzedzania”.",
-            "16. Wyprzedzanie z niewłaściwej strony: z prawej, gdy nie pozwalają na to przepisy, albo z lewej auta, które sygnalizuje skręt w lewo i zjechało do lewej krawędzi.",
+            "16. Wyprzedzanie z niewłaściwej strony: z prawej, gdy nie pozwalają na to przepisy, albo z lewej auta, które sygnalizuje skręt w lewo. Takie auto wyprzedzasz tylko z prawej.",
           ],
         },
         {
@@ -173,6 +174,7 @@ export const examFailList: Lesson = {
           text: "Wyjątki (ronda, skrzyżowania z sygnalizacją, jezdnie z wyznaczonymi pasami) omawia lekcja „Wyprzedzanie”.",
           law: [
             art("24", "1"),
+            art("24", "5"),
             art("24", "7"),
             art("27", "4"),
             art("28", "3"),
@@ -189,7 +191,7 @@ export const examFailList: Lesson = {
           kind: "list",
           items: [
             "17. Znaczne utrudnienie ruchu przez utratę panowania nad autem, na przykład auto gaśnie i stacza się na skrzyżowaniu albo wjeżdżasz w poślizg.",
-            "18. Nieupewnienie się przed wjazdem na przejazd kolejowy albo tramwajowy, czy nie zbliża się pojazd szynowy. Patrzysz w obie strony, także gdy zapory są podniesione, a światła nie migają. Egzaminator musi widzieć, że obracasz głowę.",
+            "18. Nieupewnienie się przed wjazdem na przejazd kolejowy albo tramwajowy, czy nie zbliża się pojazd szynowy. Patrzysz w obie strony, także gdy zapory są podniesione, a światła nie migają. Obracaj głowę wyraźnie, żeby egzaminator widział, że sprawdzasz.",
           ],
         },
         {

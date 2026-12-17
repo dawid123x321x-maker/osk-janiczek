@@ -21,10 +21,10 @@ export const cyclingInfrastructure: Lesson = {
           kind: "list",
           items: [
             "Droga dla rowerów: osobna od jezdni, oznaczona znakiem C-13, a na nawierzchni często także symbolem roweru P-23. Mogą po niej jechać także hulajnogi elektryczne i urządzenia transportu osobistego.",
-            "Droga dla pieszych i rowerów: wspólna dla pieszych i rowerzystów, oznaczona znakiem z symbolami C-13 i C-16 na jednej tarczy. Kreska pozioma między nimi oznacza, że piesi i rowerzyści korzystają z całej szerokości drogi. Kreska pionowa oznacza dwie części obok siebie: osobno dla rowerów i osobno dla pieszych, po stronach pokazanych na znaku.",
+            "Znak z symbolami C-13 i C-16 na jednej tarczy. Kreska pozioma między nimi to droga dla pieszych i rowerów: piesi i rowerzyści korzystają z całej jej szerokości. Kreska pionowa to droga dla rowerów i droga dla pieszych położone obok siebie, po stronach pokazanych na znaku.",
             "Pas ruchu dla rowerów: część jezdni dla rowerów jadących w jednym kierunku, oznaczona symbolem P-23. Jest na tej samej jezdni co Ty, obok Twojego pasa.",
             "Śluza dla rowerów: część jezdni przed skrzyżowaniem, na całej szerokości jezdni albo pasa, w której rowerzyści czekają przed Tobą.",
-            "Przejazd dla rowerzystów: miejsce, gdzie rowerzyści przecinają jezdnię, oznaczone znakiem D-6a albo D-6b i kwadratami P-11 na jezdni.",
+            "Przejazd dla rowerów: miejsce, gdzie rowerzyści przecinają jezdnię, oznaczone znakiem D-6a albo D-6b i kwadratami P-11 na jezdni.",
           ],
         },
         {
@@ -35,8 +35,8 @@ export const cyclingInfrastructure: Lesson = {
         {
           kind: "rule",
           title: "Rowerzysta na jezdni to nic dziwnego",
-          text: "Rowerzysta musi korzystać z drogi dla rowerów, drogi dla pieszych i rowerów albo pasa ruchu dla rowerów tylko wtedy, gdy są wyznaczone dla kierunku, w którym jedzie albo skręca. W innych miejscach jedzie jezdnią, przy prawej krawędzi. Hulajnoga elektryczna bez drogi albo pasa dla rowerów jedzie jezdnią, na której limit wynosi najwyżej 30 km/h, i sama może jechać najwyżej 20 km/h.",
-          law: [art("33", "1"), art("33a", "1"), art("20", "6")],
+          text: "Rowerzysta musi korzystać z drogi dla rowerów, drogi dla pieszych i rowerów albo pasa ruchu dla rowerów tylko wtedy, gdy są wyznaczone dla kierunku, w którym jedzie albo skręca. W innych miejscach jedzie poboczem, jeśli nadaje się do jazdy, a jeśli nie, jezdnią przy prawej krawędzi. Chodnikiem tylko wyjątkowo, na przykład z dzieckiem do 10 lat albo w ulewę. Hulajnoga elektryczna bez drogi albo pasa dla rowerów jedzie jezdnią, na której limit wynosi najwyżej 30 km/h, i sama może jechać najwyżej 20 km/h.",
+          law: [art("33", "1"), art("16", "5"), art("33", "5"), art("33a", "1"), art("20", "6")],
         },
       ],
     },
@@ -102,7 +102,11 @@ export const cyclingInfrastructure: Lesson = {
           kind: "rule",
           title: "D-3 z tabliczką „Nie dotyczy” i symbolem roweru",
           text: "Ulica jest jednokierunkowa dla aut, ale rowery jeżdżą nią w obu kierunkach. Zwykle mają wyznaczony pas z symbolem roweru, a na ulicy z limitem najwyżej 30 km/h mogą jechać pod prąd także bez pasa. Spodziewasz się rowerzystów jadących z przeciwka, trzymasz się prawej strony i wymijasz ich z bezpiecznym odstępem.",
-          law: [sign("D-3", "droga jednokierunkowa"), reg("§ 91 ust. 2")],
+          law: [
+            sign("D-3", "droga jednokierunkowa"),
+            reg("§ 44 ust. 2 i 3"),
+            reg("§ 91 ust. 2"),
+          ],
         },
         {
           kind: "figure",
@@ -118,12 +122,12 @@ export const cyclingInfrastructure: Lesson = {
     },
     {
       id: "przejazd",
-      title: "Przejazd dla rowerzystów i droga dla rowerów w poprzek",
+      title: "Przejazd dla rowerów i droga dla rowerów w poprzek",
       blocks: [
         {
           kind: "rule",
           title: "Ustępujesz rowerzyście, który jest na przejeździe",
-          text: "Zbliżając się do przejazdu dla rowerzystów, zachowujesz szczególną ostrożność i ustępujesz pierwszeństwa rowerzyście, osobie na hulajnodze elektrycznej albo na urządzeniu transportu osobistego, która jest na przejeździe. Nie musisz zatrzymywać się przed każdym rowerzystą, który dopiero dojeżdża, ale musisz być na to gotowy: zasada ograniczonego zaufania każe zwolnić, gdy widzisz, że nie zwolni.",
+          text: "Zbliżając się do przejazdu dla rowerów, zachowujesz szczególną ostrożność i ustępujesz pierwszeństwa rowerzyście, osobie na hulajnodze elektrycznej albo na urządzeniu transportu osobistego, która jest na przejeździe. Nie musisz zatrzymywać się przed każdym rowerzystą, który dopiero dojeżdża, ale musisz być na to gotowy: zasada ograniczonego zaufania każe zwolnić, gdy widzisz, że nie zwolni.",
           law: [art("27", "1"), art("4")],
         },
         {
@@ -135,13 +139,13 @@ export const cyclingInfrastructure: Lesson = {
         {
           kind: "rule",
           title: "Nie wyprzedzasz i nie stajesz",
-          text: "Nie wolno wyprzedzać żadnego pojazdu na przejeździe dla rowerzystów ani bezpośrednio przed nim, chyba że ruch jest tam kierowany. Nie wolno też zatrzymać się na przejeździe i 10 m przed nim. Na jezdni dwukierunkowej z dwoma pasami ruchu ten zakaz obowiązuje również 10 m za przejazdem.",
+          text: "Nie wolno wyprzedzać żadnego pojazdu na przejeździe dla rowerów ani bezpośrednio przed nim, chyba że ruch jest tam kierowany. Nie wolno też zatrzymać się na przejeździe i 10 m przed nim. Na jezdni dwukierunkowej z dwoma pasami ruchu ten zakaz obowiązuje również 10 m za przejazdem.",
           law: [art("27", "4"), art("49", "1", " pkt 2")],
         },
         {
           kind: "figure",
           figure: "bike-crossing",
-          title: "Przejazd dla rowerzystów",
+          title: "Przejazd dla rowerów",
           text: "Rowerzysta na przejeździe jedzie pierwszy. Ten, który dopiero dojeżdża, jeszcze nie ma pierwszeństwa, ale jedziesz tak, żeby móc się zatrzymać, jeśli wjedzie.",
         },
       ],
@@ -183,18 +187,22 @@ export const cyclingInfrastructure: Lesson = {
         "Co jest pod znakiem D-3 po prawej i co jest namalowane na jezdni z lewej?",
       commentary:
         "Pod znakiem D-3 „droga jednokierunkowa” jest tabliczka „Nie dotyczy” z symbolem roweru, a przy lewej krawędzi jezdni wyznaczono pas z symbolem roweru. Dla aut ulica jest jednokierunkowa, ale rowerzyści jadą nią w obu kierunkach, więc musisz się spodziewać rowerzystów z przeciwka.",
-      law: [sign("D-3", "droga jednokierunkowa"), reg("§ 91 ust. 2")],
+      law: [
+        sign("D-3", "droga jednokierunkowa"),
+        reg("§ 44 ust. 2"),
+        reg("§ 91 ust. 2"),
+      ],
     },
     {
       question: 8282,
       watch: "Gdzie jest rowerzysta, kiedy kończysz skręt w prawo?",
       commentary:
-        "Za skrętem jest przejazd dla rowerzystów, a rowerzysta już na nim jest. Rowerzyście na przejeździe ustępujesz pierwszeństwa, także zaraz po skręcie, więc nie masz pierwszeństwa. Na egzaminie praktycznym nieustąpienie rowerzyście kończy egzamin od razu.",
+        "Za skrętem jest przejazd dla rowerów, a rowerzysta już na nim jest. Rowerzyście na przejeździe ustępujesz pierwszeństwa, także zaraz po skręcie, więc nie masz pierwszeństwa. Na egzaminie praktycznym nieustąpienie rowerzyście kończy egzamin od razu.",
       law: [art("27", "1"), art("27", "1a")],
     },
   ],
   traps: [
-    "Na przejeździe dla rowerzystów ustępujesz rowerzyście, który jest na przejeździe. Inaczej niż przy pieszych przepis nie mówi o rowerzyście „wjeżdżającym”, ale zasada ograniczonego zaufania i tak każe być gotowym do hamowania.",
+    "Na przejeździe dla rowerów ustępujesz rowerzyście, który jest na przejeździe. Inaczej niż przy pieszych przepis nie mówi o rowerzyście „wjeżdżającym”, ale zasada ograniczonego zaufania i tak każe być gotowym do hamowania.",
     "Przy czerwonym świetle przed śluzą stajesz przed linią P-14, czyli przed śluzą, a nie przy przejściu. Stanięcie w śluzie to zatrzymanie w miejscu zabronionym.",
     "Ulica jednokierunkowa z tabliczką „Nie dotyczy” i rowerem pod znakiem D-3 nie przestaje być jednokierunkowa dla Ciebie. Zmienia się tylko to, że z przeciwka jadą rowerzyści.",
     "Na pasie ruchu dla rowerów nie wolno się zatrzymać nawet na chwilę, także „tylko żeby ktoś wysiadł”.",
@@ -247,14 +255,14 @@ export const cyclingInfrastructure: Lesson = {
       why: "Skręcając w drogę poprzeczną, ustępujesz rowerzyście jadącemu na wprost po jezdni, pasie ruchu dla rowerów lub drodze dla rowerów, którą opuszczasz (art. 27 ust. 1a).",
     },
     {
-      q: "Jak blisko przejazdu dla rowerzystów wolno Ci się zatrzymać przed nim?",
+      q: "Chcesz zatrzymać auto przed przejazdem dla rowerów, żeby wysadzić pasażera. Jak blisko przejazdu wolno Ci stanąć?",
       options: [
         "Tuż przed nim.",
         "Nie bliżej niż 10 m.",
         "Nie bliżej niż 5 m.",
       ],
       correct: 1,
-      why: "Zatrzymanie na przejeździe dla rowerów i w odległości mniejszej niż 10 m przed nim jest zabronione (art. 49 ust. 1 pkt 2).",
+      why: "Zatrzymanie na przejeździe dla rowerów i w odległości mniejszej niż 10 m przed nim jest zabronione (art. 49 ust. 1 pkt 2). Zakaz nie dotyczy zatrzymania wynikającego z ruchu, na przykład przed czerwonym światłem albo żeby przepuścić rowerzystę (art. 49 ust. 4).",
     },
   ],
   summary: [
