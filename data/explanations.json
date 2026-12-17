@@ -12412,10 +12412,10 @@
  },
  {
   "id": 2945,
-  "explanation": "Nie. Droga jest wąska, bez wyznaczonych pasów, i lekko skręca, a przed samochodem z przeciwka jedzie rowerzysta. Nie masz widoczności ani dość miejsca, żeby bezpiecznie wyprzedzić.",
-  "source": "art. 24 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "explanation": "Nie. Przed wyprzedzaniem musisz mieć odpowiednią widoczność i dość miejsca. Tu tych warunków nie ma.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "note": "Z klatek nie wiem na pewno, czy osoba przed samochodem to rowerzysta jadący z przeciwka. Proszę sprawdzić na filmie, co uniemożliwia wyprzedzanie."
  },
  {
   "id": 2948,
@@ -12979,10 +12979,10 @@
  },
  {
   "id": 13157,
-  "explanation": "Nie. Zbliżasz się do skrzyżowania bez sygnalizacji świetlnej, z którego z lewej wyjeżdża samochód. Na skrzyżowaniu nie wolno wyprzedzać pojazdu silnikowego, chyba że ruch jest tam kierowany albo jest to rondo.",
-  "source": "art. 24 ust. 7 pkt 3 ustawy Prawo o ruchu drogowym",
+  "explanation": "Nie. W tej sytuacji wyprzedzanie jest zabronione lub niebezpieczne.",
+  "source": "art. 24 ust. 1 i 7 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "note": "Z klatek wygląda na skrzyżowanie bez sygnalizacji (samochód wyjeżdża z lewej), ale nie mam pewności. Proszę sprawdzić na filmie, co zabrania wyprzedzania."
  },
  {
   "id": 13158,
@@ -12993,10 +12993,10 @@
  },
  {
   "id": 13159,
-  "explanation": "Nie. W Twoim kierunku jest jeden pas ruchu, a z prawej strony wolno wyprzedzać tylko na jezdni z wyznaczonymi pasami: jednokierunkowej albo dwukierunkowej z co najmniej dwoma pasami w Twoim kierunku w obszarze zabudowanym (trzema poza nim).",
-  "source": "art. 24 ust. 3 i 10 ustawy Prawo o ruchu drogowym",
+  "explanation": "Nie. Wyprzedzanie z prawej strony jest dozwolone tylko na jezdni jednokierunkowej lub przy wystarczającej liczbie pasów w jednym kierunku. Tu te warunki nie są spełnione.",
+  "source": "art. 24 ust. 10 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "note": "Z klatek nie umiem policzyć pasów ruchu w moim kierunku. Proszę sprawdzić na filmie, dlaczego nie wolno wyprzedzić z prawej."
  },
  {
   "id": 13166,
@@ -13175,10 +13175,10 @@
  },
  {
   "id": 13649,
-  "explanation": "Nie. Jezdnia zwęża się tu do jednego pasa ruchu, więc z prawej strony samochodu nie ma pasa, którym można by go wyprzedzić. Z prawej strony wolno wyprzedzać tylko na odcinku z wyznaczonymi pasami ruchu w Twoim kierunku.",
+  "explanation": "Nie. Wyprzedzanie z prawej strony jest dozwolone tylko na jezdni jednokierunkowej lub przy wystarczającej liczbie pasów w jednym kierunku. Tu te warunki nie są spełnione.",
   "source": "art. 24 ust. 3 i 10 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "note": "Z klatek wygląda, że jezdnia zwęża się do jednego pasa (most lub łącznica), ale nie mam pewności. Proszę sprawdzić na filmie."
  },
  {
   "id": 13652,
@@ -13231,10 +13231,10 @@
  },
  {
   "id": 13665,
-  "explanation": "Nie. Droga skręca i wznosi się, więc nie widzisz, co jest dalej, a jezdnia jest wąska. Bez widoczności i miejsca nie wolno rozpoczynać wyprzedzania.",
-  "source": "art. 24 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "explanation": "Nie. W tej sytuacji nie masz widoczności lub miejsca do bezpiecznego wyprzedzania.",
+  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "note": "Z klatek widać zakręt i barierki, ale nie umiem odczytać znaku. Proszę sprawdzić na filmie, co zabrania wyprzedzania."
  },
  {
   "id": 13667,
