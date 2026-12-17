@@ -1,6 +1,6 @@
 name: Zrzuty nowych lekcji (tymczasowe)
 
-# Temporary: logs in on the e2e student account and takes full-page screenshots of the
+# Temporary (run 2): logs in on the e2e student account and takes full-page screenshots of the
 # practical exam and cyclist lessons on production at 390 and 1440 px. Removed before merge.
 on:
   push:
@@ -38,7 +38,13 @@ jobs:
             await p0.getByLabel("E-mail").fill(process.env.E2E_STUDENT_EMAIL);
             await p0.getByLabel("Hasło").fill(process.env.E2E_STUDENT_PASSWORD);
             await p0.getByRole("button", { name: "Zaloguj się" }).click();
-            await p0.waitForURL(/\/panel$/, { timeout: 20000 });
+            console.log("email set:", !!process.env.E2E_STUDENT_EMAIL, "password set:", !!process.env.E2E_STUDENT_PASSWORD);
+            await p0.waitForTimeout(8000);
+            console.log("after login url:", new URL(p0.url()).pathname);
+            if (!/\/panel/.test(p0.url())) {
+              console.log("page text:", (await p0.locator("main").innerText()).slice(0, 400).replace(process.env.E2E_STUDENT_EMAIL || "@@", "<email>"));
+              process.exit(1);
+            }
             const state = await login.storageState();
             for (const [w, h] of [[390, 844], [1440, 900]]) {
               const ctx = await b.newContext({ storageState: state, viewport: { width: w, height: h }, isMobile: w < 500, hasTouch: w < 500 });
