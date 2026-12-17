@@ -129,7 +129,10 @@ export async function setStudentActive(formData: FormData): Promise<{ warning?: 
   const active = formData.get("active") === "true";
   if (id === me.id) return {}; // an admin can't switch themselves off
 
-  const { error } = await (await db()).from("profiles").update({ is_active: active }).eq("id", id);
+  const { error } = await (await db())
+    .from("profiles")
+    .update({ is_active: active, deactivated_at: active ? null : new Date().toISOString() })
+    .eq("id", id);
   if (error) throw new Error("Could not update access");
   revalidatePath("/admin", "layout");
 
@@ -184,6 +187,32 @@ export async function updateStudent(_prev: ActionState, formData: FormData): Pro
   if (error) return { status: "error", message: "Nie udało się zapisać. Spróbuj ponownie." };
   revalidatePath("/admin", "layout");
   return { status: "success", message: "Zapisano." };
+}
+
+/** Deletes a student account with everything in it (exam attempts, progress). Cannot be undone. */
+export async function deleteStudent(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const me = await requireAdmin();
+  const id = z.uuid().safeParse(formData.get("id"));
+  if (!id.success || id.data === me.id) return { status: "error", message: "Nie można usunąć tego konta." };
+  const admin = createAdminClient();
+  if (!admin) return missingKey;
+  const { data: profile } = await admin.from("profiles").select("role").eq("id", id.data).maybeSingle();
+  if (profile?.role !== "student") return { status: "error", message: "Usuwać można tylko konta kursantów." };
+  const { error } = await admin.auth.admin.deleteUser(id.data);
+  if (error) return { status: "error", message: "Nie udało się usunąć konta. Spróbuj ponownie." };
+  revalidatePath("/admin", "layout");
+  return { status: "success", message: "Konto kursanta zostało usunięte." };
+}
+
+/** Deletes an enrollment (e.g. on request, or when it is no longer needed). Cannot be undone. */
+export async function deleteEnrollment(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  await requireAdmin();
+  const id = z.uuid().safeParse(formData.get("id"));
+  if (!id.success) return { status: "error", message: "Nie znaleziono zgłoszenia." };
+  const { error } = await (await db()).from("enrollments").delete().eq("id", id.data);
+  if (error) return { status: "error", message: "Nie udało się usunąć zgłoszenia. Spróbuj ponownie." };
+  revalidatePath("/admin", "layout");
+  return { status: "success", message: "Zgłoszenie usunięte." };
 }
 
 // Offer ------------------------------------------------------------------
