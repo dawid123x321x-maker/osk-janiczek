@@ -26,6 +26,8 @@ export async function answerExam(attempt: string, idx: number, choice: Choice | 
   const supabase = await db();
   const { error } = await supabase.rpc("answer_exam", { attempt, idx, choice });
   if (!error) return { ok: true };
+  // Time is up or the attempt is already closed: nothing more to save, the exam closes next.
+  if (/time over|attempt closed/.test(error.message)) return { ok: true };
   // A retry after a lost response: the answer may already be saved, which is fine.
   const { data } = await supabase.from("exam_attempts").select("answers").eq("id", attempt).maybeSingle();
   if (data && (data.answers as unknown[]).length > idx) return { ok: true };

@@ -1,0 +1,60 @@
+name: Kopia zapasowa bazy
+
+# Weekly encrypted copy of the database (public schema: profiles, enrollments, progress, exams,
+# questions) into a private Cloudflare R2 bucket. Keeps the 8 newest copies.
+# The repository is public, so the copy never touches GitHub: it is encrypted with a passphrase
+# known only to the owner and uploaded straight to R2. Runs only when all secrets are set.
+#
+# Secrets (Settings → Secrets and variables → Actions):
+#   SUPABASE_DB_URL     Supabase → Connect → Session pooler connection string (with the DB password)
+#   BACKUP_PASSPHRASE   long random passphrase, keep it also outside GitHub (needed to restore)
+#   R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_ACCOUNT_ID, R2_BACKUP_BUCKET (e.g. osk-janiczek-backup)
+#
+# Restore: aws s3 cp s3://BUCKET/FILE . ; gpg -d FILE | gunzip | psql "$SUPABASE_DB_URL"
+on:
+  schedule:
+    - cron: "0 2 * * 0" # Sundays, 3:00 / 4:00 in Poland
+  workflow_dispatch:
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+      BACKUP_PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_BACKUP_BUCKET: ${{ secrets.R2_BACKUP_BUCKET }}
+    steps:
+      - name: Check configuration
+        id: cfg
+        run: |
+          if [ -n "$SUPABASE_DB_URL" ] && [ -n "$BACKUP_PASSPHRASE" ] && [ -n "$AWS_ACCESS_KEY_ID" ] && [ -n "$R2_BACKUP_BUCKET" ] && [ -n "$R2_ACCOUNT_ID" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Backup secrets are not set yet, skipping."
+          fi
+      - name: Install PostgreSQL 17 client
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+          sudo apt-get install -y postgresql-client-17
+      - name: Dump, encrypt, upload
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          set -euo pipefail
+          FILE="osk-$(date -u +%Y-%m-%d).sql.gz.gpg"
+          /usr/lib/postgresql/17/bin/pg_dump "$SUPABASE_DB_URL" --schema=public --no-owner --no-privileges \
+            | gzip -9 \
+            | gpg --batch --yes --symmetric --cipher-algo AES256 --passphrase "$BACKUP_PASSPHRASE" -o "$FILE"
+          ls -l "$FILE"
+          EP="https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          aws s3 cp "$FILE" "s3://${R2_BACKUP_BUCKET}/${FILE}" --endpoint-url "$EP"
+          rm -f "$FILE"
+          # Keep the 8 newest copies.
+          aws s3api list-objects-v2 --bucket "$R2_BACKUP_BUCKET" --endpoint-url "$EP" --query 'Contents[].Key' --output text \
+            | tr '\t' '\n' | grep '^osk-' | sort -r | tail -n +9 \
+            | while read -r old; do aws s3 rm "s3://${R2_BACKUP_BUCKET}/${old}" --endpoint-url "$EP"; done

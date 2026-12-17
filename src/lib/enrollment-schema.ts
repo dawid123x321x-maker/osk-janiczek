@@ -11,6 +11,12 @@ export const courseOptions = [
   { value: "B-extra", label: "Jazdy doszkalające", hint: "Dla osób po kursie lub z prawem jazdy" },
 ] as const;
 
+/** Between 14 and 90 years old: catches typos like 2052 or 1205, lets in anyone who could start a course. */
+function plausibleBirthDate(iso: string) {
+  const age = (Date.now() - new Date(iso).getTime()) / (365.25 * 24 * 3600 * 1000);
+  return age >= 14 && age <= 90;
+}
+
 const phoneRegex = /^(\+?48)?[\s-]?\d{3}[\s-]?\d{3}[\s-]?\d{3}$/;
 
 export const enrollmentSchema = z.object({
@@ -20,7 +26,7 @@ export const enrollmentSchema = z.object({
   lastName: z.string().trim().min(2, "Podaj nazwisko").max(80),
   phone: z.string().trim().regex(phoneRegex, "Podaj poprawny numer telefonu, np. 600 100 200"),
   email: z.email("Podaj poprawny adres e-mail").max(120),
-  birthDate: z.iso.date("Podaj datę urodzenia"),
+  birthDate: z.iso.date("Podaj datę urodzenia").refine(plausibleBirthDate, "Sprawdź datę urodzenia"),
   hasPkk: z.enum(["yes", "no", "unknown"]),
   notes: z.string().trim().max(1000).optional().or(z.literal("")),
   consentData: z.literal("on", { error: "Zaznacz, abyśmy mogli się z Tobą skontaktować" }),

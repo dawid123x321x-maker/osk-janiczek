@@ -64,6 +64,9 @@ export async function importQuestions(): Promise<ActionState> {
   }
   const { error } = await supabase.from("questions").update({ is_active: false }).neq("catalog", data.catalog);
   if (error) console.error("questions deactivate failed", error);
+  // Questions that left the catalog also leave the public demo; the pool is topped up.
+  const { error: demoError } = await supabase.rpc("refresh_demo_pool");
+  if (demoError) console.error("refresh_demo_pool failed", demoError.message);
 
   revalidatePath("/admin/baza-pytan");
   return { status: "success", message: `Wczytano ${rows.length} pytań z katalogu ${data.catalog}.` };

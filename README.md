@@ -8,6 +8,13 @@ npm install
 cp .env.example .env.local   # uzupełnij klucze Supabase (bez nich formularz działa w trybie podglądu)
 npm run dev                  # http://localhost:3000
 ```
+`npm run build` wymaga uzupełnionych kluczy Supabase w `.env.local` (bez nich prerender panelu admina się nie uda).
+`npm run test:e2e` uruchamia testy Playwright strony publicznej (domyślnie na produkcji, inny adres: `BASE_URL=...`). Testy tylko czytają strony, niczego nie wysyłają. GitHub uruchamia je codziennie i po każdym wdrożeniu produkcji.
+
+## Utrzymanie
+- Codziennie o 3:00 UTC Vercel Cron wywołuje `/api/cron/porzadki` (usuwanie danych po okresie z polityki prywatności, przy okazji Supabase nie usypia projektu). Zalecana zmienna `CRON_SECRET` w Vercelu.
+- Co tydzień GitHub Actions robi zaszyfrowaną kopię bazy do prywatnego bucketu R2 (`.github/workflows/backup.yml`, opis sekretów w pliku). Bez sekretów krok jest pomijany.
+- Migracje z `supabase/migrations/` uruchamia się ręcznie w Supabase → SQL Editor, po kolei i dopiero po wdrożeniu kodu, który ich wymaga.
 
 ## Struktura
 - `src/app/(site)/` – strona publiczna: start, `/zapisy`, `/polityka-prywatnosci`, `/logowanie`

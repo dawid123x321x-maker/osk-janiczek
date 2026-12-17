@@ -4,7 +4,7 @@ Usage: python3 scripts/catalog/upload_media.py MEDIA_DIR [--dry-run] [--delete-o
 Env: R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, optional R2_ACCOUNT_ID, R2_BUCKET.
 
 - Uploads only files missing in the bucket or with different content (size, then MD5/ETag).
-- Refuses to run if the bucket would exceed 9 GB (free tier is 10 GB) or if the
+- Refuses to run if the bucket would exceed 8 GB (80% of the 10 GB free tier, owner rule) or if the
   upload would need more than 500k write operations this run (free tier: 1M/month).
 - --delete-obsolete removes objects that are not in MEDIA_DIR (after a new catalog).
 """
@@ -18,7 +18,7 @@ import boto3
 
 ACCOUNT = os.environ.get("R2_ACCOUNT_ID", "83a9f4b881d70b8cb2dc4349a7d1939e")
 BUCKET = os.environ.get("R2_BUCKET", "osk-janiczek-media")
-MAX_BYTES = 9 * 1024**3
+MAX_BYTES = 8 * 1024**3
 MAX_WRITES = 500_000
 TYPES = {".mp4": "video/mp4", ".webp": "image/webp", ".jpg": "image/jpeg"}
 
@@ -51,7 +51,7 @@ def main(media_dir: str, dry_run: bool, delete_obsolete: bool) -> None:
     final += sum(p.stat().st_size - remote.get(p.name, 0) for p in todo)
     print(f"remote {len(remote)} objects {sum(remote.values())/1e9:.2f} GB; upload {len(todo)}; delete {len(obsolete)}; final {final/1e9:.2f} GB")
     if final > MAX_BYTES:
-        sys.exit(f"STOP: bucket would hold {final/1e9:.2f} GB, over the 9 GB safety limit. Ask the owner first.")
+        sys.exit(f"STOP: bucket would hold {final/1e9:.2f} GB, over the 8 GB safety limit (80% of free tier). Ask the owner first.")
     if len(todo) + len(obsolete) > MAX_WRITES:
         sys.exit("STOP: too many write operations for one run. Ask the owner first.")
     if dry_run:

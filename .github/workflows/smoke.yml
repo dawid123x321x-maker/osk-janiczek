@@ -1,0 +1,27 @@
+name: Testy strony (produkcja)
+
+# Read-only smoke tests of the public site: pages load without errors, login is required for
+# the panels, security headers are set, the form steps work (nothing is sent), the demo starts.
+on:
+  schedule:
+    - cron: "30 5 * * *" # daily, 6:30 / 7:30 in Poland
+  deployment_status:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    # After a deployment only when Vercel finished the production one.
+    if: github.event_name != 'deployment_status' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e -- --reporter=line
+        env:
+          BASE_URL: https://osk-janiczek.vercel.app
