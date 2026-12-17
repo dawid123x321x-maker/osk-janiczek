@@ -65,7 +65,7 @@ export const examYard: Lesson = {
         },
         {
           kind: "text",
-          text: "Zbiorniki są w każdym aucie gdzie indziej. Na jazdach poproś instruktora, żeby otworzył maskę auta takiego jak w WORD w Nowym Sączu i pokazał Ci wszystkie cztery, a potem przećwicz całość z zegarkiem.",
+          text: "W WORD w Nowym Sączu egzamin na kategorię B zdajesz Skodą Fabią najnowszej generacji. Zbiorniki są w każdym aucie gdzie indziej, więc na jazdach poproś instruktora, żeby otworzył maskę Fabii i pokazał Ci wszystkie cztery oraz przełączniki świateł, a potem przećwicz całość z zegarkiem.",
         },
       ],
     },
@@ -167,20 +167,20 @@ export const examYard: Lesson = {
       q: "Na wzniesieniu ruszasz i auto cofa się o około pół metra. Czy zadanie jest wykonane dobrze?",
       options: [
         "Tak, jeśli silnik nie zgasł.",
-        "Nie, auto może cofnąć się najwyżej o 0,2 m.",
         "Tak, limit to 1 m.",
+        "Nie, auto może cofnąć się najwyżej o 0,2 m.",
       ],
-      correct: 1,
+      correct: 2,
       why: "Przy ruszaniu na wzniesieniu auto nie może cofnąć się więcej niż 0,2 m, a silnik nie może zgasnąć.",
     },
     {
       q: "Co powinieneś widzieć w lewym lusterku?",
       options: [
-        "Tylko drogę za autem, bez karoserii.",
         "Lewy bok auta i obszar z lewej za autem.",
+        "Tylko drogę za autem, bez karoserii.",
         "Lewe tylne koło.",
       ],
-      correct: 1,
+      correct: 0,
       why: "Tak opisuje to rozporządzenie: w lewym lusterku widać lewy bok pojazdu i lewy obszar przestrzeni za nim.",
     },
   ],

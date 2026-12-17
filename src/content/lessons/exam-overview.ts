@@ -138,20 +138,20 @@ export const examOverview: Lesson = {
       q: "Na wzniesieniu gaśnie Ci silnik. Co się dzieje?",
       options: [
         "Egzamin kończy się od razu.",
-        "Masz drugą próbę tego zadania.",
         "Nic, to nie jest błąd.",
+        "Masz drugą próbę tego zadania.",
       ],
-      correct: 1,
+      correct: 2,
       why: "Zgaśnięcie silnika to błąd zadania, ale nie jest na liście błędów kończących egzamin od razu. Drugi błąd w tym samym zadaniu oznacza wynik negatywny.",
     },
     {
       q: "W mieście raz źle zmieniłeś pas, a potem raz źle skręciłeś w lewo. Jaki jest wynik?",
       options: [
-        "Negatywny, bo były dwa błędy.",
         "Egzamin trwa dalej, bo to błędy w dwóch różnych zadaniach.",
+        "Negatywny, bo były dwa błędy.",
         "Egzaminator każe wrócić na plac.",
       ],
-      correct: 1,
+      correct: 0,
       why: "Wynik negatywny daje dopiero drugi błąd w tym samym zadaniu (§ 28 ust. 1 pkt 2 lit. a), chyba że błąd jest jednym z 18 zachowań z tabeli nr 9.",
     },
     {
@@ -164,10 +164,10 @@ export const examOverview: Lesson = {
       q: "Egzaminator mówi „na najbliższym skrzyżowaniu w lewo”, a tam stoi znak zakazu skręcania w lewo. Co robisz?",
       options: [
         "Skręcasz, bo to polecenie egzaminatora.",
-        "Nie skręcasz w lewo i jedziesz zgodnie ze znakiem.",
         "Zatrzymujesz się przed skrzyżowaniem i czekasz.",
+        "Nie skręcasz w lewo i jedziesz zgodnie ze znakiem.",
       ],
-      correct: 1,
+      correct: 2,
       why: "Polecenia egzaminatora nie mogą być sprzeczne z przepisami (§ 27 pkt 3). Niezastosowanie się do zakazu skrętu w lewo to jeden z błędów kończących egzamin.",
     },
   ],

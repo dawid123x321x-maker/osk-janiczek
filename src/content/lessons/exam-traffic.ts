@@ -63,7 +63,7 @@ export const examTraffic: Lesson = {
           kind: "figure",
           figure: "park-angled",
           title: "Skośne: wjazd przodem, wyjazd tyłem",
-          text: "Jak przy prostopadłym: jedna korekta i swobodne wysiadanie z obu stron. Wjeżdżasz od strony, w którą pochylone są miejsca.",
+          text: "Jak przy prostopadłym: jedna korekta i swobodne wysiadanie z obu stron. Miejsca są pochylone w kierunku Twojej jazdy, więc skręcasz w nie łagodniej niż o 90 stopni.",
         },
         {
           kind: "figure",
@@ -144,21 +144,21 @@ export const examTraffic: Lesson = {
     {
       q: "Zaparkowałeś prostopadle tak blisko auta obok, że pasażer nie otworzy drzwi. Czy zadanie jest wykonane dobrze?",
       options: [
-        "Tak, bo auto jest w całości w miejscu.",
         "Nie, kierowca i pasażer muszą móc wysiąść z obu stron.",
+        "Tak, bo auto jest w całości w miejscu.",
         "Tak, jeśli kierowca może wysiąść.",
       ],
-      correct: 1,
+      correct: 0,
       why: "Po parkowaniu prostopadłym i skośnym musi być możliwe opuszczenie auta przez kierowcę i pasażera z obu stron (tabela nr 6, poz. 11).",
     },
     {
       q: "Jak zawracasz na drodze dwukierunkowej w miejscu wskazanym przez egzaminatora?",
       options: [
         "Zawsze jednym łukiem, bez cofania.",
-        "Z użyciem biegu wstecznego, wykorzystując bramę, wjazd albo zatokę.",
         "Na chodniku.",
+        "Z użyciem biegu wstecznego, wykorzystując bramę, wjazd albo zatokę.",
       ],
-      correct: 1,
+      correct: 2,
       why: "Zadanie zawracania na drodze jednojezdniowej dwukierunkowej musi odbyć się z użyciem biegu wstecznego (tabela nr 6, poz. 12).",
     },
     {
@@ -175,7 +175,7 @@ export const examTraffic: Lesson = {
   summary: [
     "Trasę i kolejność zadań wybiera egzaminator, ale lista zadań jest stała (tabela nr 6).",
     "Parkowanie: prostopadłe lub skośne przodem albo równoległe tyłem, jedna korekta, swobodne wysiadanie, bez krawężnika.",
-    "Zawracanie na drodze dwukierunkowej: z użyciem wstecznego i bramy albo wjazdu.",
+    "Zawracanie na drodze dwukierunkowej: zawsze z użyciem wstecznego, najłatwiej z bramą albo wjazdem po prawej.",
     "Biegi: zmiana przy 1800–2600 obrotach, cztery biegi przed 50 km/h, przed zatrzymaniem hamujesz silnikiem.",
   ],
   practice: "manewry",

@@ -238,31 +238,31 @@ export const examFailList: Lesson = {
     {
       q: "Skręcasz w prawo. Obok jezdni biegnie droga dla rowerów, a rowerzysta jedzie prosto. Kto ma pierwszeństwo?",
       options: [
-        "Ty, bo jedziesz jezdnią.",
         "Rowerzysta.",
+        "Ty, bo jedziesz jezdnią.",
         "Ten, kto pierwszy dojedzie do przejazdu.",
       ],
-      correct: 1,
+      correct: 0,
       why: "Skręcając w drogę poprzeczną, ustępujesz rowerzyście (art. 27 ust. 1a). Nieustąpienie rowerzyście jest w tabeli nr 9 (punkt 10.3).",
     },
     {
       q: "Zapory na przejeździe kolejowym są podniesione, światła nie migają. Co musisz zrobić przed wjazdem na tory?",
       options: [
         "Nic, skoro zapory są w górze.",
-        "Upewnić się, czy nie zbliża się pociąg.",
         "Zatrzymać się przed każdym przejazdem.",
+        "Upewnić się, czy nie zbliża się pociąg.",
       ],
-      correct: 1,
+      correct: 2,
       why: "Przed wjazdem na tory zawsze upewniasz się, czy nie zbliża się pojazd szynowy (art. 28 ust. 1). Brak tego sprawdzenia kończy egzamin (punkt 18).",
     },
     {
       q: "Który z tych błędów NIE kończy egzaminu od razu?",
       options: [
-        "Wjazd na czerwonym świetle.",
         "Jednorazowa zmiana biegu przy za wysokich obrotach.",
+        "Wjazd na czerwonym świetle.",
         "Wyprzedzanie bezpośrednio przed przejściem dla pieszych.",
       ],
-      correct: 1,
+      correct: 0,
       why: "Zła zmiana biegu to błąd w zadaniu jazdy ekonomicznej, który możesz popełnić raz. Czerwone światło (punkt 8) i wyprzedzanie przed przejściem (punkt 3) są w tabeli nr 9.",
     },
   ],
