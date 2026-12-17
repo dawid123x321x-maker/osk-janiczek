@@ -84,7 +84,7 @@ export const trafficLights: Lesson = {
         {
           kind: "rule",
           title: "Zielona strzałka przy czerwonym (S-2)",
-          text: "Pozwala skręcić we wskazanym kierunku, ale dopiero po zatrzymaniu się przed sygnalizatorem i tylko wtedy, gdy nie utrudnisz ruchu innym, także pieszym. Strzałka w lewo pozwala też zawrócić z lewego skrajnego pasa, chyba że zabrania tego znak B-23.",
+          text: "Pozwala skręcić we wskazanym kierunku w najbliższą jezdnię, ale dopiero po zatrzymaniu się przed sygnalizatorem i tylko wtedy, gdy nie utrudnisz ruchu innym, także pieszym. Strzałka w lewo pozwala też zawrócić z lewego skrajnego pasa, chyba że zabrania tego znak B-23.",
           law: [reg("§ 96")],
         },
         {
@@ -103,7 +103,7 @@ export const trafficLights: Lesson = {
         {
           kind: "rule",
           title: "Tramwaj na skrzyżowaniu ze światłami",
-          text: "Inaczej niż na skrzyżowaniu równorzędnym, tramwaj, który skręca przy sygnalizacji, ustępuje pierwszeństwa jadącym na wprost.",
+          text: "Inaczej niż na skrzyżowaniu równorzędnym, tramwaj, który skręca przy sygnalizacji, ustępuje pierwszeństwa jadącym na wprost. Ta zasada nie dotyczy ronda oznaczonego znakiem C-12.",
           law: [reg("§ 95 ust. 4")],
         },
       ],

@@ -82,7 +82,7 @@ export const vehicleCondition: Lesson = {
             "Auto ściąga w jedną stronę: najczęściej zła zbieżność kół albo za niskie ciśnienie w oponie po tej stronie.",
             "Duży luz na kierownicy: zużyte końcówki drążków kierowniczych.",
             "Drgania kierownicy i nierówne zużycie opon: niewyważone koła.",
-            "Gęsty czarny albo niebieski dym z wydechu: zła praca silnika lub spalanie oleju.",
+            "Czarny dym z wydechu: silnik dostaje za dużo paliwa (zbyt bogata mieszanka). Niebieski dym: silnik spala olej.",
           ],
         },
       ],

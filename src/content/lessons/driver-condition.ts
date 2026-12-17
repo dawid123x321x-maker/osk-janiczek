@@ -35,7 +35,7 @@ export const driverCondition: Lesson = {
         {
           kind: "rule",
           title: "Okres próbny: 0,0 promila",
-          text: "W okresie próbnym, czyli przez pierwsze 2 lata od zdobycia prawa jazdy (3 lata, jeśli zdobyłeś je przed 18. urodzinami), nie wolno prowadzić nawet po najmniejszej ilości alkoholu ani środka działającego podobnie. Policjant zatrzymuje wtedy prawo jazdy, a starosta cofa uprawnienia.",
+          text: "W okresie próbnym, czyli przez pierwsze 2 lata od zdobycia prawa jazdy (3 lata, ale najdłużej do 20. urodzin, jeśli zdobyłeś je przed 18. urodzinami), nie wolno prowadzić nawet po najmniejszej ilości alkoholu ani środka działającego podobnie. Policjant zatrzymuje wtedy prawo jazdy, a starosta cofa uprawnienia.",
           law: [{ label: "Art. 91 i 103 ustawy o kierujących pojazdami" }, { label: "Art. 135 Prawa o ruchu drogowym" }],
         },
         {

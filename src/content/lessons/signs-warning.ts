@@ -26,7 +26,7 @@ export const signsWarning: Lesson = {
         {
           kind: "rule",
           title: "Odległość od niebezpieczeństwa",
-          text: "Na drogach, gdzie wolno jechać szybciej niż 60 km/h, znak stoi 150–300 m przed niebezpiecznym miejscem. Na pozostałych drogach do 100 m. Wyjątek: znak A-7 „ustąp pierwszeństwa” stoi tuż przed skrzyżowaniem.",
+          text: "Na drogach, gdzie wolno jechać szybciej niż 60 km/h, znak stoi 150–300 m przed niebezpiecznym miejscem. Na pozostałych drogach do 100 m. Wyjątek: znak A-7 „ustąp pierwszeństwa” stoi blisko skrzyżowania: do 50 m przed nim na drogach, na których wolno jechać szybciej niż 60 km/h, i do 25 m na pozostałych.",
           law: [reg("§ 3 ust. 2 i 3")],
         },
         {

@@ -143,7 +143,7 @@ export const equalIntersection: Lesson = {
     "Pojazd z lewej ustępuje Tobie także wtedy, gdy Ty skręcasz w lewo.",
     "Tramwaj na skrzyżowaniu równorzędnym ma pierwszeństwo zawsze, z każdej strony.",
     "Zasada prawej ręki działa również na parkingu i placu, gdy tory jazdy się przecinają.",
-    "Wyjazd z drogi gruntowej, drogi wewnętrznej albo z posesji to nie skrzyżowanie. Wtedy włączasz się do ruchu i ustępujesz wszystkim.",
+    "Wyjazd z drogi gruntowej na drogę o twardej nawierzchni, z drogi wewnętrznej albo z posesji to nie skrzyżowanie. Wtedy włączasz się do ruchu i ustępujesz wszystkim.",
   ],
   quiz: [1109, 1114, 1145, 2919, 2929, 3526, 6086, 13647, 6102, 3454],
   summary: [
