@@ -12657,10 +12657,10 @@
  },
  {
   "id": 7153,
-  "explanation": "Tak. Zakaz wyprzedzania pojazdu uprzywilejowanego obowiązuje tylko na obszarze zabudowanym. Ten znak oznacza koniec obszaru zabudowanego.",
-  "source": "art. 24 ust. 11 ustawy Prawo o ruchu drogowym",
+  "explanation": "Tak. Widoczny znak to D-43 „koniec obszaru zabudowanego”. Zakaz wyprzedzania pojazdu uprzywilejowanego obowiązuje tylko na obszarze zabudowanym, więc za tym znakiem już go nie ma.",
+  "source": "art. 24 ust. 11 ustawy Prawo o ruchu drogowym, § 58 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie rodzaj znaku."
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 7299,
@@ -13357,10 +13357,10 @@
  },
  {
   "id": 978,
-  "explanation": "Tak. Ten znak ostrzega o skrzyżowaniu z jednokierunkową drogą podporządkowaną, której wlot jest po stronie wskazanej na znaku.",
+  "explanation": "Tak. Widoczny znak to A-6e „wlot drogi jednokierunkowej z lewej strony”. Ostrzega o skrzyżowaniu z jednokierunkową drogą podporządkowaną, której wlot jest z lewej strony.",
   "source": "§ 5 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "pewne",
-  "note": ""
+  "status": "do sprawdzenia",
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 985,
@@ -14071,10 +14071,10 @@
  },
  {
   "id": 7133,
-  "explanation": "Nie. O wlocie jednokierunkowej drogi podporządkowanej z lewej strony ostrzega znak A-6e, a widoczny znak oznacza coś innego.",
-  "source": "§ 5 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Widoczny znak to A-6c „skrzyżowanie z drogą podporządkowaną występującą po lewej stronie”. Ostrzega o zwykłym skrzyżowaniu z drogą podporządkowaną z lewej, a nie o wlocie drogi jednokierunkowej. Wlot drogi jednokierunkowej z lewej strony oznacza znak A-6e, na którym boczna droga dochodzi ukośnie.",
+  "source": "§ 5 ust. 2 i 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 7135,
@@ -14127,17 +14127,17 @@
  },
  {
   "id": 7265,
-  "explanation": "Nie. Widoczny znak ostrzega o innym niebezpieczeństwie niż skrzyżowanie z drogą z pierwszeństwem.",
-  "source": "§ 3 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Widoczny znak to A-6d „wlot drogi jednokierunkowej z prawej strony” z tabliczką 120 m. Ostrzega, że za 120 m z prawej strony wpada jednokierunkowa droga podporządkowana, więc to Ty masz pierwszeństwo, a nie droga z prawej.",
+  "source": "§ 5 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 7266,
-  "explanation": "Nie. Widoczny znak ostrzega o jednym niebezpiecznym zakręcie. O kilku zakrętach ostrzegają znaki A-3 i A-4.",
+  "explanation": "Nie. Widoczny znak to A-1 „niebezpieczny zakręt w prawo” i ostrzega o jednym zakręcie. O kilku zakrętach ostrzegają znaki A-3 i A-4.",
   "source": "§ 4 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "pewne",
-  "note": ""
+  "status": "do sprawdzenia",
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 7267,
@@ -14316,10 +14316,10 @@
  },
  {
   "id": 8062,
-  "explanation": "Nie. O wlocie drogi jednokierunkowej z lewej strony ostrzega znak A-6e, a widoczny znak oznacza coś innego.",
-  "source": "§ 5 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Widoczny znak to A-6c „skrzyżowanie z drogą podporządkowaną występującą po lewej stronie”. Ostrzega o zwykłym skrzyżowaniu z drogą podporządkowaną z lewej, a nie o wlocie drogi jednokierunkowej. Wlot drogi jednokierunkowej z lewej strony oznacza znak A-6e, na którym boczna droga dochodzi ukośnie.",
+  "source": "§ 5 ust. 2 i 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 8073,
@@ -14351,10 +14351,10 @@
  },
  {
   "id": 8353,
-  "explanation": "Nie. Widoczny znak nie określa prędkości minimalnej. Prędkość minimalną wskazuje znak C-14.",
-  "source": "§ 3 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Widoczny znak z liczbą 30 określa prędkość maksymalną, której nie wolno przekraczać. Prędkość minimalną wskazuje niebieski okrągły znak C-14 z białą liczbą.",
+  "source": "§ 27 ust. 1 i § 38 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 8360,
@@ -14428,10 +14428,10 @@
  },
  {
   "id": 9133,
-  "explanation": "Nie. Znaki A-3 i A-4 ostrzegają o zakrętach, z których pierwszy jest w kierunku wskazanym na znaku, a drugi w przeciwnym. Widoczny znak nie oznacza, że drugi może być w dowolną stronę.",
-  "source": "§ 4 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Widoczny znak to A-1 „niebezpieczny zakręt w prawo” i ostrzega o jednym zakręcie. O dwóch zakrętach, z których pierwszy jest w stronę wskazaną na znaku, ostrzegają znaki A-3 i A-4.",
+  "source": "§ 4 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 9138,
@@ -14512,17 +14512,17 @@
  },
  {
   "id": 9382,
-  "explanation": "Tak. Widoczny znak zakazu dotyczy także samochodów osobowych.",
-  "source": "§ 16 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Tak. Widoczny znak to B-33 „ograniczenie prędkości” do 70 km/h. Na obszarze zabudowanym znak B-33 z prędkością większą niż 50 km/h dotyczy tylko samochodów osobowych, motocykli i samochodów ciężarowych do 3,5 t, więc obejmuje także samochodów osobowych.",
+  "source": "§ 27 ust. 1 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 9383,
-  "explanation": "Tak. Widoczny znak zakazu dotyczy także motocykli.",
-  "source": "§ 16 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Tak. Widoczny znak to B-33 „ograniczenie prędkości” do 70 km/h. Na obszarze zabudowanym znak B-33 z prędkością większą niż 50 km/h dotyczy tylko samochodów osobowych, motocykli i samochodów ciężarowych do 3,5 t, więc obejmuje także motocykli.",
+  "source": "§ 27 ust. 1 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 9564,
@@ -14648,7 +14648,7 @@
   "explanation": "Nie. Koniec drogi ekspresowej oznacza znak D-8, a widoczny znak oznacza coś innego.",
   "source": "§ 48 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Nie umiem pewnie nazwać widocznego znaku (niebieska tablica z rozwidleniem pasa i odległością). Proszę wpisać jego nazwę zamiast „oznacza coś innego”."
  },
  {
   "id": 10174,
@@ -14708,10 +14708,10 @@
  },
  {
   "id": 10440,
-  "explanation": "Nie. Koniec drogi z pierwszeństwem oznacza znak D-2, a widoczny znak oznacza coś innego.",
-  "source": "§ 43 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Widoczny znak to D-1 „droga z pierwszeństwem” z tabliczką T-6, która pokazuje przebieg drogi z pierwszeństwem na skrzyżowaniu. Jedziesz więc nadal drogą z pierwszeństwem. Jej koniec oznacza znak D-2.",
+  "source": "§ 43 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 10459,
@@ -14869,10 +14869,10 @@
  },
  {
   "id": 13430,
-  "explanation": "Nie. O wlocie drogi jednokierunkowej z lewej strony ostrzega znak A-6e, a widoczny znak oznacza coś innego.",
-  "source": "§ 5 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Widoczny znak to A-6c „skrzyżowanie z drogą podporządkowaną występującą po lewej stronie”. Ostrzega o zwykłym skrzyżowaniu z drogą podporządkowaną z lewej, a nie o wlocie drogi jednokierunkowej. Wlot drogi jednokierunkowej z lewej strony oznacza znak A-6e, na którym boczna droga dochodzi ukośnie.",
+  "source": "§ 5 ust. 2 i 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jaki znak jest widoczny."
+  "note": "Wyjaśnienie uzupełnione o nazwę widocznego znaku (odczytany z klatek filmu). Proszę sprawdzić na filmie."
  },
  {
   "id": 13447,
