@@ -14,7 +14,7 @@ const insurance: LawRef = { label: "Ustawa o ubezpieczeniach obowiązkowych" };
 export const documentsLesson: Lesson = {
   slug: "dokumenty-uprawnienia",
   title: "Uprawnienia, dokumenty i obowiązki właściciela",
-  lead: "Czym możesz jeździć z kategorią B, jak wygląda okres próbny, jakie dokumenty musisz mieć przy sobie, kiedy robisz badanie techniczne i za co traci się prawo jazdy.",
+  lead: "Czym możesz jeździć z kategorią B, jak wygląda okres próbny, jakie dokumenty musisz mieć przy sobie, kiedy robisz badanie techniczne i za co traci się prawo jazdy na 3 miesiące.",
   minutes: 14,
   goals: [
     "wiesz, jakie pojazdy i zespoły obejmuje kategoria B",
@@ -119,9 +119,23 @@ export const documentsLesson: Lesson = {
       blocks: [
         {
           kind: "rule",
-          title: "Ponad 50 km/h za szybko",
-          text: "Przekroczenie prędkości o ponad 50 km/h w obszarze zabudowanym albo na jednojezdniowej drodze dwukierunkowej poza nim kończy się zatrzymaniem prawa jazdy. Policjant wydaje pokwitowanie, które pozwala jechać jeszcze 24 godziny, a starosta zatrzymuje prawo jazdy na 3 miesiące. Jazda mimo zatrzymania to cofnięcie uprawnień na 5 lat. Prawa jazdy nie zatrzymuje się, gdy przekroczenie było ratowaniem życia.",
+          title: "Trzy miesiące bez prawa jazdy",
+          text: "Za pięć zachowań policjant zatrzymuje prawo jazdy na miejscu, a starosta zatrzymuje je na 3 miesiące. Policjant wydaje pokwitowanie, które pozwala jechać jeszcze 24 godziny. Jazda mimo zatrzymania to cofnięcie uprawnień na 5 lat.",
           law: [art135, ukp102, ukp103],
+        },
+        {
+          kind: "list",
+          items: [
+            "Przekroczenie prędkości o ponad 50 km/h w obszarze zabudowanym albo na jednojezdniowej drodze dwukierunkowej poza nim.",
+            "Przewożenie autem osobowym o więcej niż 2 osoby ponad liczbę miejsc z dowodu rejestracyjnego.",
+            "Celowy poślizg kół (drift) albo celowe oderwanie choćby jednego koła od nawierzchni.",
+            "Objeżdżanie opuszczonych zapór lub półzapór, wjazd na przejazd kolejowy, gdy zapory opadają albo jeszcze się nie podniosły, i wjazd przy czerwonym lub czerwonym migającym sygnale.",
+            "Wjazd na przejazd kolejowy, gdy za nim nie ma miejsca, żeby zjechać z torów.",
+          ],
+        },
+        {
+          kind: "text",
+          text: "Dwa ostatnie punkty, czyli przejazd kolejowy, obowiązują od 21 listopada 2026 r. Za prędkość i za nadmiar pasażerów prawa jazdy nie zatrzymuje się, gdy kierowca ratował w ten sposób kogoś przed bezpośrednim niebezpieczeństwem, którego nie dało się uniknąć inaczej.",
         },
         {
           kind: "rule",
@@ -168,7 +182,7 @@ export const documentsLesson: Lesson = {
   ],
   traps: [
     "Polskiego prawa jazdy i dowodu rejestracyjnego nie musisz wozić, ale pokwitowanie ich zatrzymania tak.",
-    "Pokwitowanie po przekroczeniu prędkości o ponad 50 km/h ważne jest 24 godziny.",
+    "Pokwitowanie po przekroczeniu prędkości o ponad 50 km/h, driftowaniu albo wjeździe na przejazd przy opuszczonych zaporach ważne jest 24 godziny.",
     "Prawo jazdy traci się za ponad 50 km/h nie tylko w mieście, ale też na zwykłej drodze dwukierunkowej poza nim. Na autostradzie i drodze dwujezdniowej ta zasada nie działa.",
     "W okresie próbnym nawet 0,1 promila to złamanie zakazu i cofnięcie uprawnień.",
     "Kategoria B pozwala na ciągnik rolniczy i motocykl 125 cm³ tylko w Polsce.",
@@ -180,7 +194,7 @@ export const documentsLesson: Lesson = {
     "Wozisz tylko dokumenty, których policja nie sprawdzi w bazie.",
     "Właściciel dba o badanie techniczne i OC.",
     "Okres próbny: 2 lata (3 lata dla 17-latków), 0,0 promila, ponad 12 punktów to szkolenie na płycie poślizgowej.",
-    "Ponad 50 km/h w obszarze zabudowanym albo na jednojezdniowej drodze dwukierunkowej poza nim to 3 miesiące bez prawa jazdy.",
+    "3 miesiące bez prawa jazdy: ponad 50 km/h w obszarze zabudowanym albo na drodze jednojezdniowej dwukierunkowej, o 3 i więcej osoby za dużo, drift, przejazd przy zaporach lub czerwonym sygnale i wjazd na przejazd bez miejsca za nim.",
     "Ponad 24 punkty: badanie psychologiczne i kurs reedukacyjny. Jazda mimo zatrzymania: 5 lat bez uprawnień.",
   ],
   practice: "dokumenty",

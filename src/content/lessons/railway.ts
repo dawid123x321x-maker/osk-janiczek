@@ -60,6 +60,20 @@ export const railway: Lesson = {
         },
         {
           kind: "rule",
+          title: "Od 21 listopada 2026 r.: 3 miesiące bez prawa jazdy",
+          text: "Objechanie opuszczonych zapór lub półzapór, wjazd, gdy zapory opadają albo jeszcze się podnoszą, wjazd przy czerwonym lub dwóch migających czerwonych sygnałach i wjazd, gdy za przejazdem nie ma miejsca, to zatrzymanie prawa jazdy na 3 miesiące. Policjant zabiera je na miejscu, a pokwitowanie pozwala jechać jeszcze 24 godziny.",
+          law: [
+            {
+              label: "Art. 135 ust. 1 pkt 2 lit. d i e Prawa o ruchu drogowym",
+            },
+            {
+              label:
+                "Art. 102 ust. 1 pkt 10 i 11 ustawy o kierujących pojazdami",
+            },
+          ],
+        },
+        {
+          kind: "rule",
           title: "Zatrzymanie i postój",
           text: "Na przejeździe i bliżej niż 10 m od niego, zarówno przed nim, jak i za nim, nie wolno się zatrzymać, chyba że czekasz na otwarcie przejazdu albo stoisz w korku. Postój jest zabroniony po obu stronach drogi od przejazdu do słupka z jedną kreską.",
           law: [art("49", "1", " pkt 1"), art("49", "2", " pkt 3")],
@@ -174,6 +188,7 @@ export const railway: Lesson = {
     "Na przejeździe wielotorowym za pierwszym pociągiem może jechać drugi po innym torze.",
     "Zgaszone czerwone światło nie wystarczy, zapory muszą skończyć się podnosić.",
     "Najpierw usuwasz auto z torów, a ostrzegasz maszynistę dopiero, gdy usunąć się nie da.",
+    "Wjazd przy opadających zaporach albo na przejazd, za którym nie ma miejsca, to nie tylko mandat. Od 21 listopada 2026 r. tracisz prawo jazdy na 3 miesiące.",
   ],
   quiz: [2436, 2440, 6072, 6280, 8316, 8333, 9549, 13461, 13465, 6282],
   summary: [

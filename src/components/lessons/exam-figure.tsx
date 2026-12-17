@@ -1022,6 +1022,207 @@ function BikeCrossing({ id }: { id: string }) {
   );
 }
 
+/** Bus seen from above, pointing up. */
+function Bus({ x, y }: { x: number; y: number }) {
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <rect
+        x={-8.5}
+        y={-38}
+        width={17}
+        height={76}
+        rx={3}
+        fill="#2f7d5b"
+        stroke={NAVY}
+        strokeWidth={1.3}
+      />
+      <rect x={-6.5} y={-34} width={13} height={6} rx={1.5} fill={NAVY} />
+      <rect
+        x={-5}
+        y={-20}
+        width={10}
+        height={50}
+        rx={1.5}
+        fill="#ffffff"
+        opacity={0.25}
+      />
+    </g>
+  );
+}
+
+/** Bus lane on the right: cars keep to the left lane. */
+function BusLane({ id }: { id: string }) {
+  return (
+    <>
+      <rect x={100} y={0} width={130} height={320} fill={ASPHALT} />
+      <rect x={165} y={0} width={65} height={320} fill="#7a3f36" />
+      <line
+        x1={165}
+        y1={0}
+        x2={165}
+        y2={320}
+        stroke="#ffffff"
+        strokeWidth={2.4}
+      />
+      {[80, 240].map((y) => (
+        <text
+          key={y}
+          x={197}
+          y={y}
+          textAnchor="middle"
+          fontSize={16}
+          fontWeight={800}
+          fill="#ffffff"
+        >
+          BUS
+        </text>
+      ))}
+      <Bus x={197} y={150} />
+      <Car x={132} y={250} you />
+      <path d="M132 232 L132 120" {...fwd(id)} />
+      <Label x={94} y={40} anchor="end">
+        Twój pas
+      </Label>
+      <Label x={236} y={286} anchor="start">
+        pas dla
+      </Label>
+      <Label x={236} y={300} anchor="start">
+        autobusów
+      </Label>
+      <Label x={236} y={40} anchor="start">
+        linia ciągła:
+      </Label>
+      <Label x={236} y={54} anchor="start">
+        nie przejeżdżasz
+      </Label>
+      <line x1={234} y1={50} x2={167} y2={50} stroke={NAVY} strokeWidth={1} />
+    </>
+  );
+}
+
+/** Parked cars with a door opening: pass with room for the door, look back before opening yours. */
+function DoorZone({ id }: { id: string }) {
+  return (
+    <>
+      <rect x={70} y={0} width={180} height={320} fill={ASPHALT} />
+      <rect x={250} y={0} width={70} height={320} fill="#d9dde4" />
+      <rect
+        x={213}
+        y={-4}
+        width={16.5}
+        height={328}
+        fill="#ffffff"
+        fillOpacity={0.1}
+        stroke={GOLD}
+        strokeWidth={1.4}
+        strokeDasharray="5 4"
+      />
+      <line
+        x1={160}
+        y1={0}
+        x2={160}
+        y2={320}
+        stroke="#ffffff"
+        strokeWidth={1.4}
+        strokeDasharray="12 10"
+      />
+      <Car x={236} y={60} />
+      <Car x={236} y={150} />
+      <Car x={236} y={240} />
+      <line
+        x1={229.5}
+        y1={139}
+        x2={216}
+        y2={150}
+        stroke="#ffffff"
+        strokeWidth={3}
+        strokeLinecap="round"
+      />
+      <Car x={192} y={262} you />
+      <path d="M192 244 L192 120" {...fwd(id)} />
+      <Label x={285} y={130}>
+        tu mogą
+      </Label>
+      <Label x={285} y={144}>
+        otworzyć
+      </Label>
+      <Label x={285} y={158}>
+        się drzwi
+      </Label>
+      <line x1={262} y1={162} x2={222} y2={180} stroke={NAVY} strokeWidth={1} />
+      <Label x={115} y={40} light>
+        jedziesz
+      </Label>
+      <Label x={115} y={54} light>
+        z odstępem
+      </Label>
+      <Label x={285} y={300}>
+        chodnik
+      </Label>
+    </>
+  );
+}
+
+/** Joining a motorway: speed up on the acceleration lane, then change lanes giving way. */
+function MotorwayMerge({ id }: { id: string }) {
+  return (
+    <>
+      <rect x={70} y={0} width={110} height={320} fill={ASPHALT} />
+      <path
+        d="M180 0 L180 320 L222 320 C222 250 214 200 206 170 L196 120 L180 60 Z"
+        fill={ASPHALT}
+      />
+      <path
+        d="M222 320 C226 300 250 280 320 270 L320 230 C250 240 214 250 206 170"
+        fill={ASPHALT}
+      />
+      <line
+        x1={125}
+        y1={0}
+        x2={125}
+        y2={320}
+        stroke="#ffffff"
+        strokeWidth={1.4}
+        strokeDasharray="12 10"
+      />
+      <line
+        x1={180}
+        y1={60}
+        x2={180}
+        y2={300}
+        stroke="#ffffff"
+        strokeWidth={1.6}
+        strokeDasharray="5 5"
+      />
+      <Car x={152} y={110} />
+      <path d="M152 92 L152 40" {...fwd(id)} />
+      <Car x={198} y={235} you />
+      <Blink x={198} y={235} side="left" />
+      <path d="M198 215 C198 190 190 175 170 150" {...fwd(id)} />
+      <Badge x={222} y={210} n={1} />
+      <Badge x={140} y={150} n={2} />
+      <Label x={316} y={112} anchor="end">
+        1. rozpędzasz się
+      </Label>
+      <Label x={316} y={126} anchor="end">
+        na pasie włączania
+      </Label>
+      <Label x={316} y={34} anchor="end">
+        2. zmieniasz pas
+      </Label>
+      <Label x={316} y={48} anchor="end">
+        i ustępujesz
+      </Label>
+      <Label x={316} y={62} anchor="end">
+        jadącym nim
+      </Label>
+      <Label x={316} y={300} anchor="end">
+        łącznica
+      </Label>
+    </>
+  );
+}
+
 export function ExamFigure({
   figure,
   id,
@@ -1050,6 +1251,9 @@ export function ExamFigure({
       {figure === "bike-box" && <BikeBox />}
       {figure === "bike-contraflow" && <BikeContraflow id={id} />}
       {figure === "bike-crossing" && <BikeCrossing id={id} />}
+      {figure === "bus-lane" && <BusLane id={id} />}
+      {figure === "door-zone" && <DoorZone id={id} />}
+      {figure === "motorway-merge" && <MotorwayMerge id={id} />}
     </svg>
   );
 }
