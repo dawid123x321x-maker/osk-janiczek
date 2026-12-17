@@ -4915,10 +4915,10 @@
  },
  {
   "id": 6016,
-  "explanation": "Nie. Znak przed wjazdem zabrania wjazdu na tę drogę, także w celu zawrócenia.",
-  "source": "§ 17 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Nie. Przed wjazdem stoi znak B-1 „zakaz ruchu w obu kierunkach”, który zabrania wjazdu wszystkim pojazdom. Nie wolno wjechać za niego także tylko po to, żeby zawrócić.",
+  "source": "§ 16 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Znak na klatkach jest mały; proszę potwierdzić, który to znak zakazu."
+  "note": "Nowe wyjaśnienie z klatek (partia 2: manewry). Znak jest mały na klatkach, proszę potwierdzić, że to B-1."
  },
  {
   "id": 6019,
@@ -4946,7 +4946,7 @@
   "explanation": "Nie. Na najbliższym skrzyżowaniu skręt w prawo jest zabroniony.",
   "source": "§ 17 i § 22 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Nie widzę na klatkach znaku, który tego zabrania; proszę o wyjaśnienie."
+  "note": "Wyjaśnienie nie mówi, co zabrania skrętu w prawo. Na klatkach po prawej są znaki, ale nie umiem ich odczytać. Proszę wpisać, który znak zabrania skrętu."
  },
  {
   "id": 6033,
@@ -5219,7 +5219,7 @@
   "explanation": "Nie. W tym miejscu zawracanie na skrzyżowaniu jest zabronione.",
   "source": "art. 22 ust. 6 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
-  "note": "Nie widzę na klatkach znaku zakazu; proszę o wyjaśnienie, co zabrania zawracania."
+  "note": "Wyjaśnienie nie mówi, co zabrania zawracania. Na klatkach nie widzę znaku B-23 ani strzałek na pasie. Proszę sprawdzić na filmie i wpisać powód."
  },
  {
   "id": 7128,
@@ -5324,7 +5324,7 @@
   "explanation": "Nie. Znak pokazuje kierunki na pasach ruchu. Z Twojego pasa skręt w lewo nie jest dozwolony.",
   "source": "§ 72 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, którym pasem jedzie kierujący."
+  "note": "Wyjaśnienie nie mówi, który pas zajmujesz i co pokazuje znak F-10. Z klatek nie umiem tego ustalić. Proszę uzupełnić."
  },
  {
   "id": 7292,
@@ -5394,14 +5394,14 @@
   "explanation": "Nie. Z Twojego pasa skręt w lewo nie jest dozwolony.",
   "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie pasa."
+  "note": "Wyjaśnienie nie podaje powodu. Na klatce widać strzałkę na wprost, ale nie mam pewności, że to Twój pas. Proszę sprawdzić na filmie."
  },
  {
   "id": 7314,
   "explanation": "Nie. Z Twojego pasa skręt w prawo nie jest dozwolony.",
   "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie pasa."
+  "note": "Wyjaśnienie nie podaje powodu (strzałka albo znak). Z klatek nie umiem odczytać strzałek na pasach. Proszę uzupełnić."
  },
  {
   "id": 7319,
@@ -5772,7 +5772,7 @@
   "explanation": "Nie. W tej sytuacji zawracanie na skrzyżowaniu jest zabronione.",
   "source": "§ 22 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Nie widzę na klatkach znaku zakazu; proszę o wyjaśnienie."
+  "note": "Wyjaśnienie nie podaje powodu. Na klatkach widać sygnalizator z zieloną strzałką i znak D-6, ale nie umiem ustalić, co zabrania zawracania. Proszę uzupełnić."
  },
  {
   "id": 8646,
@@ -5905,14 +5905,14 @@
   "explanation": "Nie. Z Twojego pasa skręt w lewo nie jest dozwolony.",
   "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie pasa."
+  "note": "Wyjaśnienie nie podaje powodu (strzałka albo znak). Z klatek nie umiem odczytać strzałek na pasach. Proszę uzupełnić."
  },
  {
   "id": 10178,
   "explanation": "Tak. Znak dotyczy innych pojazdów, a nie samochodu osobowego. Możesz skręcić w prawo.",
   "source": "§ 72 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj znaku."
+  "note": "Wyjaśnienie nie mówi, jaki to znak. Na klatce jest niebieski znak z symbolem, którego nie umiem odczytać. Proszę wpisać nazwę znaku."
  },
  {
   "id": 10189,
@@ -5926,7 +5926,7 @@
   "explanation": "Tak. Według bazy pytań możesz kontynuować jazdę lewym pasem.",
   "source": "art. 16 ust. 4 ustawy Prawo o ruchu drogowym",
   "status": "do sprawdzenia",
-  "note": "Nie znalazłem przepisu, który wprost to dopuszcza; prawdopodobnie zbliżasz się do skrętu w lewo."
+  "note": "Wyjaśnienie było puste („według bazy pytań”). Wygląda na to, że prawy pas służy do skrętu w prawo, więc jadąc prosto zostajesz na lewym, ale z klatek nie mam pewności. Proszę sprawdzić strzałki na filmie."
  },
  {
   "id": 10192,
