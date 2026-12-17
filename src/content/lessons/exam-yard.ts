@@ -65,7 +65,7 @@ export const examYard: Lesson = {
         },
         {
           kind: "text",
-          text: "Zbiorniki są w każdym aucie gdzie indziej. Na jazdach poproś instruktora, żeby otworzył maskę auta takiego jak w WORD w Nowym Sączu i pokazał Ci wszystkie cztery, a potem przećwicz całość z zegarkiem.",
+          text: "W WORD w Nowym Sączu egzamin na kategorię B zdajesz Skodą Fabią najnowszej generacji. Zbiorniki są w każdym aucie gdzie indziej, więc na jazdach poproś instruktora, żeby otworzył maskę Fabii i pokazał Ci wszystkie cztery oraz przełączniki świateł, a potem przećwicz całość z zegarkiem.",
         },
       ],
     },
