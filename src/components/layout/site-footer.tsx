@@ -28,6 +28,7 @@ export function SiteFooter() {
             ))}
           <FooterLink href="/demo-egzaminu">Darmowy egzamin próbny</FooterLink>
           <FooterLink href="/zapisy">Zapisy</FooterLink>
+          <FooterLink href="/logowanie">Panel kursanta (logowanie)</FooterLink>
         </FooterCol>
         <FooterCol title="Przydatne">
           <FooterLink href="https://www.info-car.pl" external>
