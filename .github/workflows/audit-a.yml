@@ -1,0 +1,38 @@
+name: Audyt A (tymczasowe)
+
+# Temporary audit probes on the two test accounts (audit of 22.12.2026). Runs only on the audit branch.
+on:
+  push:
+    branches: [claude/project-thread-7qhjxs]
+    paths:
+      - tests/e2e/audit-a.spec.ts
+      - .github/workflows/audit-a.yml
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm i --no-save axe-core
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test tests/e2e/audit-a.spec.ts --project=telefon --reporter=line --workers=1 --retries=0
+        env:
+          BASE_URL: https://osk-janiczek.vercel.app
+          E2E_STUDENT_EMAIL: ${{ secrets.E2E_STUDENT_EMAIL }}
+          E2E_STUDENT_PASSWORD: ${{ secrets.E2E_STUDENT_PASSWORD }}
+          E2E_ADMIN_EMAIL: ${{ secrets.E2E_ADMIN_EMAIL }}
+          E2E_ADMIN_PASSWORD: ${{ secrets.E2E_ADMIN_PASSWORD }}
+      # Student test account pages only (no admin screens): lets the auditor look at the layout.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: audit-a-shots
+          path: audit-shots/
+          retention-days: 1
+          if-no-files-found: ignore
