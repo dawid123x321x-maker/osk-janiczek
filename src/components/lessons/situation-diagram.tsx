@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type {
   Approach,
   Diagram,
@@ -80,6 +81,39 @@ function ringPath(deg: number, through: boolean) {
   const to = polar(-75);
   const large = deg - 16 + 75 > 180 ? 1 : 0;
   return `M${pt(from)} A${RING} ${RING} 0 ${large} 0 ${pt(to)} L${C + LANE} 30`;
+}
+
+/** Path the vehicle body follows when the diagram is played: from its drawn centre into its movement path. */
+function animPath(start: [number, number], d: string | null, arc = false) {
+  if (!d) return null;
+  const m = /^M\s*(-?[\d.]+)[ ,](-?[\d.]+)/.exec(d);
+  if (!m) return null;
+  const link = arc ? `A${RING} ${RING} 0 0 0` : "L";
+  return `M${pt(start)} ${link} ${m[1]} ${m[2]}${d.slice(m[0].length)}`;
+}
+
+/** Wraps a vehicle so the diagram player can move it along `path` in step `order`. */
+function Moving({
+  path,
+  order,
+  fixed,
+  transform,
+  children,
+}: {
+  path: string | null;
+  order?: number;
+  fixed?: boolean;
+  transform: string;
+  children: ReactNode;
+}) {
+  return (
+    <g data-veh="" data-order={order ?? ""} data-fixed={fixed ? "" : undefined}>
+      {path && <path data-anim="" d={path} fill="none" stroke="none" />}
+      <g data-body="" transform={transform}>
+        {children}
+      </g>
+    </g>
+  );
 }
 
 const BLINK = "#ff8a00";
@@ -259,9 +293,15 @@ function Officer({ open }: { open: "NS" | "WE" }) {
   );
 }
 
-function Walker({ at, order }: { at: [number, number]; order?: number }) {
+function Walker({ at, to, order }: { at: [number, number]; to?: [number, number]; order?: number }) {
   return (
-    <g transform={`translate(${pt(at)})`}>
+    <g
+      transform={`translate(${pt(at)})`}
+      data-walk=""
+      data-order={order ?? ""}
+      data-from={pt(at)}
+      data-to={to ? pt(to) : undefined}
+    >
       <circle r={9} fill="#0e7c66" stroke="#ffffff" strokeWidth={2} />
       <circle cy={-1.5} r={3} fill="#ffffff" />
       <path d="M-4 5 Q0 0 4 5" stroke="#ffffff" strokeWidth={2} fill="none" strokeLinecap="round" />
@@ -280,6 +320,13 @@ function Zebra({ x0, x1, y0, y1 }: { x0: number; x1: number; y0: number; y1: num
 
 const CROSS_Y0 = C + HALF + 8;
 const CROSS_Y1 = C + HALF + 24;
+
+/** Where a pedestrian ends up when the diagram is played: across the crossing or the road. */
+function walkerTarget(w: DiagramWalker): [number, number] {
+  if (typeof w.at === "object") return [w.at.x === C ? C - 40 : 2 * C - w.at.x, w.at.y];
+  const off = w.offset ?? 0;
+  return rot([C - (off === 0 ? LANE * 2 : off * LANE), (CROSS_Y0 + CROSS_Y1) / 2], ANGLE[w.at]);
+}
 
 function walkerPoint(w: DiagramWalker): [number, number] {
   if (typeof w.at === "object") return [w.at.x, w.at.y];
@@ -385,10 +432,14 @@ function RoadDiagram({ diagram, id, label }: { diagram: Diagram; id: string; lab
       {diagram.vehicles.map((v, i) => {
         if (!onRoad(v)) return null;
         const up = isUp(v.at.lane);
+        const x = laneX(v.at.lane) + (v.at.dx ?? 0);
         return (
-          <g
+          <Moving
             key={`v${i}`}
-            transform={`translate(${laneX(v.at.lane) + (v.at.dx ?? 0)} ${v.at.y}) rotate(${up ? 0 : 180})`}
+            path={animPath([x, v.at.y], pathFor(v, v.at))}
+            order={v.order}
+            fixed={v.move === "reverse"}
+            transform={`translate(${x} ${v.at.y}) rotate(${up ? 0 : 180})`}
           >
             <Car
               you={v.you}
@@ -396,12 +447,12 @@ function RoadDiagram({ diagram, id, label }: { diagram: Diagram; id: string; lab
               emergency={v.kind === "emergency"}
               blink={v.hazard ? "both" : v.blink}
             />
-          </g>
+          </Moving>
         );
       })}
       {diagram.triangle && <Triangle x={laneX(diagram.triangle.lane)} y={diagram.triangle.y} />}
       {diagram.walkers?.map((w, i) => (
-        <Walker key={`w${i}`} at={walkerPoint(w)} order={w.order} />
+        <Walker key={`w${i}`} at={walkerPoint(w)} to={walkerTarget(w)} order={w.order} />
       ))}
       {diagram.dims?.map((d, i) => {
         const x = d.side === "left" ? left - 14 : right + 14;
@@ -672,17 +723,25 @@ export function SituationDiagram({
         if (isRing(v.at)) {
           const p = polar(v.at.ring);
           return (
-            <g key={`v${i}`} transform={`translate(${pt(p)}) rotate(${v.at.ring})`}>
+            <Moving
+              key={`v${i}`}
+              path={animPath(p, ringPath(v.at.ring, Boolean(v.move)), true)}
+              order={v.order}
+              transform={`translate(${pt(p)}) rotate(${v.at.ring})`}
+            >
               <Car you={v.you} blink={v.blink} />
-            </g>
+            </Moving>
           );
         }
         if (!isArm(v.at)) return null;
         const tram = v.kind === "tram";
         const y = round ? 280 : tram ? 256 : 252;
+        const d = round ? (v.move ? entryPath() : null) : crossPath(v.move, tram);
         return (
-          <g key={`v${i}`} transform={`rotate(${ANGLE[v.at]} ${C} ${C}) translate(${C + LANE} ${y})`}>
-            <Car you={v.you} tram={tram} blink={v.blink} />
+          <g key={`v${i}`} transform={`rotate(${ANGLE[v.at]} ${C} ${C})`}>
+            <Moving path={animPath([C + LANE, y], d)} order={v.order} transform={`translate(${C + LANE} ${y})`}>
+              <Car you={v.you} tram={tram} blink={v.blink} />
+            </Moving>
           </g>
         );
       })}
@@ -723,7 +782,7 @@ export function SituationDiagram({
       ))}
       {diagram.officer && <Officer open={diagram.officer.open} />}
       {diagram.walkers?.map((w, i) => (
-        <Walker key={`w${i}`} at={walkerPoint(w)} order={w.order} />
+        <Walker key={`w${i}`} at={walkerPoint(w)} to={walkerTarget(w)} order={w.order} />
       ))}
 
       {/* order of passage */}

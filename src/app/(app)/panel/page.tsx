@@ -1,17 +1,35 @@
 import Link from "next/link";
 import { formatDate } from "@/lib/admin/labels";
+import { ReadinessCard } from "@/components/progress/readiness-card";
 import { requireUser } from "@/lib/auth";
+import { sectionStats } from "@/lib/learn/practice";
+import { computeReadiness } from "@/lib/learn/readiness";
+import { SECTIONS } from "@/lib/learn/sections";
 import { createSessionClient } from "@/lib/supabase/session";
 
 export default async function StudentHome() {
   const user = await requireUser();
   const supabase = (await createSessionClient())!;
-  const { data: announcements } = await supabase
-    .from("announcements")
-    .select("id, title, body, created_at")
-    .in("audience", ["students", "both"])
-    .order("created_at", { ascending: false })
-    .limit(5);
+  const [{ data: announcements }, { data: attempts }, stats] = await Promise.all([
+    supabase
+      .from("announcements")
+      .select("id, title, body, created_at")
+      .in("audience", ["students", "both"])
+      .order("created_at", { ascending: false })
+      .limit(5),
+    supabase
+      .from("exam_attempts")
+      .select("score, passed")
+      .not("finished_at", "is", null)
+      .eq("user_id", user.id)
+      .order("finished_at", { ascending: false })
+      .limit(20),
+    sectionStats(supabase, user.id),
+  ]);
+  const readiness = computeReadiness({
+    attempts: (attempts ?? []) as { score: number; passed: boolean }[],
+    sections: SECTIONS.map((s) => ({ ...s, mastered: stats.get(s.id)?.mastered ?? 0 })),
+  });
 
   return (
     <div className="space-y-10">
@@ -25,6 +43,8 @@ export default async function StudentHome() {
           powtórki.
         </p>
       </div>
+
+      <ReadinessCard readiness={readiness} compact />
 
       <Link
         href="/panel/egzamin"

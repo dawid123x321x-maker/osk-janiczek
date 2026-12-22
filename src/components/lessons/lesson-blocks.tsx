@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SignImage } from "@/components/learn/sign-image";
+import { DiagramPlayer } from "@/components/lessons/diagram-player";
 import { ExamFigure } from "@/components/lessons/exam-figure";
 import { SituationDiagram } from "@/components/lessons/situation-diagram";
 import type { LawRef, LessonBlock } from "@/lib/learn/lesson-types";
@@ -123,7 +124,9 @@ function DiagramFigure({ b, id }: { b: Drawing; id: string }) {
   return (
     <figure className="flex flex-col overflow-hidden rounded-3xl bg-white ring-1 ring-navy-900/10">
       <div className="p-3 pb-0">
-        <SituationDiagram diagram={b.diagram} id={id} label={`${b.title}. ${b.text}`} />
+        <DiagramPlayer title={b.title}>
+          <SituationDiagram diagram={b.diagram} id={id} label={`${b.title}. ${b.text}`} />
+        </DiagramPlayer>
       </div>
       <figcaption className="flex flex-1 flex-col gap-3 p-5">
         <p className="font-display text-[17px] font-extrabold text-navy-950">

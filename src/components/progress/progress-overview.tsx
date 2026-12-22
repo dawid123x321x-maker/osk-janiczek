@@ -4,7 +4,9 @@ import { formatDate } from "@/lib/admin/labels";
 import { EXAM } from "@/lib/exam/types";
 import { sectionStats } from "@/lib/learn/practice";
 import { SECTIONS } from "@/lib/learn/sections";
+import { computeReadiness } from "@/lib/learn/readiness";
 import { cn } from "@/lib/utils";
+import { ReadinessCard } from "@/components/progress/readiness-card";
 
 type Attempt = {
   id: string;
@@ -76,8 +78,11 @@ export async function ProgressOverview({
     ],
   ];
 
+  const readiness = computeReadiness({ attempts, sections: rows });
+
   return (
     <div className="space-y-6">
+      <ReadinessCard readiness={readiness} own={own} />
       <dl className="grid gap-3 sm:grid-cols-3">
         {tiles.map(([t, v, d]) => (
           <div
