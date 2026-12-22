@@ -1,3 +1,5 @@
+import type { LearnLink } from "@/lib/learn/links";
+
 export type Choice = "T" | "N" | "A" | "B" | "C";
 
 /** Question as sent to the browser during an exam: no correct answer. */
@@ -12,6 +14,9 @@ export type ExamQuestion = {
 };
 
 export type ReviewQuestion = ExamQuestion & { correct: Choice; given: Choice | null };
+
+/** What the student can learn from after the exam. `text` is null until the instructor approves it. */
+export type QuestionHelp = { text: string | null; source: string | null; links: LearnLink[] };
 
 export const EXAM = {
   basicCount: 20,

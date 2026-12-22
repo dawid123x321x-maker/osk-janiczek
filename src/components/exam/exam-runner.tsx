@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, useTransition } from "react";
+import { useOffline } from "next/offline";
 import { cn } from "@/lib/utils";
 import { EXAM, type Choice, type ExamQuestion } from "@/lib/exam/types";
 
@@ -25,19 +26,19 @@ type Props = {
  * A phone losing signal for a moment must not lose an answer: the server accepts answers
  * strictly in order, so one lost answer would reject every answer after it.
  */
-async function untilSaved(call: () => Promise<unknown>, setOffline: (v: boolean) => void) {
+async function untilSaved(call: () => Promise<unknown>, setRetrying: (v: boolean) => void) {
   for (let attempt = 0; ; attempt++) {
     try {
       const r = await call();
       const failed = typeof r === "object" && r !== null && "ok" in r && r.ok === false;
       if (!failed) {
-        setOffline(false);
+        setRetrying(false);
         return;
       }
     } catch {
       // Network error: try again below.
     }
-    setOffline(true);
+    setRetrying(true);
     await new Promise((done) => setTimeout(done, Math.min(1000 * 2 ** attempt, 8000)));
   }
 }
@@ -58,7 +59,9 @@ export function ExamRunner({
   const [pending, startTransition] = useTransition();
   const lock = useRef(false);
   const timeUp = useRef(false);
-  const [offline, setOffline] = useState(false);
+  const [retrying, setRetrying] = useState(false);
+  // Lost connection: Next.js holds the call and repeats it. Server errors are repeated by untilSaved.
+  const noConnection = useOffline();
 
   const q = questions[idx];
   const left = Math.max(
@@ -77,9 +80,9 @@ export function ExamRunner({
       lock.current = true;
       const current = idx;
       startTransition(async () => {
-        await untilSaved(() => submitAnswer(current, picked), setOffline);
+        await untilSaved(() => submitAnswer(current, picked), setRetrying);
         if (current + 1 >= questions.length || timeUp.current) {
-          await untilSaved(finish, setOffline);
+          await untilSaved(finish, setRetrying);
         } else {
           lock.current = false;
           setIdx(current + 1);
@@ -96,7 +99,7 @@ export function ExamRunner({
     if (lock.current) return;
     lock.current = true;
     startTransition(async () => {
-      await untilSaved(finish, setOffline);
+      await untilSaved(finish, setRetrying);
     });
   }, [left, finish]);
 
@@ -106,7 +109,7 @@ export function ExamRunner({
   const specialistDone = Math.max(0, idx - EXAM.basicCount);
 
   return (
-    <div className="mx-auto flex min-h-dvh max-w-[1100px] flex-col">
+    <div data-own-offline className="mx-auto flex min-h-dvh max-w-[1100px] flex-col">
       {/* Status bar, as on the WORD exam station */}
       <header className="sticky top-0 z-10 border-b border-navy-900/10 bg-white/95 backdrop-blur">
         <div className="flex items-center justify-between gap-3 px-4 py-3 sm:px-6">
@@ -144,12 +147,14 @@ export function ExamRunner({
             active={!isBasic}
           />
         </div>
-        {offline && (
+        {(noConnection || retrying) && (
           <p
             role="status"
             className="border-t border-red-200 bg-red-50 px-4 py-2 text-[14px] font-medium text-red-800 sm:px-6"
           >
-            Brak połączenia z internetem. Twoja odpowiedź jest zapamiętana, ponawiam zapis…
+            {noConnection
+              ? "Brak połączenia z internetem. Twoja odpowiedź zapisze się sama, gdy wróci zasięg."
+              : "Nie udało się zapisać odpowiedzi. Jest zapamiętana, ponawiam zapis…"}
           </p>
         )}
       </header>

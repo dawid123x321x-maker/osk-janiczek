@@ -64,6 +64,16 @@ test("test z działu: odpowiedź pokazuje wynik i przechodzi dalej", async ({ pa
   expect(errors).toEqual([]);
 });
 
+test("test z działu: zerwany internet nie gubi odpowiedzi", async ({ page, context }) => {
+  await page.goto("/panel/nauka/dzialy/kierowca", { waitUntil: "networkidle" });
+  await context.setOffline(true);
+  await page.locator("article button:not([disabled])").first().click();
+  await expect(page.getByText("Zapisze się sama, gdy wróci internet.")).toBeVisible();
+  await context.setOffline(false);
+  await expect(page.locator("article button.ring-emerald-600")).toHaveCount(1, { timeout: 20_000 });
+  await expect(page.getByText(/pytanie 1 z \d+/)).toBeVisible();
+});
+
 test("lekcja: przykład z egzaminu pokazuje odpowiedź", async ({ page }) => {
   await page.goto("/panel/nauka/lekcje", { waitUntil: "networkidle" });
   const [first] = await linksUnder(page, "/panel/nauka/lekcje/");
@@ -95,6 +105,9 @@ test("egzamin próbny: 32 pytania do końca i wynik", async ({ page }) => {
 
   await expect(page).toHaveURL(/\/panel\/egzamin\/[0-9a-f-]{36}\/wynik$/, { timeout: 30_000 });
   await expect(page.getByText(/Wynik (pozytywny|negatywny)/)).toBeVisible();
+  // Every question has its explanation (or a note that it is being prepared) and a link to learn from.
+  await expect(page.getByRole("heading", { name: "Wyjaśnienie" })).toBeVisible();
+  await expect(page.locator('article a[href^="/panel/nauka/"]').first()).toBeVisible();
   expect(errors).toEqual([]);
 
   // The result is listed in the student's progress.

@@ -2,6 +2,8 @@ import "server-only";
 import data from "@/content/lesson-questions.json";
 import { toExam } from "@/lib/exam/questions";
 import type { Choice, ExamQuestion } from "@/lib/exam/types";
+import type { Lesson } from "@/lib/learn/lesson-types";
+import { LESSONS, PRACTICAL_LESSONS } from "@/lib/learn/lessons";
 
 type Stored = {
   id: number;
@@ -62,4 +64,18 @@ export function lessonQuiz(slug: string, count = 10): ExamQuestion[] {
     .map((id) => BY_ID.get(id))
     .filter((q): q is Stored => Boolean(q))
     .map(exam);
+}
+
+/** The lesson that teaches each question's topic. With several, the most specific theory lesson wins. */
+const LESSON_BY_QUESTION = new Map<number, Lesson>();
+for (const lesson of LESSONS.filter((l) => !PRACTICAL_LESSONS.includes(l)).sort(
+  (a, b) => lessonPoolSize(a.slug) - lessonPoolSize(b.slug),
+)) {
+  for (const id of [...(stored.pools[lesson.slug] ?? []), ...lesson.examples.map((e) => e.question)]) {
+    if (!LESSON_BY_QUESTION.has(id)) LESSON_BY_QUESTION.set(id, lesson);
+  }
+}
+
+export function lessonForQuestion(id: number) {
+  return LESSON_BY_QUESTION.get(id);
 }
