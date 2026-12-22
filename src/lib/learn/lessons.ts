@@ -92,6 +92,9 @@ export const LESSON_GROUPS: { title: string; lessons: Lesson[] }[] = [
   },
 ];
 
+/** Lessons on the practical exam: they only borrow bank questions, the topics are taught elsewhere. */
+export const PRACTICAL_LESSONS = LESSON_GROUPS.at(-1)!.lessons;
+
 export const LESSONS: Lesson[] = LESSON_GROUPS.flatMap((g) => g.lessons);
 
 export function getLesson(slug: string) {

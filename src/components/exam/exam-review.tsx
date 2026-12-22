@@ -1,8 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import { Explanation } from "@/components/learn/explanation";
 import { cn } from "@/lib/utils";
-import type { Choice, ReviewQuestion } from "@/lib/exam/types";
+import type { Choice, QuestionHelp, ReviewQuestion } from "@/lib/exam/types";
 
 const label = (c: Choice | null) => (c === null ? "brak odpowiedzi" : c === "T" ? "Tak" : c === "N" ? "Nie" : c);
 
@@ -17,8 +18,8 @@ const tone = {
   none: "bg-white text-slate-600 ring-1 ring-inset ring-navy-900/20",
 };
 
-/** Colored grid of all 32 questions plus the selected question with the correct answer. */
-export function ExamReview({ questions, footer }: { questions: ReviewQuestion[]; footer?: (q: ReviewQuestion) => React.ReactNode }) {
+/** Colored grid of all 32 questions plus the selected question with the correct answer and, in the panel, its explanation. */
+export function ExamReview({ questions, help }: { questions: ReviewQuestion[]; help?: Record<number, QuestionHelp> }) {
   const firstWrong = questions.findIndex((q) => status(q) !== "ok");
   const [sel, setSel] = useState(firstWrong === -1 ? 0 : firstWrong);
   const q = questions[sel];
@@ -100,7 +101,7 @@ export function ExamReview({ questions, footer }: { questions: ReviewQuestion[];
               })}
             </ul>
             {q.given === null && <p className="text-[14px] text-slate-600">Na to pytanie nie udzielono odpowiedzi w czasie.</p>}
-            {footer?.(q)}
+            {help?.[q.id] && <Help help={help[q.id]} />}
           </div>
           <div className="flex justify-between border-t border-navy-900/10 px-5 py-3 sm:px-6">
             <button type="button" disabled={sel === 0} onClick={() => setSel(sel - 1)} className="text-[15px] font-semibold text-navy-800 disabled:opacity-30">
@@ -113,5 +114,20 @@ export function ExamReview({ questions, footer }: { questions: ReviewQuestion[];
         </article>
       )}
     </section>
+  );
+}
+
+function Help({ help }: { help: QuestionHelp }) {
+  return (
+    <div className="rounded-2xl bg-navy-100/50 p-4">
+      <h4 className="text-[15px] font-bold text-navy-950">Wyjaśnienie</h4>
+      {!help.text && (
+        <p className="mt-2 text-[15px] leading-relaxed text-slate-600">
+          Wyjaśnienie tego pytania jest jeszcze w przygotowaniu.
+          {help.links.length > 0 && " Ten temat powtórzysz tutaj:"}
+        </p>
+      )}
+      <Explanation text={help.text} source={help.source} links={help.links} />
+    </div>
   );
 }

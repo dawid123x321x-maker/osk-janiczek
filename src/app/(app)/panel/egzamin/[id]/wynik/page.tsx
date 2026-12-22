@@ -4,6 +4,7 @@ import { startExam } from "@/app/actions/exam";
 import { ExamReview } from "@/components/exam/exam-review";
 import { requireUser } from "@/lib/auth";
 import { EXAM, type Choice } from "@/lib/exam/types";
+import { reviewHelp } from "@/lib/exam/help";
 import { reviewQuestions } from "@/lib/exam/questions";
 import { createSessionClient } from "@/lib/supabase/session";
 
@@ -29,11 +30,12 @@ export default async function ExamResult({
       x.answer,
     ]),
   );
-  const questions = await reviewQuestions(
-    supabase,
-    a.question_ids as number[],
-    given,
-  );
+  // Only reached when the exam is finished (see the redirect above).
+  const ids = a.question_ids as number[];
+  const [questions, help] = await Promise.all([
+    reviewQuestions(supabase, ids, given),
+    reviewHelp(supabase, ids),
+  ]);
   const correct = questions.filter((q) => q.given === q.correct).length;
   const missing = questions.filter((q) => q.given === null).length;
   const minutes = Math.round(
@@ -126,7 +128,7 @@ export default async function ExamResult({
         </p>
       </section>
 
-      <ExamReview questions={questions} />
+      <ExamReview questions={questions} help={help} />
 
       <form action={startExam}>
         <button className="h-13 w-full rounded-full bg-gold-500 px-8 text-[16px] font-bold text-navy-950 shadow-[inset_0_-2px_0_rgba(15,29,56,0.18)] hover:bg-gold-400 sm:w-auto">
