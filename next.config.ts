@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  experimental: {
+    // A lost connection never breaks the page: navigations and server actions wait and are repeated
+    // when it returns. The user sees it in OfflineBanner.
+    useOffline: true,
+  },
   turbopack: {
     rules: {
       "*.css": {

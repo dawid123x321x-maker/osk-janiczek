@@ -1,9 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { unstable_rethrow, useRouter } from "next/navigation";
+import { useOffline } from "next/offline";
 import { useState, useTransition, type ReactNode } from "react";
 import { answerPractice, freshMedia } from "@/app/actions/practice";
+import { Explanation } from "@/components/learn/explanation";
 import type { Choice, ExamQuestion } from "@/lib/exam/types";
 import type { LearnLink } from "@/lib/learn/links";
 import { cn } from "@/lib/utils";
@@ -37,9 +39,14 @@ export function PracticeRunner({
   const [results, setResults] = useState<(Done | null)[]>(() =>
     questions.map(() => null),
   );
+  // The answer on its way to the server, or the one that could not be saved.
+  const [sent, setSent] = useState<Choice | null>(null);
   const [failed, setFailed] = useState(false);
+  const offline = useOffline();
   // Signed media links last about an hour; a long series asks for a fresh one once per question.
-  const [renewed, setRenewed] = useState<Record<number, ExamQuestion["media"]>>({});
+  const [renewed, setRenewed] = useState<
+    Record<number, { media: ExamQuestion["media"]; ready: boolean }>
+  >({});
   const [pending, start] = useTransition();
   const router = useRouter();
   const go = (mode: string) => {
@@ -49,21 +56,30 @@ export function PracticeRunner({
   const finished = idx >= questions.length;
   const q = questions[idx];
   const done = results[idx];
-  const media = q && q.id in renewed ? renewed[q.id] : q?.media;
+  const media = (q && renewed[q.id]?.media) ?? q?.media;
+  // The new link can be identical (photo lost with the connection), so the key also changes.
+  const mediaKey = q && `${q.id}-${media?.url}-${renewed[q.id]?.ready ?? false}`;
   const renewMedia = () => {
     if (!q || q.id in renewed) return;
     const id = q.id;
-    setRenewed((m) => ({ ...m, [id]: q.media }));
-    void freshMedia(id).then((m) => {
-      if (m) setRenewed((x) => ({ ...x, [id]: m }));
-    });
+    setRenewed((m) => ({ ...m, [id]: { media: q.media, ready: false } }));
+    freshMedia(id)
+      .then((m) => {
+        if (m) setRenewed((x) => ({ ...x, [id]: { media: m, ready: true } }));
+      })
+      .catch(() => {});
   };
 
   function answer(c: Choice) {
     if (done || pending) return;
     setFailed(false);
+    setSent(c);
     start(async () => {
-      const r = await answerPractice(q.id, c);
+      // Without a connection this waits and is repeated by Next.js. It throws on server errors.
+      const r = await answerPractice(q.id, c).catch((e: unknown) => {
+        unstable_rethrow(e); // e.g. redirect to the login page
+        return { error: true as const };
+      });
       if ("error" in r) return setFailed(true);
       setResults((xs) =>
         xs.map((x, i) => (i === idx ? { given: c, ...r } : x)),
@@ -172,7 +188,7 @@ export function PracticeRunner({
         {media &&
           (media.kind === "video" ? (
             <video
-              key={`${q.id}-${media.url}`}
+              key={mediaKey}
               src={media.url}
               poster={media.poster ?? undefined}
               muted
@@ -185,7 +201,7 @@ export function PracticeRunner({
           ) : (
             // eslint-disable-next-line @next/next/no-img-element -- signed R2 link
             <img
-              key={`${q.id}-${media.url}`}
+              key={mediaKey}
               src={media.url}
               alt=""
               onError={renewMedia}
@@ -215,6 +231,7 @@ export function PracticeRunner({
                     q.answers
                       ? "py-3.5"
                       : "h-14 items-center justify-center font-bold",
+                    pending && c === sent && "ring-2 ring-navy-700",
                     !done &&
                       "bg-navy-100/50 text-navy-950 ring-1 ring-navy-900/10 hover:bg-navy-100 hover:ring-navy-900/30 disabled:opacity-60",
                     isCorrect &&
@@ -237,11 +254,30 @@ export function PracticeRunner({
             })}
           </div>
 
-          {failed && (
-            <p className="text-[14px] text-red-700">
-              Nie udało się zapisać odpowiedzi. Sprawdź internet i spróbuj
-              jeszcze raz.
+          {pending && offline && sent && (
+            <p
+              role="status"
+              data-own-offline
+              className="rounded-2xl bg-gold-100 px-4 py-3 text-[15px] leading-relaxed text-navy-950"
+            >
+              <span className="font-bold">Twoja odpowiedź: {label(sent)}.</span>{" "}
+              Zapisze się sama, gdy wróci internet.
             </p>
+          )}
+
+          {failed && sent && (
+            <div role="alert" className="rounded-2xl bg-red-50 p-4">
+              <p className="text-[15px] leading-relaxed text-red-800">
+                Nie udało się zapisać odpowiedzi „{label(sent)}”.
+              </p>
+              <button
+                type="button"
+                onClick={() => answer(sent)}
+                className="mt-3 h-11 rounded-full bg-navy-950 px-6 text-[15px] font-bold text-white hover:bg-navy-800"
+              >
+                Spróbuj ponownie
+              </button>
+            </div>
           )}
 
           {done && (
@@ -263,31 +299,11 @@ export function PracticeRunner({
                   ? "Dobrze"
                   : `Źle. Poprawna odpowiedź: ${label(done.correct)}`}
               </p>
-              {done.explanation && (
-                <p className="mt-2 text-[15px] leading-relaxed text-navy-950">
-                  {done.explanation}
-                </p>
-              )}
-              {done.source && (
-                <p className="mt-2 text-[13px] font-medium text-slate-600">
-                  Podstawa: {done.source}
-                </p>
-              )}
-              {done.links.length > 0 && (
-                <ul className="mt-3 flex flex-wrap gap-2">
-                  {done.links.map((l) => (
-                    <li key={l.href}>
-                      <Link
-                        href={l.href}
-                        target="_blank"
-                        className="inline-flex items-center rounded-full bg-white px-3 py-1.5 text-[13px] font-semibold text-navy-800 ring-1 ring-navy-900/15 hover:ring-navy-900/35"
-                      >
-                        {l.label} →
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              )}
+              <Explanation
+                text={done.explanation}
+                source={done.source}
+                links={done.links}
+              />
             </div>
           )}
 
