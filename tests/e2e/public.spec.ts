@@ -51,3 +51,16 @@ test("demo egzaminu: start, pytanie, licznik", async ({ page }) => {
   await page.getByRole("button", { name: /Następne pytanie/ }).click();
   await expect(page.getByText("2 z 20")).toBeVisible();
 });
+
+test("logowanie jest widoczne w nagłówku na laptopie i w stopce", async ({ page }) => {
+  for (const width of [1024, 1280, 1366, 1440, 1536]) {
+    await page.setViewportSize({ width, height: 768 });
+    await page.goto("/");
+    const link = page.locator("header").getByRole("link", { name: "Panel kursanta" });
+    await expect(link, `${width} px`).toBeInViewport({ ratio: 1 });
+    // Everything in the header row fits: nothing sticks out of it.
+    const fits = await page.locator("header > div").first().evaluate((row) => row.scrollWidth <= row.clientWidth);
+    expect(fits, `${width} px`).toBe(true);
+  }
+  await expect(page.locator("footer").getByRole("link", { name: /Panel kursanta/ })).toHaveAttribute("href", "/logowanie");
+});

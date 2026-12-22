@@ -6,17 +6,34 @@ name: Testy strony (produkcja)
 on:
   schedule:
     - cron: "30 5 * * *" # daily, 6:30 / 7:30 in Poland
-  deployment_status:
+  # The hosting reports a finished deployment as a commit status (Vercel: context "Vercel").
+  # After moving to another hosting set the repository variables DEPLOY_STATUS (name of its commit
+  # status) and SITE_URL (address of the site); nothing here has to change.
+  status:
   workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  # One run at a time (they share the test accounts); skipped preview statuses do not queue here.
+  group: smoke-${{ (github.event_name != 'status' || (github.event.state == 'success' && contains(github.event.branches.*.name, 'main'))) && 'production' || github.run_id }}
 
 jobs:
   smoke:
-    # After a deployment only when Vercel finished the production one.
-    if: github.event_name != 'deployment_status' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    # After a deployment only when the production one (branch main) is finished.
+    if: >-
+      github.event_name != 'status' ||
+      (github.event.state == 'success' &&
+      github.event.context == (vars.DEPLOY_STATUS || 'Vercel') &&
+      contains(github.event.branches.*.name, 'main'))
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -25,8 +42,20 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e -- --reporter=line
         env:
-          BASE_URL: https://osk-janiczek.vercel.app
+          BASE_URL: ${{ vars.SITE_URL || 'https://osk-janiczek.vercel.app' }}
           E2E_STUDENT_EMAIL: ${{ secrets.E2E_STUDENT_EMAIL }}
           E2E_STUDENT_PASSWORD: ${{ secrets.E2E_STUDENT_PASSWORD }}
           E2E_ADMIN_EMAIL: ${{ secrets.E2E_ADMIN_EMAIL }}
           E2E_ADMIN_PASSWORD: ${{ secrets.E2E_ADMIN_PASSWORD }}
+      # A run started by the hosting has no person to e-mail, so a failure opens an issue.
+      - name: Report the failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TITLE: Testy strony nie przeszły
+          BODY: "Testy produkcji zakończyły się błędem. Szczegóły: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+        run: |
+          OPEN=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number // empty')
+          if [ -n "$OPEN" ]; then gh issue comment "$OPEN" --body "$BODY"
+          else gh issue create --title "$TITLE" --body "$BODY" --assignee "$GITHUB_REPOSITORY_OWNER"; fi
