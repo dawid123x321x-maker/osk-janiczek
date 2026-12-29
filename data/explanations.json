@@ -316,7 +316,7 @@
  },
  {
   "id": 4612,
-  "explanation": "Tak. Na skrzyżowaniu stoi policjant, który kieruje ruchem, a jego sygnały są ważniejsze od świateł. Policjant jest zwrócony do Ciebie bokiem, a to oznacza zezwolenie na wjazd na skrzyżowanie. Gdyby stał przodem albo tyłem do Ciebie, musiałbyś się zatrzymać, nawet przy zielonym świetle.",
+  "explanation": "Tak. Ruchem na skrzyżowaniu kieruje policjant, a jego sygnały są ważniejsze od sygnalizacji świetlnej i znaków. Na końcu filmu policjant stoi do Ciebie bokiem, co oznacza zezwolenie na wjazd na skrzyżowanie (zielone światło mówi tu to samo). Gdyby stał do Ciebie przodem albo tyłem, nie wolno byłoby wjechać nawet przy zielonym świetle.",
   "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym; § 108 ust. 2 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "pewne",
   "note": ""
@@ -2346,10 +2346,10 @@
  },
  {
   "id": 1674,
-  "explanation": "Tak. Tuż przy jezdni idzie grupa dzieci, a chodnik na moście jest wąski. Odsuń się od prawej krawędzi, zachowując bezpieczny odstęp, bo dziecko może nagle wejść na jezdnię.",
-  "source": "art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę sprawdzić podstawę prawną i czy wyjaśnienie dobrze opisuje sytuację."
+  "explanation": "Tak. Po chodniku tuż przy krawężniku idzie grupa dzieci, a jezdnia jest mokra. Dziecko może nagle zejść na jezdnię, więc przejeżdżając obok, zwolnij i odsuń się od prawej krawędzi, żeby zachować bezpieczny odstęp. Jazda „możliwie blisko prawej krawędzi” oznacza tak blisko, jak pozwala bezpieczeństwo.",
+  "source": "art. 3 ust. 1, art. 4 i art. 16 ust. 4 ustawy Prawo o ruchu drogowym; art. 24 ust. 2 tej ustawy, jeśli dzieci idą w tym samym kierunku",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1725,
@@ -2451,10 +2451,10 @@
  },
  {
   "id": 2345,
-  "explanation": "Tak. Rowerzysta przejeżdża przez jezdnię przed tobą, więc musisz się zatrzymać, żeby umożliwić mu bezpieczny przejazd.",
-  "source": "art. 27 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Na filmie nie widać wyraźnie oznakowania. Proszę sprawdzić, czy chodzi o przejazd dla rowerów."
+  "explanation": "Tak. Przez jezdnię przechodzi opiekun pchający wózek inwalidzki z osobą niepełnosprawną. Gdy przez jezdnię przechodzi osoba o widocznie ograniczonej sprawności ruchowej, musisz zatrzymać pojazd i umożliwić jej przejście – także poza przejściem dla pieszych, tak jak tutaj.",
+  "source": "art. 26 ust. 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 2347,
@@ -2577,10 +2577,10 @@
  },
  {
   "id": 2899,
-  "explanation": "Nie. Na drogowskazie widać oznaczenie S7, a przed zjazdem numer węzła, czyli jedziesz drogą ekspresową. Na drodze ekspresowej wolno zatrzymać się lub stanąć tylko w miejscach do tego przeznaczonych. Zatrzymanie na poboczu jest dozwolone tylko wtedy, gdy wynika z warunków lub przepisów ruchu, np. w razie awarii.",
-  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Wcześniejsze wyjaśnienie mówiło, że zielone drogowskazy oznaczają drogę ekspresową; o drodze ekspresowej świadczy oznaczenie S7, nie kolor tablicy."
+  "explanation": "Nie. Numer S7 na zielonej tablicy oznacza, że jedziesz drogą ekspresową, a na niej wolno zatrzymać się tylko w miejscach do tego wyznaczonych – pobocze takim miejscem nie jest. Zakaz nie dotyczy jedynie unieruchomienia, które wynika z warunków lub przepisów ruchu (np. zatoru). Dodatkowo pobocze oddziela od jezdni ciągła linia krawędziowa, obok której zatrzymanie na poboczu jest zabronione.",
+  "source": "art. 49 ust. 3 i 4 oraz art. 49 ust. 1 pkt 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 2936,
@@ -2598,10 +2598,10 @@
  },
  {
   "id": 3007,
-  "explanation": "Tak. Na jezdni przed tobą doszło do wypadku. Zatrzymaj się bezpiecznie, włącz światła awaryjne, ustaw trójkąt i zabezpiecz miejsce, żeby nikt nie wjechał w rozbite auto.",
-  "source": "art. 44 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym, art. 162 § 1 Kodeksu karnego",
+  "explanation": "Tak. Rozbity samochód stoi w poprzek jezdni, nic go nie sygnalizuje, a obok stoi człowiek, więc kolejny pojazd może w nich wjechać. Zatrzymaj się bezpiecznie, włącz światła awaryjne i ustaw trójkąt ostrzegawczy. Uczestnikowi wypadku nakazuje to wprost prawo o ruchu drogowym, a jeśli dojeżdżasz jako pierwszy, zabezpieczenie miejsca to pierwszy krok pomocy, której masz obowiązek udzielić poszkodowanym.",
+  "source": "art. 44 ust. 1 pkt 1 i 2 oraz ust. 3 i art. 3 ust. 1 ustawy Prawo o ruchu drogowym; art. 162 § 1 Kodeksu karnego",
   "status": "do sprawdzenia",
-  "note": "Art. 44 dotyczy uczestników wypadku. Proszę sprawdzić podstawę dla świadka."
+  "note": "Z filmu nie wynika jednoznacznie, czy autor pytania traktuje kierującego jako uczestnika wypadku. Proponowana treść jest poprawna w obu przypadkach."
  },
  {
   "id": 3069,
@@ -2640,10 +2640,10 @@
  },
  {
   "id": 3418,
-  "explanation": "Tak. Gdy na drodze przed tobą zdarzył się wypadek, zawsze musisz się zatrzymać i, jeśli możesz bez narażania siebie, pomóc poszkodowanym i wezwać służby.",
-  "source": "art. 162 § 1 Kodeksu karnego",
-  "status": "do sprawdzenia",
-  "note": "Odpowiedź z bazy mówi „zawsze”. Proszę sprawdzić, czy wyjaśnienie wystarczająco to uzasadnia."
+  "explanation": "Tak. Rozbity samochód stoi w poprzek jezdni, obok niego jest prawdopodobnie ranny człowiek, a na miejscu nie ma służb ani nikogo, kto by mu pomagał. W takiej sytuacji musisz się bezpiecznie zatrzymać, zabezpieczyć miejsce, sprawdzić stan poszkodowanego i wezwać pomoc (112). Nieudzielenie pomocy człowiekowi, którego życie lub zdrowie jest bezpośrednio zagrożone, jest przestępstwem.",
+  "source": "art. 162 § 1 Kodeksu karnego; art. 3 ust. 1 ustawy Prawo o ruchu drogowym; art. 44 ust. 1 pkt 1 i ust. 2 pkt 1 tej ustawy (uczestnik wypadku)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3443,
@@ -2654,10 +2654,10 @@
  },
  {
   "id": 3531,
-  "explanation": "Nie. Przy przejściu nie ma pieszych, którzy wchodzą lub są na nim. Zachowujesz szczególną ostrożność, ale nie musisz się zatrzymywać.",
-  "source": "art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę sprawdzić na filmie, czego dokładnie dotyczy obowiązek zatrzymania."
+  "explanation": "Nie. Dojeżdżasz do przystanku tramwajowego bez wysepki (linia P-14 i zygzak linii przystankowej P-17 na twoim pasie, wiata przy chodniku), ale żaden tramwaj na niego nie wjeżdża ani na nim nie stoi – ludzie czekają na chodniku. Zatrzymać się przed takim przystankiem musisz tylko wtedy, gdy tramwaj wjeżdża na przystanek lub na nim stoi. Jedź dalej ostrożnie: przejście dla pieszych, po którym ktoś przechodzi, jest dopiero kilkadziesiąt metrów dalej i tam w razie potrzeby ustąpisz pieszemu.",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym; § 89 ust. 3 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3568,
@@ -2724,10 +2724,10 @@
  },
  {
   "id": 4388,
-  "explanation": "Tak. Jedziesz ulicą z zaparkowanymi autami i zbliżasz się do miejsca, w którym może nagle pojawić się pieszy lub wyjeżdżający pojazd. Trzeba zachować szczególną ostrożność.",
-  "source": "art. 3 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Na filmie nie widać jednoznacznie przyczyny. Proszę sprawdzić."
+  "explanation": "Tak. Jedziesz lewym pasem i wyprzedzasz samochód, który hamuje na prawym pasie (świecą mu się światła stop). Przy wyprzedzaniu masz obowiązek zachować szczególną ostrożność, a zwłaszcza bezpieczny odstęp od wyprzedzanego pojazdu – tym bardziej że nie wiesz, dlaczego on zwalnia.",
+  "source": "art. 24 ust. 2 ustawy Prawo o ruchu drogowym (pomocniczo art. 2 pkt 28 – definicja wyprzedzania, art. 3 ust. 1)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 4391,
@@ -2878,10 +2878,10 @@
  },
  {
   "id": 7156,
-  "explanation": "Tak. Na jezdni przed Tobą leżą przedmioty i trzeba je bezpiecznie ominąć. Zwiększ uwagę, zmniejsz prędkość i bądź gotów szybko zareagować, to właśnie oznacza szczególna ostrożność.",
-  "source": "art. 3 ust. 1 i art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Na klatkach widać przedmioty na jezdni i zwężenie przy prawej krawędzi; nie jestem pewien, który element nagrania jest kluczowy dla pytania."
+  "explanation": "Tak. Jedziesz za samochodem oznaczonym niebieską tablicą z białą literą „L”, czyli pojazdem do nauki jazdy lub egzaminu. Jadąc za takim pojazdem albo przejeżdżając obok niego, musisz zachować szczególną ostrożność: zwiększ uwagę, trzymaj bezpieczny odstęp i bądź gotów na nagłe hamowanie lub nietypowy manewr kursanta.",
+  "source": "art. 55 ust. 3 w związku z art. 55 ust. 1 oraz art. 2 pkt 22 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7159,
@@ -2969,10 +2969,10 @@
  },
  {
   "id": 7406,
-  "explanation": "Tak. Z przeciwka jedzie autobus, a jezdnia jest wąska. Przy wymijaniu trzeba zachować bezpieczny odstęp, w razie potrzeby zjechać w prawo i zwolnić.",
-  "source": "art. 3 ust. 1 i art. 23 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Na klatkach widać tylko wymijanie autobusu; nie znalazłem przepisu, który wprost wymaga tu szczególnej ostrożności."
+  "explanation": "Tak. Wyprzedzasz jadący przed Tobą autobus i zjeżdżasz w tym celu na lewy pas. Przepisy wprost nakazują zachować szczególną ostrożność zarówno przy zmianie pasa ruchu, jak i przy wyprzedzaniu – a zwłaszcza utrzymać bezpieczny odstęp od wyprzedzanego pojazdu.",
+  "source": "art. 24 ust. 2 i art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7424,
@@ -3172,10 +3172,10 @@
  },
  {
   "id": 10383,
-  "explanation": "Tak. Mijasz autobus przy prawej krawędzi jezdni. Przy wyprzedzaniu i omijaniu trzeba upewnić się, że jest dość miejsca, i zachować bezpieczny odstęp.",
-  "source": "art. 24 ust. 1 i art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Z klatek nie wynika, czy autobus stoi na przystanku, czy jest wyprzedzany."
+  "explanation": "Tak. Zmieniasz pas na lewy i wyprzedzasz autobus jadący prawym pasem. Zarówno przy zmianie pasa ruchu, jak i przy wyprzedzaniu masz obowiązek zachować szczególną ostrożność, a zwłaszcza bezpieczny odstęp od wyprzedzanego pojazdu.",
+  "source": "art. 24 ust. 2 i art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10412,
@@ -3634,24 +3634,24 @@
  },
  {
   "id": 3097,
-  "explanation": "Tak. Tramwaj jest jeszcze daleko, a światło pozwala Ci jechać. Możesz skręcić w lewo, jeśli nie zmusisz tramwaju do hamowania, bo pojazd szynowy ma pierwszeństwo.",
-  "source": "art. 25 ust. 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić odległość tramwaju na filmie."
+  "explanation": "Tak. Dla Twojego pasa świeci zielona strzałka na sygnalizatorze kierunkowym S-3 (w lewo i do zawracania). Taki sygnał oznacza, że jadąc we wskazanym kierunku, nie masz kolizji z innymi uczestnikami ruchu – także z tramwajem, który w tym czasie musi czekać. Możesz więc skręcić w lewo przed tramwajem, zachowując ostrożność.",
+  "source": "§ 97 ust. 1 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3364,
-  "explanation": "Nie. Tramwaj jest na tyle daleko, że zdążysz zawrócić, zanim dojedzie do skrzyżowania.",
-  "source": "art. 25 ust. 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić odległość tramwaju na filmie."
+  "explanation": "Nie. Dla Twojego pasa świeci zielona strzałka na sygnalizatorze kierunkowym S-3 – w lewo i do zawracania. Zielony sygnał S-3 oznacza, że podczas jazdy we wskazanym kierunku nie ma kolizji z innymi uczestnikami ruchu, więc tramwaj w tym czasie nie wjedzie na skrzyżowanie (ten z przeciwka stoi i czeka).",
+  "source": "§ 97 ust. 1 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3370,
-  "explanation": "Tak. Tramwaj jest daleko i możesz przejechać przez tory, nie zmuszając go do hamowania. Pamiętaj, że pojazd szynowy ma pierwszeństwo.",
-  "source": "art. 25 ust. 2 i art. 28 ust. 6 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić odległość tramwaju na filmie."
+  "explanation": "Tak. Wjechałeś na skrzyżowanie przy zielonym sygnale (S-1) i jedziesz na wprost, a tramwaj z lewej stoi przed jezdnią. Na skrzyżowaniu z działającą sygnalizacją o kolejności przejazdu decydują sygnały, a nie ogólna zasada, że tramwaj ma pierwszeństwo; tramwaj, który skręca i przecina Twój tor jazdy, ustępuje jadącym na wprost. Znak A-21 ostrzega o torach – przejeżdżając przez nie, zachowaj szczególną ostrożność.",
+  "source": "art. 5 ust. 1 ustawy Prawo o ruchu drogowym; § 95 ust. 1 pkt 1 i ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych; § 10 ust. 3 rozporządzenia (znak A-21); art. 28 ust. 1 w związku z ust. 6 ustawy (szczególna ostrożność przy przejeżdżaniu przez tory tramwajowe)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3419,
@@ -3669,10 +3669,10 @@
  },
  {
   "id": 3540,
-  "explanation": "Nie. Masz zatrzymać pojazd w takim miejscu, aby piesi mogli swobodnie dojść do tramwaju i z niego wyjść. Przepis nie wymaga zatrzymania przed ostatnim wagonem.",
-  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić sytuację na filmie, tramwaj jedzie z przeciwka."
+  "explanation": "Nie. Tramwaj jedzie przed Tobą w tym samym kierunku i hamuje przed czerwonym światłem na skrzyżowaniu – nie ma tu przystanku tramwajowego. Jedziesz dalej swoim pasem obok tramwaju i zatrzymujesz się dopiero przed sygnalizatorem. Przy tramwaju musisz się zatrzymać tylko wtedy, gdy wjeżdża on na przystanek bez wysepki lub na nim stoi – i wtedy stajesz tak, żeby piesi mogli swobodnie dojść do tramwaju lub na chodnik (przepis nie mówi o „ostatnim wagonie”).",
+  "source": "art. 26 ust. 6 ustawy Prawo o ruchu drogowym; § 95 ust. 1 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3546,
@@ -3816,10 +3816,10 @@
  },
  {
   "id": 7254,
-  "explanation": "Nie. Tramwaj ma pierwszeństwo przed innymi pojazdami, bez względu na to, z której strony nadjeżdża. Skręcając w prawo, musisz go przepuścić.",
-  "source": "art. 25 ust. 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, że tramwaj nadjeżdża w chwili skrętu."
+  "explanation": "Nie. Jezdnię, na którą skręcasz w prawo, przecinają tory tramwajowe, a przed nimi miga czerwony sygnał – oznacza on zakaz wjazdu za sygnalizator. Do przejazdu dojeżdża właśnie tramwaj, który ma tu pierwszeństwo. Zatrzymaj się przed sygnalizatorem i jedź dalej dopiero wtedy, gdy tramwaj przejedzie, a czerwony sygnał przestanie migać.",
+  "source": "§ 98 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 28 ust. 2 i 6 oraz art. 25 ust. 2 i 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7262,
@@ -4278,10 +4278,10 @@
  },
  {
   "id": 637,
-  "explanation": "Tak. Pasy rozdziela linia przerywana, więc możesz zmienić pas na prawy, zachowując szczególną ostrożność i ustępując pierwszeństwa jadącym tym pasem.",
-  "source": "art. 22 ust. 1 i 4 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj linii na nagraniu."
+  "explanation": "Tak. Twój pas od sąsiedniego prawego oddziela linia P-3 „jednostronnie przekraczalna”, czyli linia ciągła i biegnąca tuż obok niej przerywana, a przerywana jest po Twojej stronie. Zakaz przejeżdżania dotyczy tylko jadących od strony linii ciągłej, więc Ty możesz wjechać na prawy pas. Musisz przy tym zachować szczególną ostrożność i ustąpić pierwszeństwa pojazdom jadącym tym pasem.",
+  "source": "§ 86 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych (znak P-3, brzmienie nadane Dz.U. 2026 poz. 133); art. 22 ust. 1 i 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 884,
@@ -4341,10 +4341,10 @@
  },
  {
   "id": 1451,
-  "explanation": "Nie. Według drogowskazu do Gdańska jedziesz prosto zajmowanym pasem, nie musisz zmieniać pasa na lewy.",
-  "source": "§ 72 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, które pasy prowadzą do Gdańska."
+  "explanation": "Nie. Zielona tablica nad jezdnią pokazuje strzałkami w górę, że do Gdańska (S7, E77) jedzie się na wprost, a w prawo – dopiero za 500 m – odchodzi zjazd na Wolę, Bielany i Żoliborz. Jedziesz środkowym pasem, który prowadzi na wprost, więc nie musisz zmieniać pasa na lewy.",
+  "source": "§ 63 ust. 1 (znak E-2b „drogowskaz tablicowy umieszczany nad jezdnią”) i § 62 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 16 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1471,
@@ -4397,10 +4397,10 @@
  },
  {
   "id": 1500,
-  "explanation": "Tak. Dwa pasy łączą się w jeden. Każdą zmianę pasa ruchu trzeba zawczasu sygnalizować kierunkowskazem, także jadąc prawym pasem.",
-  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, który pas zanika."
+  "explanation": "Tak. W tym miejscu jezdnia się poszerza: przy prawej krawędzi zaczyna się drugi pas ruchu, oddzielony linią przerywaną (pokazuje to też tablica z dwiema strzałkami). Jeśli dalej jedziesz przy prawej krawędzi, wjeżdżasz na ten nowy pas, czyli zmieniasz pas ruchu, a każdą zmianę pasa musisz zawczasu i wyraźnie zasygnalizować kierunkowskazem.",
+  "source": "art. 22 ust. 5 ustawy Prawo o ruchu drogowym; § 86 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1505,
@@ -4460,10 +4460,10 @@
  },
  {
   "id": 1600,
-  "explanation": "Nie. Znak informuje o zmianie układu pasów ruchu. Nie nakazuje zajęcia lewego pasa, a jechać trzeba możliwie blisko prawej krawędzi jezdni.",
-  "source": "art. 16 ust. 4 ustawy Prawo o ruchu drogowym, § 72 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić znaczenie znaku na zdjęciu."
+  "explanation": "Nie. To znak D-13a „początek pasa ruchu”: informuje tylko, że z lewej strony zaczyna się dodatkowy pas w Twoim kierunku. Niczego nie nakazuje – nadal masz jechać możliwie blisko prawej krawędzi jezdni, a lewy pas służy np. do wyprzedzania.",
+  "source": "§ 49 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 16 ust. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1603,
@@ -4502,10 +4502,10 @@
  },
  {
   "id": 1688,
-  "explanation": "Nie. Prawy pas jest oznaczony znakiem D-11 „początek pasa ruchu dla autobusów” i napisem „BUS” na jezdni. Wolno nim jechać tylko pojazdom wskazanym na znaku.",
-  "source": "§ 49 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "explanation": "Nie. Niebieska tablica z dwiema strzałkami i napisem „BUS” (znak D-11 „początek pasa ruchu dla autobusów”) pokazuje, że prawy pas, którym jedzie autobus, jest pasem dla autobusów. Mogą nim jechać tylko autobusy, trolejbusy i inne pojazdy wykonujące odpłatny przewóz osób na regularnych liniach, więc zwykłym samochodem nie wolno ci na niego zjechać. Wyjątek (do 1 stycznia 2028 r.) dotyczy pojazdów elektrycznych, wodorowych i motocykli.",
+  "source": "§ 49 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 148a ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1691,
@@ -4516,10 +4516,10 @@
  },
  {
   "id": 1695,
-  "explanation": "Nie. Znaki nad pasami pokazują, że z Twojego pasa dozwolony jest tylko skręt w lewo, a zawracanie nie jest wskazane.",
-  "source": "§ 72 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić symbol na znaku nad pasem."
+  "explanation": "Nie. Ruchem na Twoim pasie kieruje sygnalizator kierunkowy S-3 ze strzałką w lewo (widać go na słupku po lewej stronie). Strzałka do skręcania w lewo na znaku F-11 nad skrajnym lewym pasem i strzałka P-8b na jezdni zwykle pozwalają też zawrócić, ale nie wtedy, gdy ruchem kieruje sygnalizator S-3. Po zapaleniu się zielonej strzałki możesz więc tylko skręcić w lewo.",
+  "source": "§ 72 ust. 3, § 87 ust. 2 i § 97 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1696,
@@ -4663,10 +4663,10 @@
  },
  {
   "id": 2889,
-  "explanation": "Tak. Zajmujesz pas, z którego dozwolony jest skręt w prawo.",
-  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Tak. Jezdnia rozdziela się tu na dwie części: lewe pasy prowadzą w lewo, a pasy po prawej stronie linii ciągłej, w tym Twój, skręcają w prawo. Z Twojego pasa jedzie się więc w prawo i sygnalizator nadaje zielone światło. Skręcaj swoim pasem i nie przejeżdżaj przez linię ciągłą.",
+  "source": "art. 22 ust. 2 pkt 1 i ust. 3 ustawy Prawo o ruchu drogowym; § 86 ust. 3 i § 97 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie pasa."
+  "note": "Dwa sprawdzenia różnie odczytały, który sygnalizator dotyczy pasa kamery (ogólny S-1 czy kierunkowy S-3), i ze zdjęcia nie da się tego pewnie ustalić. Proponowana treść tego nie przesądza. Do potwierdzenia przez instruktora."
  },
  {
   "id": 2892,
@@ -4747,17 +4747,17 @@
  },
  {
   "id": 3066,
-  "explanation": "Nie. Pasy rozdziela linia ciągła, której nie wolno przekraczać.",
-  "source": "§ 86 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj linii."
+  "explanation": "Nie. Twój pas od pasa lewego oddziela linia jednostronnie przekraczalna P-3: po Twojej stronie jest linia ciągła, a przerywana po stronie pasa lewego. Od strony linii ciągłej nie wolno przez nią przejeżdżać ani na nią najeżdżać, więc w tym miejscu nie możesz zmienić pasa na lewy.",
+  "source": "§ 86 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3068,
-  "explanation": "Tak. Pasy rozdziela tu linia przerywana, więc możesz zmienić pas, zachowując szczególną ostrożność.",
-  "source": "art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj linii."
+  "explanation": "Tak. Jedziesz pasem, z którego dalej wolno tylko skręcić w lewo (strzałki P-8b), więc żeby pojechać na wprost, musisz zjechać na pas z prawej. Oddziela go linia jednostronnie przekraczalna P-3, a po Twojej stronie jest linia przerywana, więc wolno Ci ją przejechać. Zmieniając pas, zachowaj szczególną ostrożność i ustąp pierwszeństwa pojazdom jadącym tym pasem.",
+  "source": "§ 86 ust. 4 i § 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 22 ust. 1 i 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3071,
@@ -4824,10 +4824,10 @@
  },
  {
   "id": 3803,
-  "explanation": "Nie. Wjeżdżasz na drogę jednokierunkową. Skręcając w lewo w drogę jednokierunkową, musisz zbliżyć się do lewej krawędzi jezdni, a nie jechać prawym pasem.",
-  "source": "art. 22 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić sytuację na zdjęciu."
+  "explanation": "Nie. Znak D-3 „droga jednokierunkowa” po prawej stronie pokazuje, że jedziesz jezdnią jednokierunkową. Przed skrętem w lewo z takiej jezdni musisz zbliżyć się do jej lewej krawędzi, czyli zająć lewy pas. Z prawego pasa w lewo nie skręcasz.",
+  "source": "art. 22 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym; § 44 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3815,
@@ -4873,17 +4873,17 @@
  },
  {
   "id": 4376,
-  "explanation": "Tak. Znak D-11 „początek pasa ruchu dla autobusów” z napisem „TAXI” oznacza pas ruchu dla autobusów i taksówek. Inne pojazdy nie mogą nim jechać.",
-  "source": "§ 49 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "explanation": "Tak. Znak D-11 „początek pasa ruchu dla autobusów” z napisem „TAXI” oznacza, że od tego miejsca prawy pas jest przeznaczony tylko dla autobusów, trolejbusów i innych pojazdów komunikacji regularnej oraz dla taksówek. Zwykłym samochodem musisz przejechać na pas obok, co pokazuje też strzałka P-9 na jezdni. Z mocy ustawy do 1 stycznia 2028 r. pasami dla autobusów mogą jeździć także pojazdy elektryczne, wodorowe i motocykle.",
+  "source": "§ 49 ust. 1 i 2 oraz § 87 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 148a ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 4381,
-  "explanation": "Nie. Postawa policjanta nie zezwala Ci na skręt w lewo. Jego sygnały mają pierwszeństwo przed znakami i światłami.",
-  "source": "art. 5 ust. 2 ustawy Prawo o ruchu drogowym, § 108 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić postawę policjanta na zdjęciu."
+  "explanation": "Nie. Policjant kierujący ruchem trzyma ręce wyciągnięte poziomo w poprzek Twojego kierunku jazdy, a taki sygnał oznacza zakaz wjazdu na skrzyżowanie. Nie wolno Ci więc skręcić w lewo ani pojechać w żadnym innym kierunku – zatrzymaj się i poczekaj na zmianę sygnału. Polecenia kierującego ruchem są ważniejsze niż sygnalizacja świetlna i znaki.",
+  "source": "§ 108 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 5 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 4384,
@@ -4915,10 +4915,10 @@
  },
  {
   "id": 6016,
-  "explanation": "Nie. Przed wjazdem stoi znak B-1 „zakaz ruchu w obu kierunkach”, który zabrania wjazdu wszystkim pojazdom. Nie wolno wjechać za niego także tylko po to, żeby zawrócić.",
+  "explanation": "Nie. Przy wjeździe w tę uliczkę wisi znak B-1 „zakaz ruchu w obu kierunkach”. Zabrania on ruchu pojazdów na drodze za znakiem, a pod nim nie ma tabliczki z wyjątkami. Nie wolno Ci więc wjechać tam nawet na chwilę, żeby zawrócić.",
   "source": "§ 16 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie z klatek (partia 2: manewry). Znak jest mały na klatkach, proszę potwierdzić, że to B-1."
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6019,
@@ -4936,17 +4936,17 @@
  },
  {
   "id": 6023,
-  "explanation": "Nie. Znak B-23 „zakaz zawracania” obowiązuje do najbliższego skrzyżowania włącznie.",
-  "source": "§ 22 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Znak nad sygnalizatorem jest mały; proszę potwierdzić, że to B-23."
+  "explanation": "Nie. Nad sygnalizatorem wisi znak B-21 „zakaz skręcania w lewo”, a ten znak zabrania także zawracania. Zakaz obowiązuje na najbliższym skrzyżowaniu, czyli właśnie na tym, przed którym stoisz.",
+  "source": "§ 22 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6024,
-  "explanation": "Nie. Przed skrzyżowaniem, pod znakiem D-1, stoi okrągły niebieski znak C-5 „nakaz jazdy prosto”. Na najbliższym skrzyżowaniu wolno Ci jechać tylko na wprost, więc skręt w prawo jest zabroniony.",
-  "source": "§ 35 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Znak odczytany z małej klatki jako C-5. Proszę potwierdzić na filmie."
+  "explanation": "Nie. Przed skrzyżowaniem, pod znakiem D-1, stoi znak C-5 „nakaz jazdy prosto” – na najbliższym skrzyżowaniu wolno Ci jechać tylko na wprost. Dodatkowo na wlocie ulicy z prawej stoi B-2 „zakaz wjazdu”, bo jest to ulica jednokierunkowa prowadząca w Twoją stronę.",
+  "source": "§ 35 ust. 1 pkt 5 i ust. 2 oraz § 17 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6033,
@@ -4978,17 +4978,17 @@
  },
  {
   "id": 6077,
-  "explanation": "Tak. Sygnał zezwalający na skręt w lewo zezwala także na zawracanie z lewego skrajnego pasa ruchu, jeśli nie zabrania tego znak B-23.",
-  "source": "§ 96 ust. 2 i § 87 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Niepewne: wyjaśnienie powołuje się na § 96 ust. 2, który dotyczy zielonej strzałki warunkowej na sygnalizatorze S-2. Na filmie sygnalizator wygląda na kierunkowy S-3. Proszę sprawdzić kształt strzałki (czy obejmuje zawracanie) i ewentualnie poprawić podstawę prawną."
+  "explanation": "Tak. Jedziesz skrajnym lewym pasem, a sygnalizator kierunkowy S-3 nadaje zielony sygnał ze strzałką w lewo połączoną ze strzałką do zawracania. Zielony sygnał S-3 zezwala na jazdę w kierunkach pokazanych strzałkami i oznacza, że nie ma na nich kolizji z innymi uczestnikami ruchu. Zawracania nie zabrania tu żaden znak (nie ma B-23 ani B-21).",
+  "source": "§ 97 ust. 1 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 22 ust. 6 ustawy Prawo o ruchu drogowym (żaden z zakazów zawracania tu nie zachodzi)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6083,
-  "explanation": "Tak. Sygnał zezwalający na skręt w lewo zezwala także na zawracanie z lewego skrajnego pasa ruchu, jeśli nie zabrania tego znak B-23.",
-  "source": "§ 96 ust. 2 i § 87 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Niepewne: wyjaśnienie powołuje się na § 96 ust. 2, który dotyczy zielonej strzałki warunkowej na sygnalizatorze S-2. Na filmie sygnalizator wygląda na kierunkowy S-3. Proszę sprawdzić kształt strzałki (czy obejmuje zawracanie) i ewentualnie poprawić podstawę prawną."
+  "explanation": "Tak. Dla Twojego pasa działa sygnalizator kierunkowy S-3 ze strzałką pokazującą skręt w lewo i zawracanie, a na końcu filmu świeci na nim sygnał zielony. Zielony sygnał S-3 zezwala na jazdę w kierunkach pokazanych strzałką i oznacza, że nie masz na nich kolizji z innymi uczestnikami ruchu. Nie ma tu znaku B-23 „zakaz zawracania” ani miejsca, w którym zawracanie jest zabronione, więc możesz zawrócić.",
+  "source": "§ 97 ust. 1–3 w związku z § 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 22 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6084,
@@ -5027,10 +5027,10 @@
  },
  {
   "id": 6129,
-  "explanation": "Tak. Sygnał zezwalający na skręt w lewo zezwala także na zawracanie z lewego skrajnego pasa ruchu, jeśli nie zabrania tego znak B-23.",
-  "source": "§ 96 ust. 2 i § 87 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Niepewne: wyjaśnienie powołuje się na § 96 ust. 2, który dotyczy zielonej strzałki warunkowej na sygnalizatorze S-2. Na filmie sygnalizator wygląda na kierunkowy S-3. Proszę sprawdzić kształt strzałki (czy obejmuje zawracanie) i ewentualnie poprawić podstawę prawną."
+  "explanation": "Tak. Twój pas obsługuje sygnalizator kierunkowy S-3, na którym strzałka pokazuje dwa kierunki: skręt w lewo i zawracanie. Sygnały S-3 dotyczą jazdy w kierunkach wskazanych strzałką, więc sygnał zielony zezwala Ci także na zawracanie i oznacza, że na tym kierunku nie ma kolizji z innymi uczestnikami ruchu. Uwaga: gdyby strzałka na S-3 wskazywała tylko w lewo, zawracać nie byłoby wolno.",
+  "source": "§ 97 ust. 1–3 w związku z § 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6133,
@@ -5062,10 +5062,10 @@
  },
  {
   "id": 6155,
-  "explanation": "Nie. Sygnał policjanta nie nakazuje skrętu w prawo.",
-  "source": "§ 108 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Do uzupełnienia: wyjaśnienie jest zbyt ogólne. Sygnały policjanta oznaczają zezwolenie na wjazd albo zakaz wjazdu, ale nigdy nie nakazują konkretnego kierunku. Proszę po obejrzeniu filmu dopisać, jaki sygnał daje policjant."
+  "explanation": "Nie. Policjant tarczą do zatrzymywania pojazdów daje Ci sygnał nakazujący zatrzymanie pojazdu i ręką wskazuje miejsce przy prawej krawędzi jezdni. Musisz się tam zatrzymać, a nie skręcać w prawo na skrzyżowaniu. Polecenie policjanta jest ważniejsze niż znaki, więc zatrzymujesz się mimo stojącego tu znaku B-36 „zakaz zatrzymywania się”.",
+  "source": "§ 109 ust. 1 pkt 1 i ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 5 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6159,
@@ -5216,10 +5216,10 @@
  },
  {
   "id": 7124,
-  "explanation": "Nie. W tym miejscu zawracanie na skrzyżowaniu jest zabronione.",
-  "source": "art. 22 ust. 6 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Do uzupełnienia: wyjaśnienie nie podaje powodu zakazu. Proszę po obejrzeniu filmu dopisać, co zabrania tu zawracania (znak B-23, sygnalizator kierunkowy S-3, brak skrajnego lewego pasa ze strzałką w lewo itp.)."
+  "explanation": "Nie. Jesteś na skrajnym lewym pasie ze strzałką P-8b do skręcania w lewo, a ruchem kieruje sygnalizator kierunkowy S-3 z samą strzałką w lewo. Strzałka w lewo na skrajnym lewym pasie pozwala też zawrócić tylko wtedy, gdy nie ma znaku B-23 i ruchem nie kieruje sygnalizator S-3. Tutaj sygnalizator S-3 dotyczy wyłącznie skrętu w lewo, więc na zielonej strzałce możesz tylko skręcić w lewo – zawracać nie wolno.",
+  "source": "§ 87 ust. 2 i § 97 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7128,
@@ -5230,10 +5230,10 @@
  },
  {
   "id": 7136,
-  "explanation": "Tak. Znak wskazuje kierunek objazdu dla samochodów ciężarowych powyżej 3,5 t, ale nie zabrania skrętu w prawo innym pojazdom.",
-  "source": "§ 72 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj znaku."
+  "explanation": "Tak. Niebieski znak F-12 pokazuje tylko, którędy prowadzi przejazd tranzytowy dla samochodów ciężarowych o dopuszczalnej masie całkowitej powyżej 3,5 t. Nie zabrania wjazdu innym pojazdom, więc samochodem osobowym też możesz skręcić w prawo, stosując się do sygnalizacji i strzałek na pasach.",
+  "source": "§ 73 w związku z § 23 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7139,
@@ -5342,10 +5342,10 @@
  },
  {
   "id": 7302,
-  "explanation": "Tak. Twój pas się kończy, więc musisz przejechać na sąsiedni pas.",
-  "source": "art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, że pas zanika."
+  "explanation": "Tak. Jedziesz lewym pasem, na którym namalowano strzałki naprowadzające P-9 skierowane w prawo – oznaczają one nakaz wjazdu na sąsiedni, prawy pas, bo lewy pas się kończy (zapowiadał to też znak na początku odcinka). Pas zmieniasz z zachowaniem szczególnej ostrożności, ustępując pojazdom jadącym prawym pasem.",
+  "source": "§ 87 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 22 ust. 1 i 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7303,
@@ -5447,10 +5447,10 @@
  },
  {
   "id": 7369,
-  "explanation": "Tak. Ze skrajnego lewego pasa ze strzałką do skrętu w lewo możesz zawrócić, jeśli nie zabrania tego znak.",
-  "source": "§ 87 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie pasa."
+  "explanation": "Tak. Stoisz na skrajnym lewym pasie, a sygnalizator kierunkowy S-3 ze strzałką do skręcania w lewo i zawracania nadaje sygnał zielony. Zielony sygnał zezwala na jazdę w kierunkach pokazanych strzałką i oznacza, że nie przetniesz drogi innym uczestnikom ruchu. Zawracania nie zabrania tu żaden znak (nie ma B-23 ani B-21).",
+  "source": "§ 97 ust. 1–3 w związku z § 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 22 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7371,
@@ -5489,10 +5489,10 @@
  },
  {
   "id": 7394,
-  "explanation": "Nie. Na drodze ekspresowej zawracać wolno tylko na skrzyżowaniu lub w miejscu do tego przeznaczonym.",
-  "source": "art. 22 ust. 6 pkt 3 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, że znak to D-7."
+  "explanation": "Nie. Po obu stronach jezdni stoją znaki D-9 „autostrada”, więc za nimi zaczyna się autostrada. Na autostradzie nie wolno zawracać w żadnym miejscu. Jeśli pomylisz drogę, jedź dalej do najbliższego węzła i dopiero tam zjedź.",
+  "source": "art. 22 ust. 6 pkt 2 ustawy Prawo o ruchu drogowym; § 48 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7468,
@@ -5538,10 +5538,10 @@
  },
  {
   "id": 8133,
-  "explanation": "Nie. Prawy pas jest przeznaczony do skrętu, a nie do jazdy prosto.",
-  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie pasa."
+  "explanation": "Nie. Jedziesz lewym pasem, na którym są strzałki P-8b do skręcania w lewo, a od sąsiedniego pasa do jazdy na wprost oddziela cię linia ciągła P-2. Przez tę linię nie wolno przejeżdżać ani na nią najeżdżać, więc nie możesz już zmienić pasa na prawy i z tego pasa nie pojedziesz prosto.",
+  "source": "§ 86 ust. 3 (znak P-2) i § 87 ust. 1 (znak P-8b) rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 8144,
@@ -5783,10 +5783,10 @@
  },
  {
   "id": 8648,
-  "explanation": "Tak. Ze skrajnego lewego pasa ze strzałką do skrętu w lewo możesz zawrócić, jeśli nie zabrania tego znak B-23.",
-  "source": "§ 87 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie pasa."
+  "explanation": "Tak. Jesteś na skrajnym lewym pasie, a sygnalizator kierunkowy S-3 dla tego pasa nadaje zielony sygnał ze strzałką do skrętu w lewo i do zawracania. Sygnał S-3 dotyczy jazdy w kierunkach pokazanych strzałkami, więc możesz zawrócić, a znaku B-23 tu nie ma. Pamiętaj: gdyby strzałka na sygnalizatorze S-3 pokazywała tylko skręt w lewo, zawracać nie byłoby wolno.",
+  "source": "§ 97 ust. 1 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych; pomocniczo § 87 ust. 2 i § 72 ust. 3 tego rozporządzenia (przy sygnalizatorze S-3 o zawracaniu decyduje strzałka na sygnalizatorze); art. 22 ust. 6 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 8660,
@@ -5804,10 +5804,10 @@
  },
  {
   "id": 9191,
-  "explanation": "Tak. Jedziesz lewym pasem, a strzałki na nim pozwalają skręcić w lewo.",
-  "source": "§ 87 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Klatki są małe; proszę potwierdzić oznakowanie pasa."
+  "explanation": "Tak. Przed skrzyżowaniem znak F-10 „kierunki na pasach ruchu” i strzałki P-8b na jezdni pokazują, że do skręcania w lewo służą dwa lewe pasy. Jedziesz drugim pasem od lewej, na którym jest strzałka w lewo, więc możesz z niego skręcić w lewo. Nie musisz zjeżdżać na skrajny lewy pas.",
+  "source": "§ 87 ust. 1 oraz § 72 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 9200,
@@ -5909,24 +5909,24 @@
  },
  {
   "id": 10178,
-  "explanation": "Tak. Znak dotyczy innych pojazdów, a nie samochodu osobowego. Możesz skręcić w prawo.",
-  "source": "§ 72 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Wyjaśnienie nie mówi, jaki to znak. Na klatce jest niebieski znak z symbolem, którego nie umiem odczytać. Proszę wpisać nazwę znaku."
+  "explanation": "Tak. To znak F-6: uprzedza, że na drodze w prawo za skrzyżowaniem stoi znak B-5 z napisem „5 t”, czyli zakaz wjazdu samochodów ciężarowych o dopuszczalnej masie całkowitej powyżej 5 t. Samochodu osobowego ten zakaz nie dotyczy, więc możesz skręcić w prawo.",
+  "source": "§ 70 ust. 2 oraz § 18 ust. 4 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10189,
-  "explanation": "Nie. Środkiem jezdni biegnie linia ciągła, a na łuku drogi zawracanie mogłoby zagrozić bezpieczeństwu.",
-  "source": "art. 22 ust. 6 pkt 4 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj linii."
+  "explanation": "Nie. Środkiem jezdni biegnie linia podwójna ciągła P-4, przez którą nie wolno przejeżdżać ani na nią najeżdżać. Żeby zawrócić, musiałbyś ją przekroczyć, więc w tym miejscu zawracanie jest zabronione.",
+  "source": "§ 86 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10191,
-  "explanation": "Tak. Na prawym pasie namalowana jest strzałka naprowadzająca P-9 skierowana w lewo. Oznacza ona, że prawy pas się kończy i trzeba z niego zjechać na lewy. Jadąc lewym pasem, nie musisz więc przejeżdżać na prawy, mimo że jest wolny.",
-  "source": "§ 87 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Wcześniej wyjaśnienie było puste („według bazy pytań”). Na klatce strzałka na prawym pasie wygląda na strzałkę naprowadzającą w lewo; proszę potwierdzić na filmie."
+  "explanation": "Tak. Znak F-10 i strzałki kierunkowe P-8b na jezdni przypisują pasy do kierunków: lewy pas służy do skrętu w lewo, a prawy tylko do skrętu w prawo. Jeśli na skrzyżowaniu chcesz skręcić w lewo, jedziesz lewym pasem, nawet gdy prawy jest wolny.",
+  "source": "§ 87 ust. 1 pkt 2 i § 72 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 22 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10192,
@@ -5937,10 +5937,10 @@
  },
  {
   "id": 10252,
-  "explanation": "Nie. To droga ekspresowa. Zawracać wolno tylko na skrzyżowaniu lub w miejscu do tego przeznaczonym.",
-  "source": "art. 22 ust. 6 pkt 3 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, że to droga ekspresowa."
+  "explanation": "Nie. Jedziesz jednokierunkową łącznicą i wjeżdżasz na jezdnię, po której wszyscy jadą w tę samą stronę – przeciwna jezdnia jest za pasem zieleni z barierami. Znak C-5 pod znakiem A-7 nakazuje jazdę prosto, a po zawróceniu jechałbyś pod prąd. Zawracanie na drodze jednokierunkowej i wszędzie tam, gdzie zagrażałoby bezpieczeństwu, jest zabronione; tak samo na autostradzie, a na drodze ekspresowej poza skrzyżowaniem lub miejscem do tego przeznaczonym.",
+  "source": "art. 22 ust. 6 pkt 1 i 4 ustawy Prawo o ruchu drogowym (pkt 2 albo 3, jeśli to autostrada albo droga ekspresowa); § 35 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych (znak C-5)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10253,
@@ -5958,24 +5958,24 @@
  },
  {
   "id": 10392,
-  "explanation": "Nie. Znak wskazuje objazd dla pojazdów przewożących towary niebezpieczne, a nie dla samochodów z instalacją LPG.",
-  "source": "§ 72 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj znaku."
+  "explanation": "Nie. Biała tablica z symbolem pojazdu z wybuchem, znakiem C-2 „nakaz jazdy w prawo za znakiem” i tabliczką „150 m” nakazuje skręcić w prawo za 150 m tylko pojazdom przewożącym towary wybuchowe lub łatwo zapalne, czyli takim, które muszą być oznakowane pomarańczowymi tablicami. Samochód z instalacją LPG ma gaz tylko jako paliwo w zbiorniku i nie jest takim pojazdem, więc ten nakaz Cię nie dotyczy.",
+  "source": "§ 35 ust. 1 pkt 2 oraz § 19 ust. 1 i § 23 ust. 2 pkt 9 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10395,
-  "explanation": "Tak. Pasy rozdziela linia przerywana, więc możesz zmienić pas na prawy, zachowując szczególną ostrożność.",
-  "source": "art. 22 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj linii."
+  "explanation": "Tak. Między Twoim pasem a prawym biegnie linia jednostronnie przekraczalna P-3: po Twojej stronie jest przerywana, a ciągła jest po stronie prawego pasa. Zakaz przejeżdżania obowiązuje tylko od strony linii ciągłej, więc Ty możesz zjechać na prawy pas. Zasygnalizuj to kierunkowskazem, zachowaj szczególną ostrożność i ustąp pojazdom jadącym tym pasem.",
+  "source": "§ 86 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 22 ust. 1, 4 i 5 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10399,
-  "explanation": "Tak. Widoczny znak to A-6d „wlot drogi jednokierunkowej z prawej strony”. Ostrzega o skrzyżowaniu z jednokierunkową drogą podporządkowaną, której wlot jest po prawej stronie.",
-  "source": "§ 5 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Znak odczytany z małej klatki jako A-6d. Proszę potwierdzić."
+  "explanation": "Tak. Pod koniec filmu po obu stronach jezdni stoi znak A-6d „wlot drogi jednokierunkowej z prawej strony”. Ostrzega on o skrzyżowaniu z jednokierunkową drogą podporządkowaną, której wlot jest po prawej stronie.",
+  "source": "§ 5 ust. 4 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10435,
@@ -6448,10 +6448,10 @@
  },
  {
   "id": 773,
-  "explanation": "Tak. Na tym skrzyżowaniu jesteś na drodze podporządkowanej, więc ustępujesz pierwszeństwa także motocykliście skręcającemu w lewo.",
-  "source": "art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania (np. droga z pierwszeństwem zmieniająca kierunek)."
+  "explanation": "Tak. Tabliczka T-6c pod znakiem B-20 „stop” pokazuje, że droga z pierwszeństwem biegnie z naprzeciwka w lewo, więc motocyklista z prawej strony, tak jak Ty, wjeżdża z drogi podporządkowanej. Między wami decyduje zasada ogólna: nadjeżdża z Twojej prawej strony, więc mu ustępujesz, także wtedy, gdy skręca w lewo.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 21 ust. 1 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 774,
@@ -6497,10 +6497,10 @@
  },
  {
   "id": 947,
-  "explanation": "Nie. Na tym skrzyżowaniu jesteś na drodze podporządkowanej, więc nie masz pierwszeństwa przed motocyklistą.",
-  "source": "art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania (jak w pytaniach 773 i 774)."
+  "explanation": "Nie. Tabliczka T-6c pod znakiem B-20 „stop” pokazuje, że droga z pierwszeństwem biegnie z naprzeciwka w lewo, więc Ty i motocyklista wjeżdżacie z dróg podporządkowanych. Między wami decyduje zasada ogólna: motocyklista nadjeżdża z Twojej prawej strony, więc to on ma pierwszeństwo.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 21 ust. 1 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 980,
@@ -6651,10 +6651,10 @@
  },
  {
   "id": 1179,
-  "explanation": "Nie. Sygnalizacja nie działa, a Twój wlot jest podporządkowany, więc ustępujesz pojazdom jadącym przez skrzyżowanie drogą z pierwszeństwem.",
-  "source": "§ 98 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Nie. Sygnalizator nadaje tylko migający sygnał żółty, więc nie kieruje ruchem i musisz sam ocenić pierwszeństwo. Skręcasz w lewo przez przerwę w pasie dzielącym, a samochód z przeciwka jedzie na wprost tą samą drogą. Skręcając w lewo, zawsze ustępujesz pojazdowi jadącemu z kierunku przeciwnego na wprost lub skręcającemu w prawo.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 98 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1292,
@@ -6665,10 +6665,10 @@
  },
  {
   "id": 1336,
-  "explanation": "Tak. Twój wlot jest podporządkowany, więc ustępujesz pojazdowi nadjeżdżającemu z prawej.",
-  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Tak. Znak A-5 „skrzyżowanie dróg” z tabliczką „30 m” ostrzega, że zbliżasz się do skrzyżowania, na którym pierwszeństwa nie określają znaki (skrzyżowanie równorzędne). Na takim skrzyżowaniu musisz zachować szczególną ostrożność i ustąpić pierwszeństwa pojazdowi nadjeżdżającemu z prawej strony.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 5 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1337,
@@ -6763,10 +6763,10 @@
  },
  {
   "id": 2381,
-  "explanation": "Nie. Wyjeżdżasz z posesji przez chodnik, czyli włączasz się do ruchu, więc ustępujesz pierwszeństwa pieszym.",
-  "source": "art. 17 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, że pojazd wyjeżdża z posesji."
+  "explanation": "Nie. Wyjeżdżasz przez bramę z posesji, czyli włączasz się do ruchu – musisz zachować szczególną ostrożność i ustąpić pierwszeństwa wszystkim uczestnikom ruchu, także pieszym. Za bramą piesi idą w poprzek twojego toru jazdy, więc jedziesz powoli i ich przepuszczasz.",
+  "source": "art. 17 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym; art. 26 ust. 4 i 5 tej ustawy",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 2509,
@@ -6868,10 +6868,10 @@
  },
  {
   "id": 2934,
-  "explanation": "Tak. Motocykl nadjeżdża z lewej, więc na skrzyżowaniu równorzędnym to on musi Ci ustąpić.",
-  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, z której strony jedzie motocykl."
+  "explanation": "Tak. Znak A-6a przed skrzyżowaniem informuje, że jedziesz drogą z pierwszeństwem, a drogi po lewej i po prawej stronie są podporządkowane. Motocyklista wyjeżdża z drogi podporządkowanej po lewej stronie, więc to on musi Ci ustąpić, także wtedy, gdy skręcasz w lewo. Skręcając, ustąp jeszcze pojazdom jadącym z przeciwka i pieszym przechodzącym przez jezdnię, na którą wjeżdżasz.",
+  "source": "§ 5 ust. 2 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych (znak A-6a); art. 5 ust. 1 ustawy Prawo o ruchu drogowym; pomocniczo art. 25 ust. 1 i art. 26 ust. 2 ustawy (pojazdy z przeciwka, piesi na jezdni, na którą się wjeżdża)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3070,
@@ -6952,10 +6952,10 @@
  },
  {
   "id": 3235,
-  "explanation": "Nie. Jedziesz drogą z pierwszeństwem (znak D-1), więc pojazd z prawej musi Ci ustąpić.",
-  "source": "§ 43 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Nie. Wjeżdżasz na skrzyżowanie przy zielonym sygnale (sygnalizator S-1), a sygnały świetlne są ważniejsze od znaków pierwszeństwa i od zasady „prawej ręki”. Pojazd z prawej nie ma więc przed Tobą pierwszeństwa – to on musi Cię przepuścić. Gdyby sygnalizacja nie działała, też miałbyś pierwszeństwo, bo jedziesz drogą oznaczoną znakiem D-1.",
+  "source": "art. 5 ust. 1 i 3 ustawy Prawo o ruchu drogowym; § 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych; pomocniczo § 43 ust. 1 rozporządzenia (znak D-1)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3372,
@@ -6966,10 +6966,10 @@
  },
  {
   "id": 3373,
-  "explanation": "Tak. Jedziesz drogą z pierwszeństwem (znak D-1), więc pojazdy z dróg poprzecznych muszą Ci ustąpić.",
-  "source": "§ 43 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Tak. Wjeżdżasz na zielonym świetle, więc pojazdy z drogi poprzecznej muszą czekać, a pojazd z przeciwka skręcający w lewo musi przepuścić Ciebie, bo jedziesz na wprost. Znak D-1 nad sygnalizatorem liczyłby się dopiero wtedy, gdyby sygnalizacja nie działała – sygnały świetlne są ważniejsze od znaków.",
+  "source": "art. 5 ust. 3 i art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3374,
@@ -6987,10 +6987,10 @@
  },
  {
   "id": 3384,
-  "explanation": "Tak. Przed torowiskiem stoi znak A-7, a tramwaj i tak ma pierwszeństwo, więc musisz go przepuścić.",
-  "source": "§ 5 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Tak. Skręcasz w prawo na zielonym świetle i zaraz potem przecinasz torowisko, po którym z przeciwka nadjeżdża tramwaj. Okrągłe zielone światło (S-1) tylko zezwala na wjazd i nie daje pierwszeństwa przed tramwajem. Przed torami stoi znak A-7 i jest linia z trójkątów (P-13), więc zatrzymujesz się przed nią i przepuszczasz tramwaj.",
+  "source": "art. 25 ust. 2 ustawy Prawo o ruchu drogowym; § 5 ust. 6, § 89 ust. 2 i § 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3390,
@@ -7029,10 +7029,10 @@
  },
  {
   "id": 3456,
-  "explanation": "Tak. Droga z pierwszeństwem nie prowadzi tu w lewo (znak D-1 z tabliczką T-6a), więc skręcając w lewo, ustępujesz pojazdowi z prawej.",
-  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Tak. Tabliczka T-6a pod znakiem D-1 pokazuje, że droga z pierwszeństwem skręca na tym skrzyżowaniu w prawo. Pojazd nadjeżdżający z prawej strony jedzie więc tą samą drogą z pierwszeństwem co ty. Znaki nie rozstrzygają, kto z was jedzie pierwszy, dlatego stosujesz zasadę ogólną: ustępujesz pojazdowi z prawej strony.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 43 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3466,
@@ -7057,10 +7057,10 @@
  },
  {
   "id": 3527,
-  "explanation": "Tak. Droga z pierwszeństwem nie prowadzi tu w lewo (tabliczka T-6a), więc skręcając w lewo, ustępujesz pojazdowi z prawej.",
-  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Tak. Znak D-1 z tabliczką T-6a pokazuje, że droga z pierwszeństwem skręca na tym skrzyżowaniu w prawo, więc pojazd nadjeżdżający z prawej strony też jedzie drogą z pierwszeństwem. Między pojazdami na drodze z pierwszeństwem obowiązuje zasada ogólna: ustępujesz temu, który nadjeżdża z prawej strony. Zanim skręcisz w lewo, musisz go przepuścić.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 43 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3528,
@@ -7071,10 +7071,10 @@
  },
  {
   "id": 3530,
-  "explanation": "Tak. Wyjeżdżasz ze strefy zamieszkania, czyli włączasz się do ruchu, więc ustępujesz wszystkim pojazdom.",
-  "source": "art. 17 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić znak D-41 na filmie."
+  "explanation": "Tak. Znak D-47 „koniec drogi wewnętrznej” oznacza, że wyjeżdżasz z drogi wewnętrznej na drogę publiczną, czyli włączasz się do ruchu. Musisz wtedy zachować szczególną ostrożność i ustąpić pierwszeństwa każdemu pojazdowi na tej drodze – także vanowi nadjeżdżającemu z lewej strony, mimo że jedziesz na wprost.",
+  "source": "art. 17 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym; § 58 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3547,
@@ -7085,10 +7085,10 @@
  },
  {
   "id": 3549,
-  "explanation": "Tak. Droga z pierwszeństwem skręca tu w bok (tabliczka T-6a), a Ty jedziesz prosto, więc ustępujesz pojazdowi z prawej.",
-  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Tak. Znak D-1 z tabliczką T-6a pokazuje, że droga z pierwszeństwem skręca na tym skrzyżowaniu w prawo. Pojazd z prawej strony jedzie więc tą samą drogą z pierwszeństwem co Ty i znaki nie rozstrzygają, kto z Was jedzie pierwszy. Obowiązuje wtedy zasada ogólna: ustępujesz pojazdowi nadjeżdżającemu z prawej strony.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 43 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3550,
@@ -7099,10 +7099,10 @@
  },
  {
   "id": 3551,
-  "explanation": "Tak. Skręcasz w lewo zgodnie z przebiegiem drogi z pierwszeństwem (tabliczka T-6a), a samochód jedzie z drogi podporządkowanej.",
-  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Tak. Droga z pierwszeństwem skręca tu w lewo (znak D-1 z tabliczką T-6a), a czerwony samochód nadjeżdża nią z lewej strony – Ty i on jesteście więc na drodze z pierwszeństwem i znaki nie rozstrzygają, kto jedzie pierwszy. Stosujesz zasadę ogólną: samochód jadący na wprost ma Cię po swojej prawej stronie, więc to on ustępuje Tobie. Skręcając w lewo, musiałbyś ustąpić tylko pojazdowi z przeciwka, a ten samochód jedzie z lewej, nie z przeciwka.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 43 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3553,
@@ -7162,10 +7162,10 @@
  },
  {
   "id": 3635,
-  "explanation": "Tak. Twój wlot jest tu podporządkowany, więc ustępujesz pierwszeństwa także pojazdowi, który normalnie musiałby ustąpić Tobie.",
-  "source": "§ 5 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Tak. Masz znak B-20 „stop” z tabliczką T-6c, która pokazuje, że droga z pierwszeństwem biegnie z naprzeciwka w prawo. Samochód z przeciwka, skręcając w lewo, cały czas jedzie drogą z pierwszeństwem, więc musisz się zatrzymać i mu ustąpić.",
+  "source": "§ 21 ust. 1 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3679,
@@ -7197,10 +7197,10 @@
  },
  {
   "id": 3756,
-  "explanation": "Tak. Twój wlot jest tu podporządkowany, więc ustępujesz pierwszeństwa także pojazdowi, który normalnie musiałby ustąpić Tobie.",
-  "source": "§ 5 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Tak. Dojeżdżasz do znaku B-20 „stop” z tabliczką T-6c, na której gruba linia pokazuje, że droga z pierwszeństwem biegnie z wlotu naprzeciwko Ciebie w prawo. Motocyklista jedzie właśnie tą drogą (skręcając w lewo, po prostu jedzie nią dalej), a Ty wjeżdżasz z drogi podporządkowanej. Musisz się więc zatrzymać i ustąpić mu pierwszeństwa, mimo że jedziesz na wprost.",
+  "source": "§ 21 ust. 1 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3809,
@@ -7211,10 +7211,10 @@
  },
  {
   "id": 3828,
-  "explanation": "Nie. Droga z pierwszeństwem skręca tu w bok (tabliczka T-6a), a Ty jedziesz prosto, więc ustępujesz pojazdowi z prawej.",
-  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Nie. Znak D-1 z tabliczką T-6a pokazuje, że droga z pierwszeństwem skręca na tym skrzyżowaniu w prawo. Pojazd z prawej strony też jedzie drogą z pierwszeństwem, więc znaki nie rozstrzygają, kto z Was jedzie pierwszy. Obowiązuje wtedy zasada ogólna: to Ty ustępujesz pojazdowi nadjeżdżającemu z prawej strony.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 43 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3838,
@@ -7267,10 +7267,10 @@
  },
  {
   "id": 4348,
-  "explanation": "Nie. Przed skrzyżowaniem stoi znak B-20 „stop”, więc ustępujesz pierwszeństwa także autobusowi.",
-  "source": "§ 21 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Nie. Masz znak B-20 „stop”, a tabliczka T-6c pod nim pokazuje, że droga z pierwszeństwem biegnie z naprzeciwka i skręca w Twoją prawą stronę. Autobus jedzie właśnie tą drogą i skręcając w lewo, nadal się jej trzyma, więc musisz się zatrzymać i ustąpić mu pierwszeństwa.",
+  "source": "§ 21 ust. 1 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 4350,
@@ -7309,10 +7309,10 @@
  },
  {
   "id": 4413,
-  "explanation": "Nie. Na skrzyżowaniu równorzędnym ustępujesz pierwszeństwa pojazdowi z prawej, także gdy skręcasz w lewo.",
-  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Nie. Znak B-20 „stop” z tabliczką T-6c pokazuje, że droga z pierwszeństwem biegnie z lewej strony na wprost, a Twoja droga i droga z prawej strony są podporządkowane. Znaki nie rozstrzygają, kto jedzie pierwszy między dwoma pojazdami z dróg podporządkowanych, więc obowiązuje zasada prawej ręki i musisz ustąpić pojazdowi nadjeżdżającemu z prawej. Wcześniej zatrzymaj się przed linią P-12 i przepuść też pojazdy jadące drogą z pierwszeństwem.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 21 ust. 1 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych (znak B-20 z tabliczką T-6c)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 4458,
@@ -7344,10 +7344,10 @@
  },
  {
   "id": 6032,
-  "explanation": "Tak. Widoczny znak to D-2 „koniec drogi z pierwszeństwem” i nie ma pod nim znaku A-7 ani B-20. Na najbliższym skrzyżowaniu nie jedziesz już drogą z pierwszeństwem, a żaden znak nie określa pierwszeństwa, więc obowiązuje zasada prawej ręki i ustępujesz pojazdowi z prawej.",
+  "explanation": "Tak. Znak D-2 oznacza koniec drogi z pierwszeństwem. Pod nim nie ma znaku A-7 ani B-20 i nie ma sygnalizacji, więc na najbliższym skrzyżowaniu żaden znak nie ustala pierwszeństwa. Obowiązuje wtedy zasada prawej ręki: ustępujesz pojazdowi nadjeżdżającemu z prawej strony.",
   "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 43 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprzednie wyjaśnienie błędnie mówiło o znaku D-1 z tabliczką. Na zdjęciu jest D-2 bez tabliczki."
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6042,
@@ -7365,17 +7365,17 @@
  },
  {
   "id": 6073,
-  "explanation": "Tak. Na skrzyżowaniu z sygnalizacją świetlną tramwaj, który skręca, musi ustąpić pierwszeństwa pojazdom jadącym na wprost.",
-  "source": "§ 95 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, że tramwaj skręca na skrzyżowaniu z sygnalizacją."
+  "explanation": "Tak. Skręcasz w lewo z pasa do skrętu w lewo przy zielonej strzałce sygnalizatora kierunkowego S-3. Taki sygnał oznacza, że na Twoim kierunku jazdy nie ma kolizji z innymi uczestnikami ruchu, więc tramwaj jadący z naprzeciwka musi w tym czasie czekać (na filmie stoi przed przejazdem). Bez sygnalizacji to tramwaj miałby pierwszeństwo, ale sygnały świetlne są ważniejsze od ogólnych zasad pierwszeństwa.",
+  "source": "§ 97 ust. 1 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6074,
-  "explanation": "Tak. Masz zielone światło, a piesi kończą przechodzić, więc po ich zejściu z jezdni możesz wjechać.",
-  "source": "§ 95 ust. 1 pkt 1 i ust. 2 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić sytuację na przejściu."
+  "explanation": "Tak. Sygnalizator S-1 nadaje sygnał zielony, piesi zeszli już z przejścia, a za skrzyżowaniem jest wolne miejsce, więc możesz wjechać. Gdyby ktoś był jeszcze na przejściu, musiałbyś poczekać, aż zejdzie z jezdni – zielone światło nie pozwala utrudniać pieszym opuszczenia jezdni.",
+  "source": "§ 95 ust. 1 pkt 1 i ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6075,
@@ -7540,10 +7540,10 @@
  },
  {
   "id": 6112,
-  "explanation": "Tak. Jedziesz drogą z pierwszeństwem, więc pojazd z prawej, z drogi podporządkowanej, musi Ci ustąpić.",
-  "source": "§ 43 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić oznakowanie skrzyżowania."
+  "explanation": "Tak. Przed skrzyżowaniem minąłeś znak ostrzegawczy A-6a „skrzyżowanie z drogą podporządkowaną występującą po obu stronach” – drogi boczne z lewej i z prawej są podporządkowane. Niebieski samochód dostawczy wyjeżdża z prawej właśnie z takiej drogi, więc musi Ci ustąpić. Zasada ustępowania pojazdowi z prawej tu nie działa, bo pierwszeństwo określają znaki.",
+  "source": "§ 5 ust. 2 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych (znak A-6a); art. 5 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6113,
@@ -7596,17 +7596,17 @@
  },
  {
   "id": 6140,
-  "explanation": "Tak. Kierujący ruchem stoi do Ciebie bokiem, co pozwala Ci jechać, a pieszym zabrania wejścia na jezdnię.",
-  "source": "§ 108 ust. 2 i 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Tak. Ruchem kieruje policjant, a jego sygnały są ważniejsze niż znaki, także znak D-6. Policjant stoi bokiem do Ciebie, a tyłem do pieszego, który chce przejść przez Twoją jezdnię. Dla tego pieszego oznacza to zakaz wejścia na jezdnię, więc musi czekać i nie ma przed Tobą pierwszeństwa. Uwaga: pieszym idącym równolegle do Ciebie, przez jezdnię, w którą skręcasz, taka postawa policjanta zezwala na wejście i im musisz ustąpić.",
+  "source": "art. 5 ust. 1 i 2 oraz art. 26 ust. 2 ustawy Prawo o ruchu drogowym; § 108 ust. 2, 3 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić postawę kierującego ruchem."
+  "note": "Czy ręka wyciągnięta poziomo w lewo zamyka wjazd także Tobie, nie da się rozstrzygnąć z filmu i samego przepisu. Odpowiedź TAK od tego nie zależy, bo pieszy i tak ma zakaz wejścia. Do oceny przez instruktora."
  },
  {
   "id": 6142,
-  "explanation": "Nie. Masz zielone światło, więc nie musisz zatrzymywać się przed skrzyżowaniem.",
-  "source": "§ 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić sygnał i ewentualne polecenia kierującego ruchem."
+  "explanation": "Nie. Na skrzyżowaniu ruchem kieruje policjant: stoi do Ciebie bokiem i ma opuszczone ręce, a to oznacza zezwolenie na wjazd na skrzyżowanie. Jego sygnały są ważniejsze niż sygnalizacja świetlna i znaki (tutaj sygnalizator i tak nadaje sygnał zielony). Zatrzymać się trzeba by było wtedy, gdyby policjant stał do Ciebie przodem lub tyłem.",
+  "source": "§ 108 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 5 ust. 1 i 2 ustawy Prawo o ruchu drogowym (pomocniczo: § 95 ust. 1 pkt 1 rozporządzenia – sygnał zielony)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6264,
@@ -7638,10 +7638,10 @@
  },
  {
   "id": 7143,
-  "explanation": "Tak. Jesteś już na skrzyżowaniu, więc możesz je opuścić, zachowując ostrożność wobec innych uczestników ruchu.",
-  "source": "§ 95 ust. 1 pkt 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić sytuację na filmie i podstawę prawną."
+  "explanation": "Tak. Jesteś na skrzyżowaniu o ruchu okrężnym z sygnalizacją świetlną, a sygnalizator S-1 przed Tobą nadaje sygnał zielony, czyli zezwala na wjazd za sygnalizator. Jezdnia przed Tobą jest wolna, więc możesz jechać dalej i opuścić skrzyżowanie; rowerzysta po prawej jedzie przez inną jezdnię i się oddala. Gdyby ten sygnalizator nadawał sygnał czerwony, trzeba byłoby się przed nim zatrzymać, mimo że jesteś już na skrzyżowaniu.",
+  "source": "§ 95 ust. 1 pkt 1 i ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 25 ust. 4 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7251,
@@ -7652,10 +7652,10 @@
  },
  {
   "id": 7256,
-  "explanation": "Tak. Oboje skręcacie w lewo i mijacie się, więc wasze tory jazdy się nie przecinają i nie musisz ustępować motocykliście.",
-  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić sytuację na filmie."
+  "explanation": "Tak. Znak D-1 z tabliczką T-6a pokazuje, że droga z pierwszeństwem skręca tu w lewo – motocyklista nadjeżdża nią z lewej strony, więc oboje jesteście na drodze z pierwszeństwem. Między wami obowiązuje wtedy zasada prawej ręki: motocyklista ma Cię po swojej prawej stronie i to on musi Ci ustąpić, a Ty nie ustępujesz pojazdowi nadjeżdżającemu z lewej.",
+  "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 43 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7271,
@@ -7666,10 +7666,10 @@
  },
  {
   "id": 7281,
-  "explanation": "Nie. Przed skrzyżowaniem stoi znak A-7 „ustąp pierwszeństwa”, a na wlocie jest linia z trójkątów (P-13). Wjeżdżasz na drogę z pierwszeństwem, więc ustępujesz pierwszeństwa wszystkim pojazdom na tej drodze, nadjeżdżającym zarówno z prawej, jak i z lewej strony.",
+  "explanation": "Nie. Przed skrzyżowaniem stoi znak A-7 „ustąp pierwszeństwa”, a na wlocie jest linia z trójkątów (P-13). Wjeżdżasz na drogę z pierwszeństwem, więc musisz ustąpić wszystkim pojazdom jadącym tą drogą – zarówno z prawej, jak i z lewej strony.",
   "source": "§ 5 ust. 5 i § 89 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7282,
@@ -7701,10 +7701,10 @@
  },
  {
   "id": 7334,
-  "explanation": "Tak. Ruchem na skrzyżowaniu kieruje policjant. Stoi zwrócony do Ciebie bokiem, a taka postawa oznacza zezwolenie na wjazd na skrzyżowanie, tak jak zielone światło. Polecenia kierującego ruchem są ważniejsze od sygnalizacji i znaków.",
-  "source": "§ 108 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 5 ust. 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Na klatkach policjant stoi bokiem; proszę potwierdzić na filmie."
+  "explanation": "Tak. Sygnalizacja jest wyłączona, a ruchem na skrzyżowaniu kieruje policjant. Stoi zwrócony do Ciebie bokiem, a taka postawa oznacza zezwolenie na wjazd na skrzyżowanie. Sygnały kierującego ruchem są ważniejsze od znaków (tu A-7 „ustąp pierwszeństwa”) i od sygnalizacji świetlnej.",
+  "source": "§ 108 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 5 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7335,
@@ -7729,10 +7729,10 @@
  },
  {
   "id": 7339,
-  "explanation": "Nie. Wyjeżdżasz z drogi wewnętrznej (osiedlowej) na drogę publiczną, czyli włączasz się do ruchu, więc ustępujesz wszystkim.",
-  "source": "art. 17 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, skąd wyjeżdża pojazd."
+  "explanation": "Nie. Po prawej stronie stoi znak D-41 „koniec strefy zamieszkania”, czyli wyjeżdżasz ze strefy zamieszkania i włączasz się do ruchu. Musisz zachować szczególną ostrożność i ustąpić pierwszeństwa wszystkim pojazdom jadącym drogą poprzeczną, z lewej i z prawej strony, a także innym uczestnikom ruchu, na przykład pieszej przechodzącej przed Tobą. Znak B-21 nad nim zabrania skrętu w lewo, dlatego skręcasz w prawo.",
+  "source": "art. 17 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym; § 58 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych (znak D-41)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7341,
@@ -8324,10 +8324,10 @@
  },
  {
   "id": 10175,
-  "explanation": "Nie. Jedziesz drogą z pierwszeństwem (znak D-1 z tabliczką T-6a), ale pierwszeństwo masz tylko przed pojazdami z dróg podporządkowanych. Skręcając w lewo, musisz ustąpić pojazdom, które też jadą drogą z pierwszeństwem z kierunku przeciwnego na wprost lub w prawo, a także tym, które nadjeżdżają nią z prawej strony.",
+  "explanation": "Nie. Jedziesz drogą z pierwszeństwem (znak D-1), ale tabliczka T-6a pokazuje, że ta droga skręca tu w prawo, a w lewo odchodzi droga podporządkowana. Skręcając w lewo, zjeżdżasz z drogi z pierwszeństwem i przecinasz tor jazdy pojazdów, które nadjeżdżają nią z prawej strony. One też są na drodze z pierwszeństwem, więc między wami obowiązuje zwykła zasada: ustępujesz temu, kto nadjeżdża z prawej. Pierwszeństwo masz tylko przed pojazdami z drogi podporządkowanej po lewej.",
   "source": "art. 25 ust. 1 ustawy Prawo o ruchu drogowym; § 43 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10179,
@@ -8408,10 +8408,10 @@
  },
  {
   "id": 10360,
-  "explanation": "Tak. Przed skrzyżowaniem stoi znak D-1 „droga z pierwszeństwem” z tabliczką T-6b, która pokazuje układ dróg podporządkowanych. Na tabliczce widać drogę podporządkowaną dochodzącą z lewej strony, a Ty jedziesz drogą z pierwszeństwem.",
-  "source": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprzednie wyjaśnienie mówiło o znaku A-6c, którego na filmie nie widać. Tabliczka odczytana z małej klatki. Proszę potwierdzić układ dróg na tabliczce."
+  "explanation": "Tak. Po prawej stoi znak D-1 „droga z pierwszeństwem” z tabliczką T-6a, która pokazuje rzeczywisty przebieg drogi z pierwszeństwem przez najbliższe skrzyżowanie. Gruba linia, czyli Twoja droga z pierwszeństwem, skręca na tabliczce w prawo, a cienka linia odchodząca w lewo to droga podporządkowana. Zbliżasz się więc do skrzyżowania, na którym droga podporządkowana jest po lewej stronie.",
+  "source": "§ 43 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10361,
@@ -9010,10 +9010,10 @@
  },
  {
   "id": 6266,
-  "explanation": "Nie. Wyprzedzając kolumnę rowerów, musisz ją wyprzedzić w całości. Wjeżdżanie między rowerzystów jest niebezpieczne.",
-  "source": "art. 24 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić podstawę prawną."
+  "explanation": "Nie. Przepisy wprost zabraniają wjeżdżania między rowery jadące w kolumnie – także w lukę, którą widzisz między dwojgiem rowerzystów na końcu a resztą grupy. Jeśli wyprzedzasz, to całą kolumnę naraz i z odstępem co najmniej 1 m; gdy nie masz na to miejsca, jedź za rowerzystami.",
+  "source": "art. 32 ust. 6 ustawy Prawo o ruchu drogowym; pomocniczo art. 24 ust. 1 pkt 1 i ust. 2 tej ustawy",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6267,
@@ -9045,10 +9045,10 @@
  },
  {
   "id": 6273,
-  "explanation": "Nie. Rowerzyści jadą swoją drogą i nic nie wymaga zatrzymania. Wystarczy obserwować ich zachowanie.",
-  "source": "art. 4 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić sytuację na filmie."
+  "explanation": "Nie. Rowerzyści jadą obok jezdni, po prawej stronie, i żaden z nich nie wjeżdża na Twój pas. Nie ma tu przejazdu dla rowerów, więc żaden przepis nie każe Ci się zatrzymać: rowerzysta, który chciałby wjechać na jezdnię, włączałby się do ruchu i to on musiałby Ci ustąpić. Jadą jednak grupą tuż przy jezdni, a jeden wyciąga rękę w jej stronę, dlatego zwolnij, obserwuj ich i bądź gotów do hamowania.",
+  "source": "art. 3 ust. 1 i art. 4 ustawy Prawo o ruchu drogowym; art. 17 ust. 1 pkt 3 i 3a oraz ust. 2 tej ustawy",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6275,
@@ -9129,10 +9129,10 @@
  },
  {
   "id": 7284,
-  "explanation": "Tak. Za przejściem jest linia warunkowego zatrzymania przed przejazdem dla rowerzystów, więc tam też musisz się zatrzymać, jeśli trzeba ustąpić.",
-  "source": "§ 89 ust. 3 pkt 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj linii i co oznacza w tej sytuacji."
+  "explanation": "Tak. Przed skrzyżowaniem stoi znak B-20 „stop”, a za przejściem jest ciągła linia bezwzględnego zatrzymania (P-12) z napisem „STOP” na jezdni. Przy tej linii musisz się zatrzymać zawsze – także wtedy, gdy chwilę wcześniej stałeś przed przejściem, żeby przepuścić pieszego – i dopiero stamtąd, po ustąpieniu pierwszeństwa, możesz wjechać na skrzyżowanie.",
+  "source": "§ 21 ust. 1 i 2 oraz § 89 ust. 1 i 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7296,
@@ -9255,10 +9255,10 @@
  },
  {
   "id": 8286,
-  "explanation": "Tak. Rowerzysta jedzie przed Tobą tym samym pasem, a z lewej strony jedzie tramwaj. Nie ma miejsca, by wyprzedzić rowerzystę z odstępem co najmniej 1 m, a przed Wami jest skrzyżowanie. Trzeba poczekać za rowerzystą.",
-  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę potwierdzić na filmie, że tramwaj jedzie obok w chwili, gdy można by wyprzedzać."
+  "explanation": "Tak. Rowerzysta jedzie tuż przy linii oddzielającej Twój pas od sąsiedniego i trzyma kierownicę tylko jedną ręką, a z jego lewej strony jedzie samochód. W każdej chwili może zjechać w Twoją stronę, więc nie masz pewności, że miniesz go z odstępem co najmniej 1 m. Zwolnij i zostań za nim.",
+  "source": "art. 24 ust. 1 pkt 1 i ust. 2 oraz art. 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 8292,
@@ -9332,10 +9332,10 @@
  },
  {
   "id": 9352,
-  "explanation": "Nie. Zakaz wyprzedzania na skrzyżowaniu dotyczy wyprzedzania pojazdu silnikowego, a rower nim nie jest. Rowerzystę na skrzyżowaniu wolno więc wyprzedzić, ale z zachowaniem szczególnej ostrożności i odstępu co najmniej 1 m. Pojazd silnikowy także wolno wyprzedzać na skrzyżowaniu o ruchu okrężnym, na skrzyżowaniu z ruchem kierowanym oraz gdy sygnalizuje skręt.",
-  "source": "art. 24 ust. 2, 7 pkt 3 i ust. 9 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "explanation": "Nie. Zakaz wyprzedzania na skrzyżowaniu dotyczy tylko pojazdów silnikowych, a rower nim nie jest, więc samo to, że jesteś na skrzyżowaniu, nie zabrania wyprzedzenia rowerzysty. Musisz zachować szczególną ostrożność i odstęp co najmniej 1 m. Pamiętaj jednak, że żadnego pojazdu, także roweru, nie wolno wyprzedzać na przejściu dla pieszych ani na przejeździe dla rowerów i bezpośrednio przed nimi, chyba że ruch jest tam kierowany.",
+  "source": "art. 24 ust. 2, ust. 7 pkt 3 i ust. 9 ustawy Prawo o ruchu drogowym; art. 26 ust. 3 pkt 1 i art. 27 ust. 4 tej ustawy",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 9360,
@@ -10662,10 +10662,10 @@
  },
  {
   "id": 1431,
-  "explanation": "Nie. To droga ekspresowa, a na niej zatrzymanie i postój są dozwolone tylko w miejscach wyznaczonych w tym celu. Przy awarii trzeba usunąć pojazd z jezdni i ostrzec innych.",
-  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić, że na zdjęciu jest droga ekspresowa."
+  "explanation": "Nie. Krawędź jezdni wyznacza tu linia ciągła (P-7b). Obok takiej linii nie wolno zatrzymać pojazdu ani na jezdni, ani na poboczu, a kierującemu samochodem nie wolno nawet wjechać na pobocze.",
+  "source": "art. 49 ust. 1 pkt 5 ustawy Prawo o ruchu drogowym; § 86 ust. 8 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1459,
@@ -10732,10 +10732,10 @@
  },
  {
   "id": 2258,
-  "explanation": "Tak. Ulica jest zwężona przez zaparkowane auta i dwa pojazdy się nie zmieszczą. Gdy trzeba, zjeżdżasz na prawo i zatrzymujesz się, aby przepuścić pojazd z przeciwka.",
-  "source": "art. 23 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, po której stronie jest przeszkoda."
+  "explanation": "Tak. Zaparkowany samochód stoi po Twojej stronie jezdni, więc to Ty masz przeszkodę na swoim torze jazdy. Żeby go ominąć, musiałbyś zjechać na część jezdni, którą jedzie pojazd z przeciwka, a nie ma tam miejsca, żeby bezpiecznie się minąć. Zatrzymujesz się więc przed zaparkowanym autem i omijasz je dopiero wtedy, gdy pojazd z przeciwka przejedzie.",
+  "source": "art. 23 ust. 1 pkt 1 i 2 oraz art. 22 ust. 1 i 4 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 2342,
@@ -10928,10 +10928,10 @@
  },
  {
   "id": 7382,
-  "explanation": "Nie. Jezdnia jest wąska, a pośrodku jest linia ciągła. Zatrzymany pojazd zmusiłby innych do najechania na nią, więc zatrzymanie jest zabronione.",
-  "source": "art. 49 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić powód zakazu."
+  "explanation": "Nie. Prawą krawędź jezdni wyznacza tu linia krawędziowa przerywana (P-7a), a obok takiej linii nie wolno zatrzymywać pojazdu na jezdni. Dodatkowo właśnie w tym miejscu kończy się podwójna linia ciągła (P-4): pojazd stojący na pasie zmusiłby innych kierujących do najechania na nią, a to też jest zabronione.",
+  "source": "art. 49 ust. 1 pkt 4 i 5 ustawy Prawo o ruchu drogowym; § 86 ust. 5 i 8 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7383,
@@ -10998,17 +10998,17 @@
  },
  {
   "id": 10213,
-  "explanation": "Nie. To droga ekspresowa, a na niej postój jest dozwolony tylko w miejscach do tego wyznaczonych.",
-  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj drogi na filmie."
+  "explanation": "Nie. Jedziesz jednopasową łącznicą na łuku: z prawej tuż przy jezdni stoi bariera, a z lewej jest linia ciągła i powierzchnia wyłączona P-21. Stojący tu pojazd zająłby jedyny pas, utrudniałby ruch i zmuszał innych do najeżdżania na linię ciągłą, więc nie wolno się tu nawet zatrzymać, a tym bardziej zostawić auta na postój. Jeżeli ta łącznica należy do drogi ekspresowej lub autostrady, postój poza miejscem do tego wyznaczonym jest zakazany także z tego powodu.",
+  "source": "art. 46 ust. 1 i art. 49 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym; § 90 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych (P-21); art. 49 ust. 3 ustawy, jeśli to droga ekspresowa lub autostrada",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10214,
-  "explanation": "Nie. To droga ekspresowa, a na niej zatrzymanie jest dozwolone tylko w miejscach do tego wyznaczonych.",
-  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj drogi na filmie."
+  "explanation": "Nie. Jedziesz jednopasową łącznicą na łuku: z prawej tuż przy jezdni stoi bariera, a z lewej jest linia ciągła i powierzchnia wyłączona P-21. Zatrzymany tu pojazd zająłby jedyny pas, utrudniałby ruch i zmuszał innych do najeżdżania na linię ciągłą, a w takim miejscu zatrzymanie jest zabronione. Jeżeli ta łącznica należy do drogi ekspresowej lub autostrady, zatrzymanie poza miejscem do tego wyznaczonym jest zakazane także z tego powodu.",
+  "source": "art. 46 ust. 1 i art. 49 ust. 1 pkt 4 ustawy Prawo o ruchu drogowym; § 90 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych (P-21); art. 49 ust. 3 ustawy, jeśli to droga ekspresowa lub autostrada",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10237,
@@ -11019,10 +11019,10 @@
  },
  {
   "id": 10258,
-  "explanation": "Nie. To droga ekspresowa, a na niej postój jest dozwolony tylko w miejscach do tego wyznaczonych.",
-  "source": "art. 49 ust. 3 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić rodzaj drogi na filmie."
+  "explanation": "Nie. Pobocze jest tu oddzielone od jezdni ciągłą linią krawędziową (P-7b). Samochodem nie wolno przez nią wjeżdżać na pobocze, a zatrzymanie i postój na poboczu obok takiej linii są zabronione. Jeśli jest to autostrada lub droga ekspresowa, dochodzi drugi zakaz: zatrzymać się i parkować wolno tam tylko w miejscach do tego wyznaczonych (np. na MOP-ie).",
+  "source": "art. 49 ust. 1 pkt 5 i ust. 3 ustawy Prawo o ruchu drogowym; § 86 ust. 8 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10340,
@@ -11110,10 +11110,10 @@
  },
  {
   "id": 904,
-  "explanation": "Tak. Znak A-17 ostrzega o miejscu uczęszczanym przez dzieci. Dzieci mogą nagle wbiec na jezdnię, więc należy zacząć hamować.",
-  "source": "§ 8 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych i art. 4 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, co skłania do hamowania."
+  "explanation": "Tak. Przy szkole, w miejscu oznaczonym znakiem A-17 „dzieci”, tuż przy jezdni pojawia się piłka. Za piłką może nagle wybiec dziecko, także zza zaparkowanych samochodów, dlatego od razu zaczynasz hamować i jesteś gotów się zatrzymać.",
+  "source": "art. 3 ust. 1 i art. 4 ustawy Prawo o ruchu drogowym; § 8 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych (znak A-17)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 918,
@@ -11236,10 +11236,10 @@
  },
  {
   "id": 6022,
-  "explanation": "Nie. Widoczny znak to B-43 „strefa ograniczonej prędkości” (prostokątna tablica z liczbą 40 w czerwonym kole). Ograniczenie obowiązuje w całej strefie, także za skrzyżowaniami, aż do znaku B-44 „koniec strefy ograniczonej prędkości”. Do najbliższego skrzyżowania obowiązywałby zwykły znak B-33.",
-  "source": "§ 31 i § 32 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "explanation": "Nie. To nie jest zwykły znak B-33, tylko B-43 „strefa ograniczonej prędkości” – liczba 40 w czerwonym okręgu na białej kwadratowej tablicy. Ograniczenie do 40 km/h obowiązuje w całej strefie, także za skrzyżowaniami, aż do znaku B-44 „koniec strefy ograniczonej prędkości”. Najdalej do najbliższego skrzyżowania obowiązywałby zwykły, okrągły znak B-33.",
+  "source": "§ 31 ust. 1 i 3 oraz § 32 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6028,
@@ -12230,17 +12230,17 @@
  },
  {
   "id": 1127,
-  "explanation": "Tak. Znak A-1 „niebezpieczny zakręt w prawo” ostrzega o zakręcie. Na zakręcie oznaczonym znakami ostrzegawczymi nie wolno wyprzedzać pojazdu silnikowego, chyba że jedziesz jezdnią jednokierunkową albo jezdnią z wyznaczonymi pasami ruchu i nie wjeżdżasz na część jezdni dla przeciwnego kierunku. Tu żaden z tych wyjątków nie zachodzi.",
-  "source": "art. 24 ust. 7 pkt 2 i ust. 8 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "explanation": "Tak. Tuż przed Tobą zaczyna się linia podwójna ciągła (P-4), której nie wolno przekraczać, z przeciwka nadjeżdża samochód, a znak A-1 ostrzega o niebezpiecznym zakręcie w prawo. Nie masz więc miejsca ani widoczności, żeby bezpiecznie zakończyć wyprzedzanie. Na zakręcie oznaczonym znakiem ostrzegawczym nie wolno też wyprzedzać pojazdu silnikowego, jeśli wymagałoby to przejechania przez linię ciągłą.",
+  "source": "art. 24 ust. 1 pkt 1, ust. 7 pkt 2 i ust. 8 pkt 2 ustawy Prawo o ruchu drogowym; § 86 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1181,
-  "explanation": "Tak. Poza obszarem zabudowanym wyprzedzanie z prawej strony jest dozwolone, gdy co najmniej trzy pasy ruchu są przeznaczone do jazdy w Twoim kierunku.",
-  "source": "art. 24 ust. 10 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić liczbę pasów na zdjęciu."
+  "explanation": "Tak. Jedziesz jezdnią jednokierunkową (ruch z przeciwka odbywa się osobną jezdnią za barierą) z wyznaczonymi pasami ruchu, a na takiej jezdni wolno wyprzedzać także z prawej strony – również poza obszarem zabudowanym. Samochód przed Tobą jedzie lewym pasem, więc możesz go wyprzedzić, jadąc swoim pasem, jeśli masz dobrą widoczność i dość miejsca.",
+  "source": "art. 24 ust. 10 pkt 1 w związku z ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1395,
@@ -12258,10 +12258,10 @@
  },
  {
   "id": 1401,
-  "explanation": "Nie. W tej sytuacji wyprzedzanie jest zabronione, bo nie masz zapewnionej widoczności i miejsca do bezpiecznego manewru.",
-  "source": "art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Niepewne: na filmie przed Tobą widać pasy przejścia dla pieszych i zwężenie jezdni. Proszę sprawdzić, który powód jest właściwy, i doprecyzować wyjaśnienie."
+  "explanation": "Nie. Dojeżdżasz do przejścia dla pieszych oznaczonego znakami D-6, na którym nie ma sygnalizacji świetlnej. Na takim przejściu i bezpośrednio przed nim nie wolno wyprzedzać pojazdu – także wtedy, gdy jedzie on sąsiednim pasem ruchu. Zwolnij i nie przejeżdżaj obok czerwonego samochodu, dopóki nie miniesz przejścia.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym; § 47 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1403,
@@ -12279,10 +12279,10 @@
  },
  {
   "id": 1410,
-  "explanation": "Tak. Przed wyprzedzanym samochodem, przy lewej krawędzi wąskiej jezdni, idzie pieszy. Wyprzedzając, jechałbyś lewą stroną jezdni tuż obok niego. Nie masz dość miejsca, żeby zachować bezpieczny odstęp, więc powstrzymujesz się od wyprzedzania.",
+  "explanation": "Tak. Przy lewej krawędzi wąskiej jezdni idzie pieszy, a samochód przed Tobą hamuje (świecą się światła stop). Żeby go wyprzedzić, musiałbyś jechać lewą stroną jezdni tuż obok pieszego – nie masz dość miejsca, żeby zachować bezpieczny odstęp, więc zwalniasz i nie wyprzedzasz.",
   "source": "art. 24 ust. 1 pkt 1 i ust. 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1413,
@@ -12293,10 +12293,10 @@
  },
  {
   "id": 1416,
-  "explanation": "Nie. Zbliżasz się do przejścia dla pieszych (znak D-6), na którym ruch nie jest kierowany. Bezpośrednio przed takim przejściem i na nim nie wolno wyprzedzać pojazdu.",
-  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "explanation": "Nie. Tuż przed Tobą jest przejście dla pieszych oznaczone znakiem D-6, bez sygnalizacji świetlnej, czyli ruch nie jest na nim kierowany. Na takim przejściu i bezpośrednio przed nim nie wolno wyprzedzać – także z prawej strony, jadąc sąsiednim pasem. Nie możesz więc minąć czerwonego samochodu jadącego lewym pasem, dopóki nie przejedziesz przejścia.",
+  "source": "art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym; § 47 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 1482,
@@ -12370,10 +12370,10 @@
  },
  {
   "id": 2346,
-  "explanation": "Tak. Omijając oznakowany pojazd stojący przy drodze, zachowujesz szczególną ostrożność, bo mogą przy nim być ludzie, np. wsiadający lub wysiadający.",
-  "source": "art. 23 ust. 1 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie, jak oznakowany jest pojazd."
+  "explanation": "Tak. Niebieska tablica z białym symbolem wózka inwalidzkiego oznacza pojazd do przewozu osób niepełnosprawnych, a włączone światła awaryjne informują, że taka osoba właśnie wsiada lub wysiada (na filmie obok samochodu jest osoba na wózku). Omijając taki pojazd, musisz zachować szczególną ostrożność i w razie potrzeby się zatrzymać.",
+  "source": "art. 58 ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 2361,
@@ -12433,10 +12433,10 @@
  },
  {
   "id": 3074,
-  "explanation": "Nie. Jedziesz lewym pasem, a po jego lewej stronie jest linia ciągła wyznaczająca krawędź jezdni. Z lewej strony nie ma pasa do wyprzedzania. Na jezdni z wyznaczonymi pasami ruchu w jednym kierunku pojazd możesz wyprzedzić z prawej strony.",
-  "source": "art. 24 ust. 10 ustawy Prawo o ruchu drogowym; § 86 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Wyjaśnienie oparte na zdjęciu (linia krawędziowa ciągła po lewej). Proszę potwierdzić na zdjęciu."
+  "explanation": "Nie. Jedziesz skrajnym lewym pasem, a po jego lewej stronie biegnie linia ciągła wyznaczająca krawędź jezdni – nie wolno Ci jej przekraczać, a za nią nie ma już pasa ruchu, tylko zwężający się skraj przy barierze. Z lewej strony nie masz więc miejsca do wyprzedzania. Ciężarówkę możesz wyprzedzić z prawej strony, bo to jezdnia jednokierunkowa z wyznaczonymi pasami ruchu.",
+  "source": "§ 86 ust. 8 (znak P-7b) rozporządzenia w sprawie znaków i sygnałów drogowych; art. 24 ust. 1 pkt 1 i ust. 10 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3154,
@@ -12482,17 +12482,17 @@
  },
  {
   "id": 3362,
-  "explanation": "Nie. W tej sytuacji nie masz prawa wyprzedzać.",
-  "source": "art. 24 ust. 7 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Wymaga Twojej oceny: poprzednie wyjaśnienie mówiło o znaku ostrzegającym o zakręcie, a na filmie jest znak A-24 „rowerzyści” na prostej jezdni z dwoma pasami w Twoim kierunku. Nie umiem pewnie wskazać, co zabrania tu wyprzedzania. Proszę obejrzeć film i dopisać powód."
+  "explanation": "Nie. Znak A-24 „rowerzyści” ostrzega, że zbliżasz się do miejsca, w którym rowerzyści przejeżdżają przez jezdnię. Na przejeździe dla rowerów i bezpośrednio przed nim nie wolno wyprzedzać (chyba że ruch jest tam kierowany), a przed tym miejscem nie zdążysz już bezpiecznie zakończyć manewru. Jedź dalej za samochodem.",
+  "source": "art. 27 ust. 4 ustawy Prawo o ruchu drogowym; § 10 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych (znak A-24)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3458,
-  "explanation": "Tak. Przejście dla pieszych przed Tobą ma sygnalizację świetlną, więc ruch na nim jest kierowany. Zakaz wyprzedzania na przejściu i bezpośrednio przed nim nie dotyczy takiego przejścia. Masz dobrą widoczność i dość miejsca, więc możesz dokończyć wyprzedzanie.",
-  "source": "art. 24 ust. 1 i art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "explanation": "Tak. Przejście dla pieszych przed Tobą ma działającą sygnalizację świetlną (dla Ciebie świeci się sygnał zielony), więc ruch na nim jest kierowany. Zakaz wyprzedzania na przejściu i bezpośrednio przed nim nie dotyczy takiego przejścia. Jedziesz lewym pasem jezdni jednokierunkowej i nie przekraczasz linii ciągłej, więc możesz dokończyć wyprzedzanie – uważaj jednak na pieszych czekających przy przejściu.",
+  "source": "art. 26 ust. 3 pkt 1 oraz art. 24 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3463,
@@ -12531,10 +12531,10 @@
  },
  {
   "id": 3583,
-  "explanation": "Nie. Znak ostrzegawczy zapowiada niebezpieczne zakręty, a pod nim jest ograniczenie prędkości do 40 km/h. Na zakręcie oznaczonym znakami ostrzegawczymi nie wolno wyprzedzać pojazdu silnikowego.",
-  "source": "art. 24 ust. 7 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "explanation": "Nie. Oś jezdni wyznacza tu linia jednostronnie przekraczalna P-3, a od Twojej strony jest linia ciągła – nie wolno Ci przez nią przejechać ani na nią najechać, więc nie możesz wyprzedzić samochodu jadącego przed Tobą. Poza tym znaki A-10 i A-3 zapowiadają przejazd kolejowy bez zapór i niebezpieczne zakręty, a znak B-33 ogranicza prędkość do 40 km/h.",
+  "source": "§ 86 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych (w brzmieniu po zmianie z Dz.U. 2026 poz. 133); pomocniczo art. 24 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3653,
@@ -12587,10 +12587,10 @@
  },
  {
   "id": 6189,
-  "explanation": "Tak. Jezdnia ma wyznaczone pasy ruchu w jednym kierunku, więc wolno wyprzedzać z prawej strony.",
-  "source": "art. 24 ust. 10 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Niepewne: na obszarze zabudowanym wystarczą 2 pasy w jednym kierunku, poza nim potrzebne są 3 albo jezdnia jednokierunkowa. Proszę sprawdzić na filmie, który przypadek tu zachodzi, i dopisać go w wyjaśnieniu."
+  "explanation": "Tak. Samochód przed Tobą hamuje przy osi jezdni i lewym kierunkowskazem sygnalizuje zamiar skrętu w lewo, a taki pojazd wolno wyprzedzać tylko z jego prawej strony. Z lewej i tak nie możesz: jest tam linia podwójna ciągła (P-4) i jadą pojazdy z przeciwka. Zanim zaczniesz, upewnij się, że z prawej masz dość miejsca, i zachowaj bezpieczny odstęp.",
+  "source": "art. 24 ust. 5 oraz ust. 1 i 2 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6190,
@@ -12629,10 +12629,10 @@
  },
  {
   "id": 6210,
-  "explanation": "Nie. Oś jezdni wyznacza podwójna linia ciągła, której nie wolno przekraczać ani na nią najeżdżać, a po prawej stoją zaparkowane auta. Ominięcie samochodu wymagałoby przejechania przez tę linię.",
-  "source": "§ 86 ust. 3 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "explanation": "Nie. Samochód przed tobą zatrzymał się przed przejściem dla pieszych (znak D-6), żeby przepuścić pieszych, a takiego pojazdu nie wolno omijać. Poza tym po lewej masz linię podwójną ciągłą (P-4), przez którą nie wolno przejeżdżać.",
+  "source": "art. 26 ust. 3 pkt 2 ustawy Prawo o ruchu drogowym; § 86 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6234,
@@ -12664,24 +12664,24 @@
  },
  {
   "id": 7299,
-  "explanation": "Nie. Oś jezdni wyznacza linia ciągła, której nie wolno przekraczać ani na nią najeżdżać. Wyprzedzenie samochodu wymagałoby wjechania na drugą stronę tej linii.",
-  "source": "§ 86 ust. 3 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "explanation": "Nie. Oś jezdni wyznacza tu znak P-3 „linia jednostronnie przekraczalna”, a linia ciągła jest po Twojej stronie – nie wolno Ci przez nią przejechać ani na nią najechać. Wyprzedzenie jadącego przed Tobą samochodu wymagałoby wjechania na pas dla przeciwnego kierunku, czyli przekroczenia tej linii. Dodatkowo droga skręca w lewo i las ogranicza widoczność.",
+  "source": "§ 86 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych; pomocniczo art. 24 ust. 1 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7312,
-  "explanation": "Nie. Oś jezdni wyznacza podwójna linia ciągła, której nie wolno przekraczać ani na nią najeżdżać, a przed Tobą jest skrzyżowanie. Wyprzedzenie wymagałoby przejechania przez tę linię.",
-  "source": "§ 86 ust. 3 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "explanation": "Nie. Jezdnię dzieli podwójna linia ciągła (P-4), przez którą nie wolno przejeżdżać ani na nią najeżdżać, a żeby wyprzedzić jadący przed Tobą samochód, musiałbyś wjechać na pas dla przeciwnego kierunku. Linia jest przerywana tylko na krótkim odcinku tuż przed przejściem dla pieszych (D-6), a na przejściu i bezpośrednio przed nim również nie wolno wyprzedzać.",
+  "source": "§ 86 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 26 ust. 3 pkt 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7313,
-  "explanation": "Nie. Oś jezdni wyznacza podwójna linia ciągła, której nie wolno przekraczać ani na nią najeżdżać. Wyprzedzenie wymagałoby przejechania przez tę linię.",
-  "source": "§ 86 ust. 3 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "explanation": "Nie. Na osi jezdni jest linia jednostronnie przekraczalna (P-3), a linia ciągła leży po Twojej stronie, więc nie wolno Ci przez nią przejeżdżać ani na nią najeżdżać. Żeby wyprzedzić jadący przed Tobą samochód, musiałbyś ją przekroczyć. Wyprzedzać mogą tu tylko jadący z przeciwka, bo po ich stronie linia jest przerywana.",
+  "source": "§ 86 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7397,
@@ -12727,10 +12727,10 @@
  },
  {
   "id": 7408,
-  "explanation": "Tak. Na jezdni z wyznaczonymi pasami ruchu w Twoim kierunku wolno wyprzedzić z prawej strony pojazd jadący lewym pasem.",
-  "source": "art. 24 ust. 10 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+  "explanation": "Tak. Jedziesz jezdnią jednokierunkową (znak D-3, drugą jezdnię oddziela pas zieleni) z dwoma wyznaczonymi pasami ruchu, a na takiej jezdni wolno wyprzedzać także z prawej strony. Obowiązują zwykłe warunki wyprzedzania: dobra widoczność, wolne miejsce przed Tobą i bezpieczny odstęp od wyprzedzanego auta.",
+  "source": "art. 24 ust. 10 pkt 1 w związku z ust. 1 i 2 ustawy Prawo o ruchu drogowym; § 44 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych (znak D-3)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7410,
@@ -12839,10 +12839,10 @@
  },
  {
   "id": 9225,
-  "explanation": "Tak. W Twoim kierunku są dwa pasy ruchu oddzielone linią przerywaną. Ciężarówka jedzie prawym pasem, a Ty wyprzedzasz ją lewym, z jej lewej strony, zachowując bezpieczny odstęp.",
-  "source": "art. 24 ust. 1–3 ustawy Prawo o ruchu drogowym",
+  "explanation": "Tak. W Twoim kierunku są dwa pasy ruchu oddzielone linią przerywaną (P-1). Ciężarówkę jadącą prawym pasem wyprzedzasz lewym pasem, z jej lewej strony, więc nie wjeżdżasz na pasy dla przeciwnego kierunku i nie przekraczasz linii podwójnej ciągłej (P-4) pośrodku jezdni; nie ma tu też znaku B-25 „zakaz wyprzedzania”. Pamiętaj jednak, że nawet na takiej jezdni nie wolno wyprzedzać pojazdu silnikowego na skrzyżowaniu, na którym ruch nie jest kierowany.",
+  "source": "art. 24 ust. 2, 3 i 7 ustawy Prawo o ruchu drogowym; § 86 ust. 1 i 5 rozporządzenia w sprawie znaków i sygnałów drogowych",
   "status": "do sprawdzenia",
-  "note": "Nowe wyjaśnienie na podstawie klatek filmu (poprawa słabych wyjaśnień, partia 1: wyprzedzanie). Proszę sprawdzić na filmie."
+  "note": "Jeśli wyprzedzanie kończy się już na skrzyżowaniu bez sygnalizacji, to według art. 24 ust. 7 pkt 3 byłoby zabronione, a oficjalna odpowiedź TAK byłaby dyskusyjna. Z klatek nie da się ustalić, gdzie dokładnie zaczyna się skrzyżowanie. To uwaga do pytania z bazy ministerstwa, nie do wyjaśnienia. Do oceny przez instruktora."
  },
  {
   "id": 9254,
@@ -13567,10 +13567,10 @@
  },
  {
   "id": 2340,
-  "explanation": "Tak. Przed Tobą jedzie samochód nauki jazdy oznaczony tablicą „L”. Prowadzi go osoba, która dopiero się uczy, więc może nagle zahamować, zgasić silnik albo źle ocenić sytuację. Jadąc za nim, zachowaj szczególną ostrożność i większy odstęp.",
-  "source": "art. 4 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Przepisy nie mają osobnego artykułu o jeździe za pojazdem nauki jazdy; podstawa to ogólna zasada ostrożności z art. 3 i art. 4."
+  "explanation": "Tak. Samochód przed Tobą ma na dachu niebieską kwadratową tablicę z białą literą „L” – to pojazd nauki jazdy (tak samo oznacza się pojazd egzaminacyjny). Przepisy nakazują zachować szczególną ostrożność, gdy jedziesz za takim pojazdem albo przejeżdżasz obok niego. Kieruje nim osoba, która dopiero się uczy, więc może nagle zahamować albo zgasić silnik – trzymaj większy odstęp.",
+  "source": "art. 55 ust. 1 i 3 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 2465,
@@ -13644,8 +13644,8 @@
  },
  {
   "id": 3062,
-  "explanation": "Tak. Od Twojej strony linia jest przerywana (P-3 „linia jednostronnie przekraczalna”), więc możesz ją przekroczyć, aby skręcić w lewo na parking.",
-  "source": "§ 86 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "explanation": "Tak. Pasy ruchu rozdziela podwójna linia ciągła (P-4), ale na wysokości zjazdu na parking jest ona na krótkim odcinku przerwana – zastępują ją krótkie kreski. W tej przerwie możesz skręcić w lewo na parking, zachowując szczególną ostrożność i przepuszczając pojazdy jadące z przeciwka. Tam, gdzie linia jest ciągła, przejeżdżać przez nią nie wolno.",
+  "source": "§ 86 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 22 ust. 1 i 4 ustawy Prawo o ruchu drogowym",
   "status": "pewne",
   "note": ""
  },
@@ -13686,10 +13686,10 @@
  },
  {
   "id": 3122,
-  "explanation": "Nie. Przy sygnale czerwonym pojazd trzeba zatrzymać przed sygnalizatorem, a jeśli jest linia zatrzymania lub przejście dla pieszych, to przed nimi. Tu pojazd zatrzymał się w niewłaściwym miejscu.",
-  "source": "§ 95 ust. 1 pkt 3 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Proszę sprawdzić na zdjęciu, dlaczego miejsce zatrzymania jest niewłaściwe (auto stoi w pewnej odległości przed linią z prostokątów i przejściem dla pieszych)."
+  "explanation": "Nie. Przy czerwonym świetle zatrzymujesz się przed linią zatrzymania – tu jest nią linia z prostokątów (P-14) wyznaczona tuż przed przejściem dla pieszych i to ona wskazuje miejsce zatrzymania. Na zdjęciu stoisz daleko przed tą linią (strzałka na pasie jest jeszcze przed maską), więc to nie jest właściwe miejsce: powinieneś dojechać do linii i zatrzymać się tuż przed nią.",
+  "source": "§ 99 ust. 1 i § 89 ust. 3 pkt 7 rozporządzenia w sprawie znaków i sygnałów drogowych; § 95 ust. 1 pkt 3 tego rozporządzenia",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3123,
@@ -13735,10 +13735,10 @@
  },
  {
   "id": 3363,
-  "explanation": "Nie. Sygnału dźwiękowego używa się tylko do ostrzeżenia o niebezpieczeństwie. Nie zastępuje on zatrzymania pojazdu, gdy wymaga tego sytuacja.",
-  "source": "art. 29 ust. 1 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+  "explanation": "Nie. Do krawędzi jezdni podchodzi mężczyzna z białą laską, czyli osoba niewidoma, która za chwilę może wejść na jezdnię. Gdy taka osoba przechodzi przez jezdnię, masz obowiązek zatrzymać pojazd i umożliwić jej przejście – również poza przejściem dla pieszych. Sygnał dźwiękowy służy tylko do ostrzegania o niebezpieczeństwie i nie zwalnia Cię z tego obowiązku, a wielokrotne trąbienie byłoby jego nadużywaniem.",
+  "source": "art. 26 ust. 7 oraz art. 29 ust. 1 i ust. 2 pkt 1 ustawy Prawo o ruchu drogowym; art. 42 tej ustawy (biała laska)",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 3366,
@@ -13938,10 +13938,10 @@
  },
  {
   "id": 4397,
-  "explanation": "Nie. Na obszarze zabudowanym sygnału dźwiękowego używa się tylko w razie bezpośredniego niebezpieczeństwa, a takie tu nie występuje.",
-  "source": "art. 29 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Proszę potwierdzić na filmie sytuację na drodze."
+  "explanation": "Nie. Sygnału dźwiękowego używasz tylko wtedy, gdy trzeba kogoś ostrzec o niebezpieczeństwie, a w obszarze zabudowanym – wyłącznie przy bezpośrednim niebezpieczeństwie. Tutaj rowerzysta jest dobrze widoczny i jedzie przejazdem dla rowerzystów przez jezdnię, na którą skręcasz. Masz zwolnić i ustąpić mu pierwszeństwa, a nie trąbić.",
+  "source": "art. 29 ust. 1 i ust. 2 pkt 1 i 2 oraz art. 27 ust. 1 i 1a ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 4411,
@@ -13994,10 +13994,10 @@
  },
  {
   "id": 6054,
-  "explanation": "Tak. Na skrajnym lewym pasie jest strzałka P-8b „strzałka kierunkowa do skręcania” w lewo. Taka strzałka pozwala też zawracać, chyba że zabrania tego znak B-23 „zakaz zawracania” albo ruch jest kierowany sygnalizatorem S-3. Tu żadnego z nich nie ma.",
-  "source": "§ 87 ust. 1 i 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprzednie wyjaśnienie błędnie nazywało strzałkę P-8c (do zawracania). Na filmie jest strzałka w lewo."
+  "explanation": "Tak. Jedziesz skrajnym lewym pasem, na którym namalowano strzałkę P-8b do skręcania w lewo. Strzałka w lewo na skrajnym lewym pasie pozwala też zawracać, chyba że zabrania tego znak B-23 „zakaz zawracania” albo ruchem kieruje sygnalizator kierunkowy S-3 (światła ze strzałkami). Tu nie ma ani takiego znaku, ani sygnalizacji.",
+  "source": "§ 87 ust. 1 pkt 2 i ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6055,
@@ -14043,10 +14043,10 @@
  },
  {
   "id": 6257,
-  "explanation": "Nie. Na obszarze zabudowanym sygnału dźwiękowego wolno użyć tylko wtedy, gdy jest to konieczne z powodu bezpośredniego niebezpieczeństwa. Tu osoba na wózku porusza się poza Twoim torem jazdy i nic nie zagraża bezpośrednio, więc trąbić nie wolno. Sygnał mógłby ją tylko przestraszyć.",
-  "source": "art. 29 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę potwierdzić na filmie, że osoba na wózku nie wjeżdża przed samochód."
+  "explanation": "Nie. Wjeżdżasz do strefy zamieszkania (znak D-40), a osoba na wózku inwalidzkim jest pieszym i ma tu pierwszeństwo przed pojazdem na całej szerokości drogi. Sygnału dźwiękowego wolno użyć tylko wtedy, gdy trzeba ostrzec o niebezpieczeństwie, a tutaj wystarczy zwolnić lub zatrzymać się i ją przepuścić. Trąbienie, żeby ją ponaglić, byłoby nadużyciem sygnału i mogłoby ją przestraszyć.",
+  "source": "art. 29 ust. 1 i ust. 2 pkt 1, art. 11 ust. 5 i art. 2 pkt 18 ustawy Prawo o ruchu drogowym; § 58 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 6355,
@@ -14078,10 +14078,10 @@
  },
  {
   "id": 7135,
-  "explanation": "Nie. To znak F-12 „znak wskazujący przejazd tranzytowy umieszczany przed skrzyżowaniem”. Strzałka wskazuje kierunek przejazdu tranzytowego tylko dla pojazdów pokazanych na znaku, czyli samochodów ciężarowych powyżej 3,5 t. To znak informacyjny, a nie nakaz, i samochodu osobowego w ogóle nie dotyczy.",
-  "source": "§ 73 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "explanation": "Nie. To niebieski znak F-12 wskazujący przejazd tranzytowy: strzałka pokazuje, którędy prowadzi trasa tranzytowa dla samochodów ciężarowych o dopuszczalnej masie całkowitej powyżej 3,5 t. To wskazówka, a nie nakaz skrętu, i samochodu osobowego w ogóle nie dotyczy – na skrzyżowaniu możesz jechać w każdym dozwolonym kierunku.",
+  "source": "§ 73 w związku z § 23 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7247,
@@ -14267,10 +14267,10 @@
  },
  {
   "id": 7368,
-  "explanation": "Tak. Sygnalizator nadaje migający sygnał żółty. Taki sygnał nie zabrania wjazdu za sygnalizator, ale ostrzega o niebezpieczeństwie i nakazuje szczególną ostrożność. Za sygnalizatorem jest przejście dla pieszych, więc uważaj na pieszych.",
-  "source": "§ 98 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Na klatkach świeci się żółte; proszę potwierdzić na filmie, że miga."
+  "explanation": "Tak. Sygnalizator nadaje żółty sygnał migający – światło na przemian zapala się i gaśnie, to nie jest stały sygnał żółty. Taki sygnał nie zabrania wjazdu za sygnalizator, ale ostrzega o niebezpieczeństwie lub utrudnieniu i nakazuje szczególną ostrożność. Za sygnalizatorem jest przejście dla pieszych (znak D-6), więc zwolnij i ustąp pieszym, którzy są na przejściu albo na nie wchodzą.",
+  "source": "§ 98 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7419,
@@ -14288,10 +14288,10 @@
  },
  {
   "id": 7428,
-  "explanation": "Nie. Na obszarze zabudowanym sygnału dźwiękowego wolno użyć tylko wtedy, gdy jest to konieczne z powodu bezpośredniego niebezpieczeństwa. Tu starszy pieszy z laską stoi przy krawędzi jezdni i nic nie zagraża bezpośrednio. Trąbienie mogłoby go tylko przestraszyć. Zamiast tego zwolnij i bądź gotów się zatrzymać.",
-  "source": "art. 29 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "explanation": "Nie. Sygnału dźwiękowego wolno użyć tylko po to, by ostrzec o niebezpieczeństwie, a na obszarze zabudowanym (jedziesz ulicą osiedlową między blokami) wyłącznie wtedy, gdy niebezpieczeństwo jest bezpośrednie. Tutaj starszego mężczyznę o kuli widzisz z daleka: najpierw stoi przy krawędzi, a pod koniec filmu wchodzi na jezdnię kilkanaście metrów przed Tobą, więc masz czas spokojnie zahamować. Osobie o widocznej ograniczonej sprawności ruchowej, która przechodzi przez jezdnię, musisz umożliwić przejście – zatrzymaj się i poczekaj, zamiast trąbić.",
+  "source": "art. 29 ust. 1 i ust. 2 pkt 1–2 oraz art. 26 ust. 7 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 7438,
@@ -14666,17 +14666,17 @@
  },
  {
   "id": 10224,
-  "explanation": "Nie. Na obszarze zabudowanym sygnału dźwiękowego wolno użyć tylko wtedy, gdy jest to konieczne z powodu bezpośredniego niebezpieczeństwa. W tej sytuacji takiego niebezpieczeństwa nie ma. Zbliżając się do przejścia dla pieszych, zwolnij i obserwuj pieszych zamiast trąbić.",
-  "source": "art. 29 ust. 2 pkt 2 ustawy Prawo o ruchu drogowym",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę potwierdzić na filmie, że nikt nie wchodzi nagle przed samochód."
+  "explanation": "Nie. Sygnału dźwiękowego wolno użyć tylko po to, żeby ostrzec o niebezpieczeństwie, a na obszarze zabudowanym – tylko wtedy, gdy niebezpieczeństwo jest bezpośrednie. Tu jedziesz ulicą w mieście, a piesi (dorosły z dzieckiem) spokojnie przechodzą po przejściu oznaczonym znakiem D-6 i widzisz ich z daleka, więc nic nikomu nie zagraża. Zwolnij i ustąp im pierwszeństwa, zamiast trąbić.",
+  "source": "art. 29 ust. 1 i ust. 2 pkt 1 i 2 oraz art. 26 ust. 1 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10294,
-  "explanation": "Tak. Znak B-7 „zakaz wjazdu pojazdów silnikowych z przyczepą” nie dotyczy pojazdów z przyczepą jednoosiową lub naczepą. Typowa przyczepa lekka do samochodu osobowego jest jednoosiowa, dlatego wolno Ci wjechać. Z przyczepą dwuosiową zakaz by Cię obowiązywał.",
-  "source": "§ 18 ust. 7 rozporządzenia w sprawie znaków i sygnałów drogowych",
-  "status": "do sprawdzenia",
-  "note": "Poprawione w drugim przeglądzie. Proszę sprawdzić na filmie lub zdjęciu."
+  "explanation": "Tak. Widoczny znak to B-5 „zakaz wjazdu samochodów ciężarowych”. Zakaz dotyczy samochodów ciężarowych i pojazdów specjalnych o dopuszczalnej masie całkowitej ponad 3,5 t, ciągników samochodowych, ciągników rolniczych i pojazdów wolnobieżnych. Samochód osobowy, także z przyczepą lekką, do nich nie należy, więc możesz wjechać.",
+  "source": "§ 18 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych; art. 2 pkt 51 ustawy Prawo o ruchu drogowym",
+  "status": "pewne",
+  "note": ""
  },
  {
   "id": 10336,
